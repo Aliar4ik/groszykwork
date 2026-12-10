@@ -54,7 +54,7 @@
       f_all: "🌍 Усі вакансії", f_city: "📍 Моє місто", f_title: "Що показувати", f_cat: "Або одна категорія (по всіх містах)",
       rep: "🔁 Ще раз", rep_bar: "🔁 пропущені ще раз", more: "ℹ️ Детальніше", st_yes: "ХОЧУ", st_no: "ДАЛІ",
       liked: "❤️ Круто! Ми скоро з тобою зв'яжемось", repeats: "Нових вакансій поки немає — показую пропущені ще раз",
-      empty_h: "Нових вакансій поки немає", empty_p: "Грошик уже шукає нові! А поки можеш:", empty_cat: "💼 Інша категорія", empty_city: "📍 Усі в моєму місті", empty_all: "🌍 Усі вакансії",
+      empty_h: "Поки що це всі вакансії 🙌", empty_p: "Грошик уже шукає нові — щойно з'являться, вони будуть тут. Зазирни трохи згодом!", empty_f: "{f}: тут поки все — показую всі вакансії",
       paused_h: "Анкета вимкнена", paused_p: "Поки вона вимкнена, вакансії й розсилки не приходять", paused_on: "▶️ Увімкнути анкету",
       d_desc: "Про роботу", d_todo: "Що робити", d_offer: "Що пропонують", d_req: "Вимоги", ask: "💬 Задати питання",
       c_uop: "Umowa o pracę", c_zlecenie: "Umowa zlecenie", c_b2b: "B2B", c_none: "Без договору",
@@ -90,7 +90,7 @@
       f_all: "🌍 Wszystkie oferty", f_city: "📍 Moje miasto", f_title: "Co pokazywać", f_cat: "Albo jedna kategoria (we wszystkich miastach)",
       rep: "🔁 Jeszcze raz", rep_bar: "🔁 pominięte jeszcze raz", more: "ℹ️ Szczegóły", st_yes: "CHCĘ", st_no: "DALEJ",
       liked: "❤️ Super! Wkrótce się z Tobą skontaktujemy", repeats: "Na razie brak nowych ofert — pokazuję pominięte jeszcze raz",
-      empty_h: "Na razie brak nowych ofert", empty_p: "Groszyk już szuka nowych! A na razie możesz:", empty_cat: "💼 Inna kategoria", empty_city: "📍 Wszystkie w moim mieście", empty_all: "🌍 Wszystkie oferty",
+      empty_h: "Na razie to wszystkie oferty 🙌", empty_p: "Groszyk już szuka nowych — gdy się pojawią, znajdziesz je tutaj. Zajrzyj trochę później!", empty_f: "{f}: na razie to wszystko — pokazuję wszystkie oferty",
       paused_h: "Profil wyłączony", paused_p: "Gdy jest wyłączony, nie dostajesz ofert ani wiadomości", paused_on: "▶️ Włącz profil",
       d_desc: "O pracy", d_todo: "Co robić", d_offer: "Co oferują", d_req: "Wymagania", ask: "💬 Zadaj pytanie",
       c_uop: "Umowa o pracę", c_zlecenie: "Umowa zlecenie", c_b2b: "B2B", c_none: "Bez umowy",
@@ -126,7 +126,7 @@
       f_all: "🌍 All jobs", f_city: "📍 My city", f_title: "What to show", f_cat: "Or one category (all cities)",
       rep: "🔁 Again", rep_bar: "🔁 skipped ones again", more: "ℹ️ Details", st_yes: "WANT", st_no: "NEXT",
       liked: "❤️ Great! We'll get in touch soon", repeats: "No new jobs for now — showing skipped ones again",
-      empty_h: "No new jobs for now", empty_p: "Groszyk is already looking for new ones! Meanwhile you can:", empty_cat: "💼 Another category", empty_city: "📍 All in my city", empty_all: "🌍 All jobs",
+      empty_h: "That's all the jobs for now 🙌", empty_p: "Groszyk is already looking for new ones — once they appear, you'll find them here. Check back a bit later!", empty_f: "{f}: that's all for now — showing all jobs",
       paused_h: "Profile is off", paused_p: "While it's off, you get no jobs or messages", paused_on: "▶️ Turn profile on",
       d_desc: "About the job", d_todo: "What you'll do", d_offer: "What they offer", d_req: "Requirements", ask: "💬 Ask a question",
       c_uop: "Employment contract (UoP)", c_zlecenie: "Umowa zlecenie", c_b2b: "B2B", c_none: "No contract",
@@ -190,15 +190,19 @@
   const errText = (e) => { const k = "e_" + ((e && e.code) || "server"); return T[L][k] ? t(k) : t("e_server"); };
 
   // ───────────────────────── Підказки, вібрація, «Назад» ─────────────────────────
-  let toastTimer = 0;
-  function toast(msg, bad = false) {
+  let toastTimer = 0, toastUntil = 0;
+  function toast(msg, bad = false, ms = 0) {
     const el = $("#toast");
     el.textContent = msg;
     el.classList.toggle("bad", bad);
     el.classList.add("show");
     clearTimeout(toastTimer);
-    toastTimer = setTimeout(() => el.classList.remove("show"), bad ? 3200 : 2300);
+    const d = ms || (bad ? 3200 : 2300);
+    toastUntil = Date.now() + d;
+    toastTimer = setTimeout(() => el.classList.remove("show"), d);
   }
+  // Показати підказку після тієї, що зараз на екрані (щоб не перебити «❤️ Круто!»)
+  const toastNext = (msg, ms) => setTimeout(() => toast(msg, false, ms), Math.max(0, toastUntil - Date.now()));
   const errToast = (e) => { toast(errText(e), true); haptic("err"); };
   function haptic(kind) {
     try {
@@ -562,12 +566,38 @@
       renderDeck();
     }
   }
-  function applyNext(n) {
+  function applyNext(n, noFallback) {
     if (n.status === "not_registered" || n.status === "no_candidate") { boot(); return; }
+    // Під фільтром (місто / категорія) вакансії скінчились — одразу показуємо всі, без зайвих екранів і натискань
+    if (n.status === "empty" && !noFallback && S.cand && S.cand.browse) { showAllInstead(); return; }
     S.status = n.status;
     S.card = n.status === "ok" ? n.card : null;
     if (n.status === "paused" && S.cand) S.cand.paused = true;
     renderDeck();
+  }
+  async function showAllInstead() {
+    const was = filterLabel();
+    S.busy = true;
+    S.status = "loading";
+    S.card = null;
+    renderDeck();
+    try {
+      const j = await api("browse", { mode: "all" });
+      S.busy = false;
+      S.cand.browse = j.browse;
+      const fb = $("#bFilter");
+      if (fb) fb.textContent = filterLabel() + " ▾";
+      let n = j.next;
+      // щойно пропущену вакансію одразу знову не показуємо
+      if (n.status === "ok" && n.card && n.card.is_repeat && n.card.id === S.lastNo) n = { status: "empty", card: null };
+      if (n.status === "ok") toastNext(t("empty_f", { f: was }), 3500);
+      applyNext(n, true);
+    } catch (e) {
+      S.busy = false;
+      S.status = "error";
+      S.err = e;
+      renderDeck();
+    }
   }
   function phHTML(v, onCard) {
     const [em, g1, g2] = CAT_LOOK[v.category] || CAT_LOOK.other;
@@ -598,11 +628,8 @@
       return;
     }
     if (!can) {
-      const b = S.cand && S.cand.browse;
-      deck.innerHTML = `<div class="empty">${coinSvg("")}<h3>${t("empty_h")}</h3><p>${t("empty_p")}</p>` +
-        (b ? `<button class="btn" data-act="browse" data-mode="all">${t("empty_all")}</button>` : "") +
-        `<button class="btn2" data-act="filter">${t("empty_cat")}</button>` +
-        (b !== "city" ? `<button class="btn2" data-act="browse" data-mode="city">${t("empty_city")}</button>` : "") + `</div>`;
+      // Сюди потрапляємо лише коли вакансій немає зовсім (фільтр уже знято) — тож жодних кнопок-фільтрів
+      deck.innerHTML = `<div class="empty">${coinSvg("")}<h3>${t("empty_h")}</h3><p>${t("empty_p")}</p></div>`;
       return;
     }
     deck.innerHTML = `<div class="card ghost">${coinSvg("")}</div><div class="card" id="top">${cardHTML(S.card)}</div>`;
@@ -659,6 +686,7 @@
     if (S.busy || !S.card) return;
     S.busy = true;
     const v = S.card;
+    S.lastNo = liked ? 0 : v.id;
     haptic(liked ? "like" : "tap");
     $("#bNo").disabled = true;
     $("#bYes").disabled = true;
