@@ -293,3 +293,91 @@ img.pvph{max-height:46vh}
 .nnask h3{margin:0 0 6px}
 .nnask p{margin:0 0 14px;color:var(--mute);font-size:14.5px;line-height:1.4}
 .sheet .nnsmall{text-align:center;font-size:12.5px;color:var(--mute);margin:10px 0 0}
+
+/* ── План 7б Г: анімація завантаження ── */
+/* Відкриття: мішок з монетками → одна випадає (грошик) → мішок зав'язується й іде в тінь → грошик дихає */
+#intro{position:fixed;inset:0;z-index:100;background:var(--bgimg);overflow:hidden;transition:opacity .35s ease}
+#intro.bye{opacity:0;pointer-events:none}
+#intro svg{overflow:visible}
+.in-box{position:absolute;left:50%;top:50%;width:300px;height:470px;margin:-250px 0 0 -150px}
+@media(max-height:560px){.in-box{transform:scale(.8)}}
+.in-ttl{position:absolute;left:0;right:0;top:26px;text-align:center;font:800 17px Unbounded,"Segoe UI",sans-serif;color:#FFC21A;opacity:0;animation:inFade .5s ease 1.65s both}
+.in-wait{position:absolute;left:0;right:0;top:420px;text-align:center;color:var(--mute);font-weight:600;font-size:15px;opacity:0;animation:inFade .5s ease 1.75s both}
+.in-wait i{display:inline-block;animation:inDots 1.2s steps(4,end) 2.2s infinite;width:1.2em;text-align:left;font-style:normal;overflow:hidden;vertical-align:bottom;white-space:nowrap}
+@keyframes inDots{0%{width:0}100%{width:1.2em}}
+@keyframes inFade{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+.in-stage{position:absolute;left:0;top:70px;width:300px;height:400px}
+.in-bag{position:absolute;left:70px;top:92px;width:160px;height:170px;transform-origin:50% 100%;animation:inBagIn .42s cubic-bezier(.3,1.7,.5,1) both,inBagBack .6s ease 2s both}
+.in-sq{width:100%;height:100%;transform-origin:50% 100%;animation:inSquash .4s ease-out 1.32s both}
+.in-sway{position:relative;width:100%;height:100%;transform-origin:50% 95%;animation:inSway .75s ease-in-out 1.6s both}
+.in-l{position:absolute;left:0;top:0;width:100%;height:100%}
+.in-l svg{position:absolute;left:0;top:0;width:100%;height:100%;display:block}
+svg.in-l{display:block}
+.in-coins{will-change:transform} /* монетки — окремим шаром, щоб не перемальовувати тканину щокадру */
+@keyframes inBagIn{0%{transform:translateY(-30px) scale(.55,.7);opacity:0}60%{opacity:1}100%{transform:none;opacity:1}}
+@keyframes inSquash{0%,100%{transform:none}35%{transform:scale(1.1,.9)}70%{transform:scale(.96,1.05)}}
+@keyframes inSway{0%,100%{transform:none}25%{transform:rotate(-6deg)}55%{transform:rotate(4.5deg)}80%{transform:rotate(-2deg)}}
+@keyframes inBagBack{from{opacity:1}to{opacity:.32}} /* без розмиття: blur змушував браузер заново малювати тканину — анімація «замерзала» на ~1 с */
+.in-op{transform-origin:80px 92px;animation:inOpClose .2s ease-in 1.32s both}
+.in-cl{transform-origin:80px 84px;animation:inClGrow .34s ease-out 1.36s both}
+.in-bo{animation:inFadeOut .2s ease-in 1.32s both}
+.in-bc{animation:inFadeInB .22s ease-out 1.34s both}
+@keyframes inFadeOut{from{opacity:1}to{opacity:0}}
+@keyframes inFadeInB{from{opacity:0}to{opacity:1}}
+@keyframes inOpClose{from{transform:none;opacity:1}to{transform:scale(.62,.25);opacity:0}}
+@keyframes inClGrow{0%{transform:scale(.6,.2);opacity:0}55%{transform:scale(1.06,1.14);opacity:1}100%{transform:none;opacity:1}}
+.in-pile{animation:inBoil .3s ease-in-out infinite alternate}
+@keyframes inBoil{to{transform:translateY(-2px)}}
+.in-pc{transform-box:fill-box;transform-origin:center;animation:inPop .56s var(--dl) 2 both}
+@keyframes inPop{
+  0%{transform:translate(0,0) rotate(0);animation-timing-function:cubic-bezier(.2,.7,.4,1)}
+  45%{transform:translate(var(--dx),var(--h)) rotate(160deg);animation-timing-function:cubic-bezier(.55,0,.85,.5)}
+  100%{transform:translate(calc(var(--dx)*1.7),2px) rotate(320deg)}}
+.in-glow{position:absolute;left:60px;top:176px;width:180px;height:180px;border-radius:50%;background:radial-gradient(closest-side,rgba(255,194,26,.42),rgba(255,194,26,0));opacity:0;
+  animation:inGlowIn .6s ease 1.75s forwards,gwGlow 1.8s ease-in-out 2.3s infinite}
+@keyframes inGlowIn{to{opacity:1}}
+.in-hero{position:absolute;left:102px;top:102px;width:96px;height:96px;animation:inHx 1.45s .72s both}
+.in-hy{position:absolute;inset:0;animation:inHy 1.45s .72s both}
+.in-rz{width:100%;height:100%;animation:inRz 1.45s .72s both}
+.in-br{width:100%;height:100%;animation:gwBreathe 1.8s ease-in-out 2.2s infinite}
+.in-sp{width:100%;height:100%;animation:gwSpinY 3.6s 2.75s infinite}
+.in-hero svg{width:100%;height:100%;display:block}
+@keyframes inHx{0%{transform:translateX(0);animation-timing-function:linear}40%{transform:translateX(-105px);animation-timing-function:cubic-bezier(.25,.7,.35,1)}74%,100%{transform:translateX(0)}}
+@keyframes inHy{
+  0%{transform:translateY(-4px) scale(.26);opacity:0;animation-timing-function:cubic-bezier(.2,.7,.4,1)}
+  5%{opacity:1}
+  19%{transform:translateY(-96px) scale(.5);animation-timing-function:cubic-bezier(.55,0,.9,.55)}
+  40%{transform:translateY(116px) scale(.96);animation-timing-function:cubic-bezier(.2,.7,.4,1)}
+  46%{transform:translateY(100px) scale(.98);animation-timing-function:cubic-bezier(.55,0,.9,.55)}
+  52%,100%{transform:translateY(116px) scale(1);opacity:1}}
+@keyframes inRz{0%{transform:rotate(0);animation-timing-function:linear}40%{transform:rotate(-490deg);animation-timing-function:cubic-bezier(.25,.7,.35,1)}74%{transform:rotate(-360deg)}83%{transform:rotate(-352deg)}91%{transform:rotate(-363deg)}100%{transform:rotate(-360deg)}}
+.in-shadow{position:absolute;left:16px;top:206px;width:64px;height:12px;border-radius:50%;background:radial-gradient(closest-side,rgba(0,0,0,.55),rgba(0,0,0,0));
+  animation:inShIn 1.45s .72s both,inShBreathe 1.8s ease-in-out 2.2s infinite}
+@keyframes inShIn{0%,36%{opacity:0}42%,100%{opacity:1}}
+@keyframes inShBreathe{0%,100%{transform:scaleX(1)}50%{transform:scaleX(1.12)}}
+.in-calm{display:none;position:absolute;left:0;right:0;top:170px;justify-content:center}
+.in-calm .wcoin{width:110px;height:110px}
+.in-calm .wglow{inset:-36px}
+/* Коротке очікування — лише грошик: дихає, час від часу обертається, м'яке сяйво */
+.wcoin{width:84px;height:84px;position:relative;flex:none}
+.wcoin svg{width:100%;height:100%;display:block}
+.wglow{position:absolute;inset:-34px;border-radius:50%;background:radial-gradient(closest-side,rgba(255,194,26,.33),rgba(255,194,26,0));animation:gwGlow 1.8s ease-in-out infinite}
+.wbr{width:100%;height:100%;animation:gwBreathe 1.8s ease-in-out infinite}
+.wsp{width:100%;height:100%;animation:gwSpinY 3.6s infinite}
+@keyframes gwBreathe{0%,100%{transform:scale(1,1)}50%{transform:scale(1.08,.97)}}
+@keyframes gwSpinY{0%,68%{transform:perspective(520px) rotateY(0)}68%{animation-timing-function:cubic-bezier(.45,0,.3,1)}100%{transform:perspective(520px) rotateY(360deg)}}
+@keyframes gwGlow{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.7;transform:scale(1.08)}}
+@keyframes gwSoft{0%,100%{opacity:.45}50%{opacity:1}}
+.card.ghost.load{opacity:1;transform:none;background:rgba(10,31,92,.55);border:1px solid var(--line);box-shadow:none;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:16px}
+.card.ghost.load svg{width:100%;height:100%;opacity:1}
+.card.ghost.load p{margin:0;color:var(--mute);font-size:14px;font-weight:600}
+.ldr .wcoin svg{width:100%;height:100%}
+/* «Менше анімацій» у телефоні: без мішка — грошик стоїть і лише м'яко світиться */
+@media(prefers-reduced-motion:reduce){
+  .in-stage,.in-ttl{display:none}
+  .in-calm{display:flex}
+  .in-wait{animation:none;opacity:1;top:302px}
+  .in-wait i{animation:none}
+  .wbr,.wsp{animation:none!important}
+  .wglow{animation:gwSoft 2.4s ease-in-out infinite}
+}

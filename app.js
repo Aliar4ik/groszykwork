@@ -32,7 +32,7 @@
 
   const T = {
     uk: {
-      loading: "Завантаження…", nogram_h: "Відкрий через Telegram", nogram_p: "Це міні-застосунок бота @GroszykWorkBot. Відкрий бота й натисни «Відкрити».", nogram_b: "Перейти до бота",
+      loading: "Завантаження…", intro_wait: "Шукаємо для тебе роботу", load_job: "Вантажимо вакансію…", nogram_h: "Відкрий через Telegram", nogram_p: "Це міні-застосунок бота @GroszykWorkBot. Відкрий бота й натисни «Відкрити».", nogram_b: "Перейти до бота",
       err_h: "Не вдалося завантажити", retry: "Спробувати ще",
       hero_h: "Робота в Польщі без резюме", hero_p: "Гортай вакансії, як анкети. Сподобалась — тисни ❤, і ми з тобою зв'яжемось.",
       s1b: "Анкета за хвилину", s1s: "Ім'я, вік, місто й фото. Резюме не треба",
@@ -81,7 +81,7 @@
       my_admin: "❤️ Мої відгуки",
     },
     pl: {
-      loading: "Ładowanie…", nogram_h: "Otwórz przez Telegram", nogram_p: "To mini-aplikacja bota @GroszykWorkBot. Otwórz bota i naciśnij „Otwórz”.", nogram_b: "Przejdź do bota",
+      loading: "Ładowanie…", intro_wait: "Szukamy dla Ciebie pracy", load_job: "Ładujemy ofertę…", nogram_h: "Otwórz przez Telegram", nogram_p: "To mini-aplikacja bota @GroszykWorkBot. Otwórz bota i naciśnij „Otwórz”.", nogram_b: "Przejdź do bota",
       err_h: "Nie udało się załadować", retry: "Spróbuj ponownie",
       hero_h: "Praca w Polsce bez CV", hero_p: "Przeglądaj oferty jak profile. Podoba się — kliknij ❤, a my się z Tobą skontaktujemy.",
       s1b: "Profil w minutę", s1s: "Imię, wiek, miasto i zdjęcie. CV nie jest potrzebne",
@@ -130,7 +130,7 @@
       my_admin: "❤️ Moje zgłoszenia",
     },
     en: {
-      loading: "Loading…", nogram_h: "Open via Telegram", nogram_p: "This is the mini app of @GroszykWorkBot. Open the bot and tap “Open”.", nogram_b: "Go to the bot",
+      loading: "Loading…", intro_wait: "Finding you a job", load_job: "Loading the job…", nogram_h: "Open via Telegram", nogram_p: "This is the mini app of @GroszykWorkBot. Open the bot and tap “Open”.", nogram_b: "Go to the bot",
       err_h: "Couldn't load", retry: "Try again",
       hero_h: "Jobs in Poland, no CV needed", hero_p: "Swipe jobs like profiles. Like one — tap ❤ and we'll get in touch.",
       s1b: "Profile in a minute", s1s: "Name, age, city and a photo. No CV needed",
@@ -203,9 +203,43 @@
   const catLabel = (c) => CAT_LABEL[L][c] || c;
   const spokenLabel = (x) => SPOKEN_LABEL[L][x] || x;
   const ver = (v) => { try { return !!(tg && tg.isVersionAtLeast && tg.isVersionAtLeast(v)); } catch { return false; } };
-  function setLang(l) { L = T[l] ? l : "uk"; document.documentElement.lang = L; }
+  function setLang(l) { L = T[l] ? l : "uk"; document.documentElement.lang = L; try { localStorage.setItem("gw_lang", L); } catch { /* приватний режим */ } }
   const guessLang = () => { const n = (navigator.language || "").toLowerCase(); return n.startsWith("pl") ? "pl" : n.startsWith("en") ? "en" : "uk"; };
   const coinSvg = (cls) => `<svg class="${cls}"><use href="#coin"/></svg>`;
+  // Коротке очікування (план 7б Г, «лише грошик»): грошик дихає, час від часу обертається
+  const waitCoin = () => `<div class="wcoin"><div class="wglow"></div><div class="wbr"><div class="wsp"><svg><use href="#coin"/></svg></div></div></div>`;
+
+  // ───────────────────────── Анімація відкриття ─────────────────────────
+  // Сцена стоїть прямо в index.html (#intro) і починається одразу. Прибираємо її, коли і дані готові,
+  // і грошик докотився до центру (кінець руху inHx, ~2,2 с) — або раніше, якщо людина торкнулась екрана.
+  const intro = $("#intro");
+  const REDUCED = (() => { try { return matchMedia("(prefers-reduced-motion: reduce)").matches; } catch { return false; } })();
+  let introOn = !!intro, introGoneOk;
+  const introGone = new Promise((ok) => { introGoneOk = ok; });
+  const introPlayed = new Promise((ok) => {
+    if (!intro || REDUCED) { ok(); return; }
+    intro.addEventListener("animationend", (e) => { if (e.animationName === "inHx") ok(); });
+    try { // те саме іншим способом — на випадок, якщо подія не прийде
+      const a = intro.getAnimations && intro.getAnimations({ subtree: true }).find((x) => x.animationName === "inHx");
+      if (a && a.finished) a.finished.then(ok, ok);
+    } catch { /* старий браузер — лишається подія й запасний вихід */ }
+    intro.addEventListener("click", () => ok());
+    setTimeout(ok, 3000); // запасний вихід, якщо анімації в телефоні вимкнені
+  });
+  function introHide() {
+    if (!introOn) return;
+    introOn = false;
+    intro.classList.add("bye");
+    setTimeout(() => { intro.remove(); introGoneOk(); }, 360);
+  }
+  if (intro) {
+    // Мова підпису — з минулого разу або з мови Telegram (сервер ще не відповів)
+    let il = "";
+    try { il = localStorage.getItem("gw_lang") || ""; } catch { /* нічого */ }
+    if (!T[il]) { const c = ((tg && tg.initDataUnsafe && tg.initDataUnsafe.user && tg.initDataUnsafe.user.language_code) || "").toLowerCase(); il = c.startsWith("pl") ? "pl" : c.startsWith("en") ? "en" : "uk"; }
+    const w = $("#inWait");
+    if (w) w.textContent = T[il].intro_wait;
+  }
   const avaInner = (url) => (url ? `<img src="${esc(url)}" alt="">` : `<span class="ph0">📷</span>`);
   const chip = (label, on, act, val) => `<button type="button" class="chip${on ? " on" : ""}" data-act="${act}" data-v="${esc(val)}">${esc(label)}</button>`;
 
@@ -231,6 +265,7 @@
   // ───────────────────────── Підказки, вібрація, «Назад» ─────────────────────────
   let toastTimer = 0, toastUntil = 0;
   function toast(msg, bad = false, ms = 0) {
+    if (introOn) { introGone.then(() => toast(msg, bad, ms)); return; } // інакше підказка загубиться під анімацією
     const el = $("#toast");
     el.textContent = msg;
     el.classList.toggle("bad", bad);
@@ -308,7 +343,7 @@
   document.addEventListener("error", (e) => { if (e.target && e.target.tagName === "IMG") e.target.classList.add("broken"); }, true);
 
   // ───────────────────────── Старт ─────────────────────────
-  function viewLoading() { screen(`<div class="center">${coinSvg("spin")}<p>${t("loading")}</p></div>`); }
+  function viewLoading() { screen(`<div class="center">${waitCoin()}<p>${t("loading")}</p></div>`); }
   function viewNoTg() {
     screen(`<div class="center">${coinSvg("coin")}<h2>${t("nogram_h")}</h2><p>${t("nogram_p")}</p>` +
       `<a class="btn" href="${BOT_URL}" style="text-decoration:none">${t("nogram_b")}</a></div>`);
@@ -319,8 +354,8 @@
   ACT.retry = () => boot();
 
   async function boot() {
-    if (!tg || !tg.initData) { setLang(guessLang()); viewNoTg(); return; }
-    viewLoading();
+    if (!tg || !tg.initData) { setLang(guessLang()); introHide(); viewNoTg(); return; }
+    if (!introOn) viewLoading();
     try {
       const j = await api("me");
       S.isAdmin = !!j.is_admin;
@@ -343,7 +378,9 @@
         if (nnOff && S.cand && S.cand.registered) nnOffFromChat();
       }
       else viewWelcome();
+      if (introOn) { await introPlayed; introHide(); }
     } catch (e) {
+      introHide();
       viewError(e);
     }
   }
@@ -680,7 +717,7 @@
     if (rep) maybeAskNn();
     $("#bNo").disabled = !can || S.busy;
     $("#bYes").disabled = !can || S.busy;
-    if (S.status === "loading") { deck.innerHTML = `<div class="card ghost">${coinSvg("spin")}</div>`; return; }
+    if (S.status === "loading") { deck.innerHTML = `<div class="card ghost load">${waitCoin()}<p>${t("load_job")}</p></div>`; return; }
     if (S.status === "error") {
       deck.innerHTML = `<div class="empty">${coinSvg("")}<h3>${t("err_h")}</h3><p>${esc(errText(S.err))}</p><button class="btn" data-act="reload">${t("retry")}</button></div>`;
       return;
@@ -999,7 +1036,7 @@
       if (box) box.innerHTML = `<div class="empty inl">${coinSvg("")}<h3>${t("err_h")}</h3><p>${esc(errText(e))}</p><button class="btn" data-act="myReload">${t("retry")}</button></div>`;
     }
   }
-  const myBody = () => `<div class="h2">${t("my_h")}</div><p class="sub">${t("my_sub")}</p><div id="myList"><div class="ldr">${coinSvg("spin")}</div></div>`;
+  const myBody = () => `<div class="h2">${t("my_h")}</div><p class="sub">${t("my_sub")}</p><div id="myList"><div class="ldr">${waitCoin()}</div></div>`;
   function renderMy() {
     $("#pane").innerHTML = `<div class="body"><div class="pad">${myBody()}</div></div>`;
     fillMy();
@@ -1119,7 +1156,7 @@
   let admSeq = 0; // щоб відповідь сервера для старої вкладки не намалювалась поверх нової
   async function admLoad(tab, title, action, data, retryAct) {
     const my = ++admSeq;
-    admPane(`<div class="h2">${title}</div><div class="ldr">${coinSvg("spin")}</div>`);
+    admPane(`<div class="h2">${title}</div><div class="ldr">${waitCoin()}</div>`);
     try {
       const j = await api(action, data);
       return my === admSeq && S.tab === tab ? j : null;
