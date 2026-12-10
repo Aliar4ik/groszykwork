@@ -129,7 +129,7 @@ input:focus,textarea:focus{border-color:var(--on)}
 .act:active{transform:scale(.92)}
 .act:disabled{opacity:.4}
 .empty{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;gap:9px;padding:8px 6px}
-.empty svg{width:90px;height:90px}
+.empty>svg{width:90px;height:90px}
 .empty h3{font:700 18px/1.2 Unbounded,"Segoe UI",sans-serif;margin:0}
 .empty p{margin:0 0 6px;font-size:14px;color:var(--mute)}
 .empty .btn,.empty .btn2{padding:12px;font-size:15px;max-width:320px}
@@ -380,4 +380,40 @@ svg.in-l{display:block}
   .in-wait i{animation:none}
   .wbr,.wsp{animation:none!important}
   .wglow{animation:gwSoft 2.4s ease-in-out infinite}
+}
+
+/* ── Порожнє «Гортати»: грошик з лупою шукає нові вакансії — газета → сайт → оголошення, по колу (3,2 с на сторінку) ── */
+.srst{position:relative;width:262px;height:212px;flex:none}
+.srst svg{overflow:visible}
+.srdoc{position:absolute;inset:0;animation:srDoc 9.6s calc(3.2s*var(--i)) infinite both}
+.srdoc>svg,.srmag>svg{position:absolute;left:0;top:0;width:100%;height:100%;display:block}
+.srsh{position:absolute;left:31px;top:27px;width:170px;height:130px;border-radius:6px;background:rgba(0,0,0,.4);filter:blur(5px)}
+@keyframes srDoc{
+  0%{transform:translateX(250px) rotate(9deg);opacity:0;animation-timing-function:cubic-bezier(.2,.8,.3,1.15)}
+  1.5%{opacity:1}
+  4.7%{transform:none;opacity:1}
+  28.6%{transform:none;opacity:1;animation-timing-function:cubic-bezier(.5,0,.9,.5)}
+  33.3%,100%{transform:translateX(-290px) rotate(-16deg);opacity:0}}
+/* під лупою — та сама сторінка, збільшена в 1,8 раза */
+.srmag{position:absolute;inset:0;transform:scale(1.8);animation:srMag 3.2s ease-in-out infinite both,srMagShow 3.2s linear infinite both}
+@keyframes srMag{0%{transform-origin:184px 134px;clip-path:circle(12.22px at 184px 134px);-webkit-clip-path:circle(12.22px at 184px 134px)}14%{transform-origin:184px 134px;clip-path:circle(12.22px at 184px 134px);-webkit-clip-path:circle(12.22px at 184px 134px)}24%{transform-origin:64px 54px;clip-path:circle(12.22px at 64px 54px);-webkit-clip-path:circle(12.22px at 64px 54px)}30%{transform-origin:64px 54px;clip-path:circle(12.22px at 64px 54px);-webkit-clip-path:circle(12.22px at 64px 54px)}42%{transform-origin:152px 52px;clip-path:circle(12.22px at 152px 52px);-webkit-clip-path:circle(12.22px at 152px 52px)}48%{transform-origin:152px 52px;clip-path:circle(12.22px at 152px 52px);-webkit-clip-path:circle(12.22px at 152px 52px)}60%{transform-origin:72px 110px;clip-path:circle(12.22px at 72px 110px);-webkit-clip-path:circle(12.22px at 72px 110px)}64%{transform-origin:72px 110px;clip-path:circle(12.22px at 72px 110px);-webkit-clip-path:circle(12.22px at 72px 110px)}72%{transform-origin:160px 114px;clip-path:circle(12.22px at 160px 114px);-webkit-clip-path:circle(12.22px at 160px 114px)}75%{transform-origin:160px 114px;clip-path:circle(12.22px at 160px 114px);-webkit-clip-path:circle(12.22px at 160px 114px)}82%{transform-origin:184px 134px;clip-path:circle(12.22px at 184px 134px);-webkit-clip-path:circle(12.22px at 184px 134px)}100%{transform-origin:184px 134px;clip-path:circle(12.22px at 184px 134px);-webkit-clip-path:circle(12.22px at 184px 134px)}}
+@keyframes srMagShow{0%,13%{opacity:0}18%,77%{opacity:1}81%,100%{opacity:0}}
+.srunit{position:absolute;left:-40px;top:-40px;width:120px;height:120px;animation:srUnit 3.2s ease-in-out infinite both}
+.srunit>svg{display:block}
+@keyframes srUnit{0%{transform:translate(184px,134px)}14%{transform:translate(184px,134px)}24%{transform:translate(64px,54px)}30%{transform:translate(64px,54px)}42%{transform:translate(152px,52px)}48%{transform:translate(152px,52px)}60%{transform:translate(72px,110px)}64%{transform:translate(72px,110px)}72%{transform:translate(160px,114px)}75%{transform:translate(160px,114px)}82%{transform:translate(184px,134px)}100%{transform:translate(184px,134px)}}
+.srcw,.srbob,.srshake{transform-box:fill-box;transform-origin:50% 50%}
+.srbob{animation:srBob .4s ease-in-out infinite alternate}
+@keyframes srBob{to{transform:translateY(-2px)}}
+/* «не те» — грошик хитає головою, сторінка відлітає, приїжджає наступна */
+.srshake{animation:srShake 3.2s ease-in-out infinite both}
+@keyframes srShake{0%,80%{transform:none}82.5%{transform:rotate(-11deg)}85%{transform:rotate(10deg)}87.5%{transform:rotate(-7deg)}90%,100%{transform:none}}
+/* невисокий екран — сцену трохи зменшуємо, щоб тексти й кнопка вмістились */
+@media(max-height:700px){.srst{transform:scale(.8);margin:-21px -26px}}
+@media(max-height:600px){.srst{transform:scale(.62);margin:-40px -50px}}
+/* «Менше анімацій»: грошик з лупою стоїть над газетою */
+@media(prefers-reduced-motion:reduce){
+  .srdoc,.srmag,.srunit,.srbob,.srshake{animation:none!important}
+  .srdoc+.srdoc{display:none}
+  .srunit{transform:translate(118px,84px)}
+  .srmag{transform-origin:118px 84px;clip-path:circle(12.22px at 118px 84px);-webkit-clip-path:circle(12.22px at 118px 84px)}
 }

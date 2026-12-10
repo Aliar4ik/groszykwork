@@ -209,6 +209,12 @@
   // Коротке очікування (план 7б Г, «лише грошик»): грошик дихає, час від часу обертається
   const waitCoin = () => `<div class="wcoin"><div class="wglow"></div><div class="wbr"><div class="wsp"><svg><use href="#coin"/></svg></div></div></div>`;
 
+  // Порожнє «Гортати»: грошик з лупою по черзі переглядає газету, сайт і оголошення (малюнки — у index.html)
+  const searchAnim = () => `<div class="srst" aria-hidden="true">` +
+    ["np", "web", "cl"].map((k, i) => `<div class="srdoc" style="--i:${i}"><div class="srsh"></div><svg viewBox="0 0 262 212"><use href="#d_${k}"/></svg>` +
+      `<div class="srmag"><svg viewBox="0 0 262 212"><use href="#d_${k}"/></svg></div></div>`).join("") +
+    `<div class="srunit"><svg viewBox="-40 -40 120 120" width="120" height="120"><g class="srcw"><g class="srbob"><g class="srshake"><svg x="16" y="16" width="60" height="60"><use href="#coin"/></svg></g></g></g><path d="M15.5 15.5L30 30" stroke="#1B2238" stroke-width="7" stroke-linecap="round"/><path d="M15.5 15.5L18.5 18.5" stroke="#E8A600" stroke-width="7.4"/><circle cx="31" cy="31" r="5.4" fill="#FFC21A" stroke="#B07A00" stroke-width="1.4"/><path d="M28 29.5q3-2.5 5.5 0" fill="none" stroke="#B07A00" stroke-width="1"/><circle r="22" fill="rgba(200,225,255,.16)"/><circle r="23.5" fill="none" stroke="#1B2238" stroke-width="4.5"/><circle r="21" fill="none" stroke="#E8A600" stroke-width="1.6"/><path d="M-14 -9a17 17 0 0 1 10-8" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" opacity=".75"/></svg></div></div>`;
+
   // ───────────────────────── Анімація відкриття ─────────────────────────
   // Сцена стоїть прямо в index.html (#intro) і починається одразу. Прибираємо її, коли і дані готові,
   // і грошик докотився до центру (кінець руху inHx, ~2,2 с) — або раніше, якщо людина торкнулась екрана.
@@ -729,7 +735,7 @@
     if (!can) {
       // Сюди потрапляємо лише коли вакансій немає зовсім (фільтр уже знято) — тож жодних кнопок-фільтрів
       const c = S.cand || {};
-      deck.innerHTML = `<div class="empty">${coinSvg("")}<h3>${t("empty_h")}</h3><p>${t("empty_p")}</p>` +
+      deck.innerHTML = `<div class="empty">${searchAnim()}<h3>${t("empty_h")}</h3><p>${t("empty_p")}</p>` +
         (c.notify_new ? `<p class="nnon">${esc(t("nn_on", { city: c.city || "" }))}</p>` : `<button class="btn" data-act="nnOn">${t("nn_btn")}</button>`) + `</div>`;
       return;
     }
