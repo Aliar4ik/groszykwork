@@ -256,3 +256,32 @@ input:focus,textarea:focus{border-color:var(--on)}
 .pvcard .card{touch-action:auto;cursor:default}
 img.big{width:100%;max-height:70vh;object-fit:contain;background:#000;display:block;flex:none}
 @media(prefers-reduced-motion:reduce){.card,.toast,.repbar,.sw,.sw::after,.sheet,.scrim,.layer,.spin{transition:none!important;animation:none!important}}
+/* ── План 7б: «Про себе», «Як мене бачить роботодавець», «Мої відгуки», «Не підійшло» ── */
+.opt0{font-style:normal;font-weight:600;opacity:.75}
+.cnt2{font-size:12px;color:var(--mute);text-align:right;margin-top:4px}
+.fld.bad textarea{border-color:var(--bad)}
+.li.col{flex-direction:column;align-items:flex-start;gap:4px}
+.li.col p{margin:0;font-weight:600;line-height:1.4;overflow-wrap:anywhere;white-space:pre-line}
+.li.go{width:100%;background:none;border:0;border-top:1px solid var(--line);color:var(--ink);font:inherit;font-size:14px;cursor:pointer;text-align:left}
+.li.go span{color:var(--ink);font-weight:700}
+.li.go b{color:var(--mute);font-size:20px;line-height:1}
+.pvbtn{margin-bottom:10px;padding:12px;font-size:15px}
+img.pvph{max-height:46vh}
+.pvsub{margin-top:2px}
+.about.me{background:transparent;border:1px dashed var(--line);color:var(--ink);white-space:pre-line}
+.nnon{font-weight:700;color:var(--ok)!important;max-width:320px}
+.myv{background:var(--surf);border:1px solid var(--line);border-radius:18px;padding:12px;margin-bottom:10px}
+.mtop{display:flex;gap:12px;align-items:center}
+.myv .mtop .mem{flex:none;width:48px;height:48px;border-radius:14px;display:grid;place-items:center;font-size:26px}
+.myv b{display:block;font-size:15px;overflow-wrap:anywhere}
+.myv .mtop span{display:block;font-size:13px;color:var(--mute)}
+.mst{margin-top:10px;font-weight:800;font-size:14px;padding:8px 10px;border-radius:12px;background:var(--chip);color:var(--chipInk)}
+.myv.rejected .mst{background:rgba(255,122,122,.14);color:#FFB4B4}
+.myv.contacted .mst,.myv.invited .mst{background:rgba(255,194,26,.16);color:var(--ok)}
+.mnote{font-size:13px;color:var(--mute);margin-top:8px;line-height:1.35}
+.myv .btn{margin-top:10px;padding:11px;font-size:15px}
+.cand.rej{opacity:.75}
+.mark.no{color:#FF9C9C;border-color:rgba(255,122,122,.45)}
+.rejl{grid-column:1/-1;font-size:13px;font-weight:700;color:#FF9C9C;padding:2px 2px 0}
+.mini.inv{grid-column:1/-1}
+.tagx{display:inline-block;font-style:normal;font-size:12px;font-weight:800;padding:2px 8px;border-radius:99px;background:var(--chip);color:var(--ok);margin-left:6px;vertical-align:2px}

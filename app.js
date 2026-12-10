@@ -66,6 +66,18 @@
       e_too_many_today: "На сьогодні досить питань — спробуй завтра", e_bad_vacancy: "Цієї вакансії вже немає",
       pr_active: "Анкета активна", pr_paused: "Анкета вимкнена", pr_langs: "Мови", pr_cats: "Шукаю", pr_phone: "Телефон", pr_settings: "Налаштування",
       bc_b: "Розсилки", bc_s: "Новини й термінові вакансії", on_b: "Анкета увімкнена", on_s: "Вимкнеш — вакансії й розсилки не приходять", lang_b: "Мова", edit: "Редагувати анкету",
+      about_l: "Про себе", about_opt: "(за бажанням)", about_ph: "Наприклад: маю водійські права, є досвід на складі, швидко вчуся", e_bad_about: "Задовго — до 300 знаків",
+      pr_about: "Про себе", about_add: "✍️ Додати",
+      pv_btn: "👁 Як мене бачить роботодавець", pv_h: "Так тебе бачить роботодавець", pv_sub: "Цю анкету отримує роботодавець, коли ти натискаєш ❤ на його вакансії",
+      pv_age: "{n} р.", pv_langs: "Мови", pv_cats: "Шукає", pv_city: "Місто", pv_phone: "Телефон", pv_nophone: "не вказано", pv_nonick: "без @ніка", pv_close: "Закрити",
+      nn_btn: "🔔 Повідомити, коли з'являться нові", nn_on: "🔔 Напишемо, щойно в {city} з'являться нові вакансії", nn_done: "✅ Готово! Напишемо, щойно в {city} з'являться нові вакансії",
+      nn_b: "Нові вакансії в моєму місті", nn_s: "Повідомлення, коли в {city} з'являться нові",
+      tab_my: "Відгуки", my_h: "Мої відгуки", my_sub: "Вакансії, які тобі сподобались, і що з ними зараз", my_empty_h: "Тут поки порожньо", my_empty_p: "Натисни ❤ на вакансії — і вона з'явиться тут", my_go: "Гортати вакансії",
+      s_waiting: "⏳ Розглядаємо", s_contacted: "📞 Ми з тобою зв'язались", s_rejected: "❌ Цього разу не підійшло", s_invited: "💌 Тебе запрошують знову", s_closed: "🔒 Вакансію вже закрито",
+      r_polish: "потрібна польська мова", r_experience: "потрібен досвід", r_filled: "на цю вакансію вже знайшли людину", r_schedule: "не підійшов графік або вік",
+      relike: "🔁 Відгукнутися ще раз", relike_hint: "Онови анкету (фото, «про себе», мови) — і зможеш відгукнутися ще раз", relike_used: "Другу спробу вже використано", relike_done: "🔁 Готово! Ми знову розглянемо тебе на цю вакансію",
+      e_profile_unchanged: "Спершу онови анкету: фото, «про себе», мови чи роботу", e_relike_used: "Другу спробу вже використано", e_not_rejected: "Цей відгук ще розглядають", e_paused: "Спершу увімкни анкету в профілі",
+      my_admin: "❤️ Мої відгуки",
     },
     pl: {
       loading: "Ładowanie…", nogram_h: "Otwórz przez Telegram", nogram_p: "To mini-aplikacja bota @GroszykWorkBot. Otwórz bota i naciśnij „Otwórz”.", nogram_b: "Przejdź do bota",
@@ -102,6 +114,18 @@
       e_too_many_today: "Na dziś wystarczy pytań — spróbuj jutro", e_bad_vacancy: "Tej oferty już nie ma",
       pr_active: "Profil aktywny", pr_paused: "Profil wyłączony", pr_langs: "Języki", pr_cats: "Szukam", pr_phone: "Telefon", pr_settings: "Ustawienia",
       bc_b: "Wiadomości", bc_s: "Nowości i pilne oferty", on_b: "Profil włączony", on_s: "Wyłączysz — nie dostaniesz ofert ani wiadomości", lang_b: "Język", edit: "Edytuj profil",
+      about_l: "O sobie", about_opt: "(opcjonalnie)", about_ph: "Np.: mam prawo jazdy, doświadczenie w magazynie, szybko się uczę", e_bad_about: "Za długo — do 300 znaków",
+      pr_about: "O sobie", about_add: "✍️ Dodaj",
+      pv_btn: "👁 Jak widzi mnie pracodawca", pv_h: "Tak widzi Cię pracodawca", pv_sub: "Ten profil dostaje pracodawca, gdy naciśniesz ❤ przy jego ofercie",
+      pv_age: "{n} l.", pv_langs: "Języki", pv_cats: "Szuka", pv_city: "Miasto", pv_phone: "Telefon", pv_nophone: "nie podano", pv_nonick: "bez @nicku", pv_close: "Zamknij",
+      nn_btn: "🔔 Powiadom o nowych ofertach", nn_on: "🔔 Napiszemy, gdy w {city} pojawią się nowe oferty", nn_done: "✅ Gotowe! Napiszemy, gdy w {city} pojawią się nowe oferty",
+      nn_b: "Nowe oferty w moim mieście", nn_s: "Powiadomienie, gdy w {city} pojawią się nowe",
+      tab_my: "Zgłoszenia", my_h: "Moje zgłoszenia", my_sub: "Oferty, które Ci się spodobały, i co się z nimi dzieje", my_empty_h: "Na razie pusto", my_empty_p: "Naciśnij ❤ przy ofercie — pojawi się tutaj", my_go: "Przeglądaj oferty",
+      s_waiting: "⏳ Rozpatrujemy", s_contacted: "📞 Skontaktowaliśmy się z Tobą", s_rejected: "❌ Tym razem się nie udało", s_invited: "💌 Zapraszamy ponownie", s_closed: "🔒 Oferta jest już zamknięta",
+      r_polish: "potrzebny jest język polski", r_experience: "potrzebne jest doświadczenie", r_filled: "na tę ofertę już znaleziono osobę", r_schedule: "nie pasuje grafik lub wiek",
+      relike: "🔁 Zgłoś się ponownie", relike_hint: "Zaktualizuj profil (zdjęcie, „O sobie”, języki) — i zgłoś się ponownie", relike_used: "Druga próba już wykorzystana", relike_done: "🔁 Gotowe! Rozpatrzymy Cię ponownie",
+      e_profile_unchanged: "Najpierw zaktualizuj profil: zdjęcie, „O sobie”, języki lub pracę", e_relike_used: "Druga próba już wykorzystana", e_not_rejected: "To zgłoszenie jest jeszcze rozpatrywane", e_paused: "Najpierw włącz profil",
+      my_admin: "❤️ Moje zgłoszenia",
     },
     en: {
       loading: "Loading…", nogram_h: "Open via Telegram", nogram_p: "This is the mini app of @GroszykWorkBot. Open the bot and tap “Open”.", nogram_b: "Go to the bot",
@@ -138,6 +162,18 @@
       e_too_many_today: "That's enough questions for today — try tomorrow", e_bad_vacancy: "This job is no longer available",
       pr_active: "Profile active", pr_paused: "Profile off", pr_langs: "Languages", pr_cats: "Looking for", pr_phone: "Phone", pr_settings: "Settings",
       bc_b: "Messages", bc_s: "News and urgent jobs", on_b: "Profile on", on_s: "Turn it off — no jobs or messages", lang_b: "Language", edit: "Edit profile",
+      about_l: "About me", about_opt: "(optional)", about_ph: "E.g.: I have a driving licence, warehouse experience, I learn fast", e_bad_about: "Too long — up to 300 characters",
+      pr_about: "About me", about_add: "✍️ Add",
+      pv_btn: "👁 How employers see me", pv_h: "This is how employers see you", pv_sub: "Employers get this profile when you tap ❤ on their job",
+      pv_age: "{n} y.o.", pv_langs: "Languages", pv_cats: "Looking for", pv_city: "City", pv_phone: "Phone", pv_nophone: "not given", pv_nonick: "no @username", pv_close: "Close",
+      nn_btn: "🔔 Notify me about new jobs", nn_on: "🔔 We'll message you when new jobs appear in {city}", nn_done: "✅ Done! We'll message you when new jobs appear in {city}",
+      nn_b: "New jobs in my city", nn_s: "A message when new jobs appear in {city}",
+      tab_my: "Applied", my_h: "My applications", my_sub: "Jobs you liked and what's happening with them", my_empty_h: "Nothing here yet", my_empty_p: "Tap ❤ on a job — it will appear here", my_go: "Browse jobs",
+      s_waiting: "⏳ Under review", s_contacted: "📞 We've contacted you", s_rejected: "❌ Didn't work out this time", s_invited: "💌 You're invited again", s_closed: "🔒 This job is already closed",
+      r_polish: "Polish is required", r_experience: "experience is required", r_filled: "the position has already been filled", r_schedule: "the schedule or age doesn't fit",
+      relike: "🔁 Apply again", relike_hint: "Update your profile (photo, “About me”, languages) and you can apply again", relike_used: "Second try already used", relike_done: "🔁 Done! We'll consider you again",
+      e_profile_unchanged: "First update your profile: photo, “About me”, languages or jobs", e_relike_used: "Second try already used", e_not_rejected: "This application is still under review", e_paused: "First turn your profile on",
+      my_admin: "❤️ My applications",
     },
   };
 
@@ -148,7 +184,7 @@
   };
   // Яку сторінку відкрити одразу: ?p=… з кнопки в повідомленні бота (напр., «📋 Відгуки в застосунку»)
   const START_PAGE = (() => { try { return new URLSearchParams(location.search).get("p") || (tg && tg.initDataUnsafe && tg.initDataUnsafe.start_param) || ""; } catch { return ""; } })();
-  const PAGE_TAB = { "adm-vacancies": "adm-vac", "adm-responses": "adm-resp", "adm-questions": "adm-q", profile: "profile" };
+  const PAGE_TAB = { "adm-vacancies": "adm-vac", "adm-responses": "adm-resp", "adm-questions": "adm-q", profile: "profile", my: "my" };
   let startUsed = false;
 
   // ───────────────────────── Дрібниці ─────────────────────────
@@ -289,10 +325,18 @@
       S.cand = j.candidate;
       S.tgName = (j.user && j.user.first_name) || "";
       setLang(j.lang);
-      let tab = S.tab;
-      if (!startUsed) { startUsed = true; const pt = PAGE_TAB[START_PAGE]; if (pt && (S.isAdmin || pt === "profile")) tab = pt; }
+      let tab = S.tab, openMy = false;
+      if (!startUsed) {
+        startUsed = true;
+        const pt = PAGE_TAB[START_PAGE];
+        if (pt && (S.isAdmin || pt === "profile" || pt === "my")) tab = pt;
+        openMy = pt === "my" && S.isAdmin; // в адміна «Мої відгуки» — у профілі, окремої вкладки немає
+      }
       // Адмін бачить адмінку навіть без анкети кандидата
-      if (S.isAdmin || (S.cand && S.cand.registered)) showMain(tab);
+      if (S.isAdmin || (S.cand && S.cand.registered)) {
+        showMain(openMy ? "profile" : tab);
+        if (openMy && S.cand && S.cand.registered) ACT.myOpen();
+      }
       else viewWelcome();
     } catch (e) {
       viewError(e);
@@ -347,6 +391,8 @@
       <div class="fld" id="fCats"><span class="l">${t("cats_l")}</span><div class="chips">${CATS.map((x) => chip(catLabel(x), f.cats.has(x), "tglCat", x)).join("")}</div><div class="err"></div></div>
       <div class="fld" id="fCity"><span class="l">${t("city_l")}</span><div class="chips">${CITIES.map((x) => chip(x, !other && f.city === x, "pickCity", x)).join("")}${chip(t("city_other"), other, "cityOther", "")}</div>
         <input class="other" id="iCity" maxlength="40" placeholder="${t("city_ph")}" value="${esc(other ? f.city : "")}"${other ? "" : " hidden"}><div class="err"></div></div>
+      <div class="fld" id="fAbout"><label class="l" for="iAbout">${t("about_l")} <i class="opt0">${t("about_opt")}</i></label>
+        <textarea id="iAbout" maxlength="300" placeholder="${esc(t("about_ph"))}">${esc(c.about || "")}</textarea><div class="cnt2" id="aboutN">${(c.about || "").length}/300</div><div class="err"></div></div>
       <div class="fld"><span class="l">${t("phone_l")}</span><div id="fPhone">${phoneBox()}</div></div>
     </div></div>
     <div class="foot"><button class="btn" id="bSave" data-act="saveProfile">${t(edit ? "save" : "save_first")}</button></div></div>`, back);
@@ -373,6 +419,7 @@
   ACT.cityOther = (el) => { S.form.other = true; markOne(el); const i = $("#iCity"); i.hidden = false; i.focus(); clearErr("fCity"); };
   app.addEventListener("input", (e) => {
     if (e.target.id === "iAge") e.target.value = e.target.value.replace(/\D/g, "").slice(0, 2);
+    if (e.target.id === "iAbout") { const n = $("#aboutN"); if (n) n.textContent = e.target.value.length + "/300"; }
     const fld = e.target.closest(".fld");
     if (fld) fld.classList.remove("bad");
     if (S.vform) vDirty();
@@ -466,6 +513,8 @@
     if (!f.langs.size) errs.push(["fLangs", "bad_languages"]);
     if (!f.cats.size) errs.push(["fCats", "bad_categories"]);
     if (city.length < 2 || city.length > 40) errs.push(["fCity", "bad_city"]);
+    const about = $("#iAbout").value.trim();
+    if (about.length > 300) errs.push(["fAbout", "bad_about"]);
     if (errs.length) {
       errs.forEach(([id, code]) => setErr(id, t("e_" + code)));
       scrollToErr(errs[0][0]);
@@ -477,7 +526,7 @@
     btn.textContent = t("saving");
     try {
       const j = await api("save_profile", {
-        name, age, languages: [...f.langs], categories: [...f.cats], city, lang: L,
+        name, age, languages: [...f.langs], categories: [...f.cats], city, lang: L, about,
         consent: S.consent ? true : undefined, photo: f.photo || undefined,
       });
       S.cand = j.candidate;
@@ -489,7 +538,7 @@
       showMain(f.edit ? "profile" : "jobs");
       return;
     } catch (e) {
-      const FIELD = { bad_name: "fName", too_young: "fAge", bad_age: "fAge", bad_languages: "fLangs", bad_categories: "fCats", bad_city: "fCity", need_photo: "fPhoto", photo_big: "fPhoto", photo_type: "fPhoto", photo_bad: "fPhoto" };
+      const FIELD = { bad_name: "fName", too_young: "fAge", bad_age: "fAge", bad_languages: "fLangs", bad_categories: "fCats", bad_city: "fCity", need_photo: "fPhoto", photo_big: "fPhoto", photo_type: "fPhoto", photo_bad: "fPhoto", bad_about: "fAbout" };
       if (e.code === "need_consent") { S.busy = false; viewWelcome(); return; }
       if (FIELD[e.code]) { setErr(FIELD[e.code], errText(e)); scrollToErr(FIELD[e.code]); haptic("err"); } else errToast(e);
     }
@@ -503,7 +552,11 @@
     const a = [];
     const n = S.admin || {};
     if (S.isAdmin) a.push(["adm-vac", "ilist", A.tab_vac, 0], ["adm-resp", "iheart", A.tab_resp, n.new_likes], ["adm-q", "ichat", A.tab_q, n.open_questions]);
-    if (S.cand && S.cand.registered) a.push(["jobs", "icards", S.isAdmin ? A.tab_swipe : t("tab_jobs"), 0], ["profile", "iuser", t("tab_profile"), 0]);
+    if (S.cand && S.cand.registered) {
+      a.push(["jobs", "icards", S.isAdmin ? A.tab_swipe : t("tab_jobs"), 0]);
+      if (!S.isAdmin) a.push(["my", "iheart", t("tab_my"), 0]); // в адміна вже 5 вкладок — «Мої відгуки» у профілі
+      a.push(["profile", "iuser", t("tab_profile"), 0]);
+    }
     return a;
   }
   function showMain(tab) {
@@ -532,6 +585,7 @@
   function renderPane() {
     if (S.tab === "jobs") renderJobs();
     else if (S.tab === "profile") renderProfile();
+    else if (S.tab === "my") renderMy();
     else if (S.tab === "adm-vac") renderAdmVac();
     else if (S.tab === "adm-resp") renderAdmResp();
     else if (S.tab === "adm-q") renderAdmQ();
@@ -633,13 +687,28 @@
     }
     if (!can) {
       // Сюди потрапляємо лише коли вакансій немає зовсім (фільтр уже знято) — тож жодних кнопок-фільтрів
-      deck.innerHTML = `<div class="empty">${coinSvg("")}<h3>${t("empty_h")}</h3><p>${t("empty_p")}</p></div>`;
+      const c = S.cand || {};
+      deck.innerHTML = `<div class="empty">${coinSvg("")}<h3>${t("empty_h")}</h3><p>${t("empty_p")}</p>` +
+        (c.notify_new ? `<p class="nnon">${esc(t("nn_on", { city: c.city || "" }))}</p>` : `<button class="btn" data-act="nnOn">${t("nn_btn")}</button>`) + `</div>`;
       return;
     }
     deck.innerHTML = `<div class="card ghost">${coinSvg("")}</div><div class="card" id="top">${cardHTML(S.card)}</div>`;
     bindDrag($("#top"));
   }
   ACT.reload = () => loadNext();
+  ACT.nnOn = async (btn) => {
+    if (btn.disabled) return;
+    btn.disabled = true;
+    try {
+      const j = await api("settings", { notify_new: true });
+      S.cand = j.candidate;
+      toast(t("nn_done", { city: S.cand.city || "" }), false, 3500);
+      haptic("like");
+    } catch (e) {
+      errToast(e);
+    }
+    renderDeck();
+  };
 
   // Перетягування картки пальцем; просто натиснути — деталі
   function bindDrag(card) {
@@ -820,14 +889,19 @@
       <div class="pcard"><div class="ava">${avaInner(c.photo)}</div><div><b>${esc(c.name)}, ${esc(c.age)}</b><span>📍 ${esc(c.city)}</span>` +
       `<span class="pst${c.paused ? " off" : ""}">${t(c.paused ? "pr_paused" : "pr_active")}</span></div>` +
       `<button class="pen" data-act="edit" aria-label="${t("edit")}">✏️</button></div>
+      <button class="btn2 pvbtn" data-act="pvMe">${t("pv_btn")}</button>
       <div class="list">
         <div class="li"><span>${t("pr_langs")}</span><b>${esc((c.languages || []).map(spokenLabel).join(", "))}</b></div>
         <div class="li"><span>${t("pr_cats")}</span><b>${esc((c.categories || []).map(catLabel).join(", "))}</b></div>
         <div class="li"><span>${t("pr_phone")}</span>${c.phone ? `<b>${esc(c.phone)}</b>` : `<button class="link" data-act="phone">${t("phone_share")}</button>`}</div>
+        ${c.about ? `<div class="li col"><span>${t("pr_about")}</span><p>${esc(c.about)}</p></div>`
+          : `<div class="li"><span>${t("pr_about")}</span><button class="link" data-act="edit">${t("about_add")}</button></div>`}
+        ${S.isAdmin ? `<button class="li go" data-act="myOpen"><span>${t("my_admin")}</span><b>›</b></button>` : ""}
       </div>
       <div class="h4">${t("pr_settings")}</div>
       <div class="list">
         ${sw("bc", t("bc_b"), t("bc_s"), !c.broadcast_off)}
+        ${sw("nn", t("nn_b"), esc(t("nn_s", { city: c.city || "" })), !!c.notify_new)}
         ${sw("pause", t("on_b"), t("on_s"), !c.paused)}
         <div class="set"><div><b>${t("lang_b")}</b></div><div class="seg">${LANGS.map((l) => `<button class="${l === L ? "on" : ""}" data-act="plang" data-l="${l}">${LANG_SHORT[l]}</button>`).join("")}</div></div>
       </div></div></div>`;
@@ -849,6 +923,71 @@
   }
   ACT.bc = (el) => setting(el, "broadcast_off", el.classList.contains("on")); // було увімкнено → вимикаємо розсилки
   ACT.pause = (el) => setting(el, "paused", el.classList.contains("on"));     // було активна → вимикаємо анкету
+  ACT.nn = (el) => setting(el, "notify_new", !el.classList.contains("on"));   // було вимкнено → підписуємось
+
+  // «👁 Як мене бачить роботодавець» — та сама анкета, що приходить адміну, коли людина лайкає вакансію
+  ACT.pvMe = () => {
+    const c = S.cand;
+    if (!c) return;
+    const row = (k, v) => `<div class="li"><span>${k}</span><b>${v}</b></div>`;
+    openLayer(`<div class="body">${c.photo ? `<img class="big pvph" src="${esc(c.photo)}" alt="">` : ""}<div class="pad">
+      <p class="sub pvsub">${t("pv_sub")}</p>
+      <div class="h2">${esc(c.name)}, ${esc(t("pv_age", { n: c.age }))}${Number(c.age) < 18 ? `<i class="warn">16–17</i>` : ""}</div>
+      <div class="list">${row(t("pv_langs"), esc((c.languages || []).map(spokenLabel).join(", ")))}${row(t("pv_cats"), esc((c.categories || []).map(catLabel).join(", ")))}` +
+      `${row(t("pv_city"), esc(c.city))}${row(t("pv_phone"), c.phone ? esc(c.phone) : t("pv_nophone"))}${row("Telegram", c.username ? "@" + esc(c.username) : t("pv_nonick"))}</div>
+      ${c.about ? `<div class="about me">📝 ${esc(c.about)}</div>` : ""}</div></div>
+      <div class="dacts"><button class="btn2" data-act="layerClose">${t("pv_close")}</button><button class="btn" data-act="pvEdit">${t("edit")}</button></div>`);
+  };
+  ACT.pvEdit = () => { closeLayer(); viewForm(true); };
+
+  // ── «❤️ Мої відгуки» (у кандидата — вкладка, в адміна — з профілю) ──
+  function myItem(x) {
+    const [em, g1, g2] = CAT_LOOK[x.category] || CAT_LOOK.other;
+    const why = x.status === "rejected" && x.reason && x.reason !== "none" ? ` — ${esc(t("r_" + x.reason))}` : "";
+    let tail = "";
+    if (x.can_relike) tail = `<button class="btn" data-act="relike" data-id="${x.vacancy_id}">${t("relike")}</button>`;
+    else if (x.status === "rejected" && x.active && x.reason !== "filled") tail = `<div class="mnote">${t(x.relike_used ? "relike_used" : "relike_hint")}</div>`;
+    return `<div class="myv ${x.status}"><div class="mtop"><span class="mem" style="background:linear-gradient(135deg,${g1},${g2})">${em}</span>` +
+      `<div><b>${esc(x.title)}</b><span>${esc(x.company)} · 📍 ${esc(x.city)}</span></div></div>` +
+      `<div class="mst">${t("s_" + x.status)}${why}</div>` + (x.active ? "" : `<div class="mnote">${t("s_closed")}</div>`) + tail + `</div>`;
+  }
+  async function fillMy() {
+    if (!$("#myList")) return;
+    try {
+      const j = await api("my_likes");
+      const box = $("#myList");
+      if (!box) return;
+      const list = j.likes || [];
+      box.innerHTML = list.length ? list.map(myItem).join("")
+        : `<div class="empty inl">${coinSvg("")}<h3>${t("my_empty_h")}</h3><p>${t("my_empty_p")}</p>` +
+          (S.isAdmin ? "" : `<button class="btn" data-act="tab" data-tab="jobs">${t("my_go")}</button>`) + `</div>`;
+    } catch (e) {
+      const box = $("#myList");
+      if (box) box.innerHTML = `<div class="empty inl">${coinSvg("")}<h3>${t("err_h")}</h3><p>${esc(errText(e))}</p><button class="btn" data-act="myReload">${t("retry")}</button></div>`;
+    }
+  }
+  const myBody = () => `<div class="h2">${t("my_h")}</div><p class="sub">${t("my_sub")}</p><div id="myList"><div class="ldr">${coinSvg("spin")}</div></div>`;
+  function renderMy() {
+    $("#pane").innerHTML = `<div class="body"><div class="pad">${myBody()}</div></div>`;
+    fillMy();
+  }
+  ACT.myReload = () => fillMy();
+  ACT.myOpen = () => {
+    openLayer(`<div class="body"><div class="pad">${myBody()}</div></div><div class="dacts"><button class="btn2" data-act="layerClose">${t("pv_close")}</button></div>`);
+    fillMy();
+  };
+  ACT.relike = async (btn) => {
+    if (btn.disabled) return;
+    btn.disabled = true;
+    try {
+      await api("relike", { vacancy_id: Number(btn.dataset.id) });
+      toast(t("relike_done"));
+      haptic("like");
+    } catch (e) {
+      errToast(e);
+    }
+    fillMy();
+  };
   ACT.plang = async (el) => {
     const l = el.dataset.l;
     if (l === L) return;
@@ -885,7 +1024,13 @@
     pv_h: "Так люди бачать картку", pv_more: "А так — після «Детальніше»", pv_close: "Закрити зразок", pv_title: "Посада",
     e_title: "Напиши посаду — від 2 до 80 знаків", e_co: "Напиши назву фірми", e_cat: "Обери категорію", e_city: "Вкажи місто",
     e_desc: "Задовго — до 600 знаків", e_lines: "До 8 пунктів, кожен до 120 знаків", e_photo_read: "Не вдалося відкрити фото — обери інше",
-    resp_h: "Відгуки", rf_new: "Нові", rf_done: "Зв'язався", rf_all: "Усі",
+    resp_h: "Відгуки", rf_new: "Нові", rf_done: "Зв'язався", rf_rej: "Не підійшли", rf_all: "Усі",
+    rej: "❌ Не підійшло", rej_is: "Не підійшло", rej_h: "Чому не підійшло?", rej_sub: "Людині прийде ввічливе повідомлення її мовою (з причиною, якщо обереш)",
+    rr_polish: "🇵🇱 Потрібна польська", rr_experience: "🛠 Потрібен досвід", rr_filled: "✅ Вже знайшли людину", rr_schedule: "🕐 Не підходить графік / вік", rr_none: "Без причини",
+    inv: "💌 Запросити знову", inv_q: "Запросити знову? Людині прийде: «Гарні новини! Ми хочемо розглянути тебе ще раз»",
+    t_rej: "❌ Позначено — людині надіслано ввічливе повідомлення", t_inv: "💌 Запрошення надіслано", t_nd: "Збережено, але людині не доставлено: {e}",
+    tag_re: "🔁 повторно", tag_inv: "💌 запрошено", resp_empty_rej: "Тут порожньо", resp_empty_rej_p: "Сюди потрапляють відгуки з позначкою «❌ Не підійшло»",
+    e_already_rejected: "Уже позначено — онови список", e_bad_reason: "Обери причину",
     resp_empty_new: "Нових відгуків немає", resp_empty: "Тут поки порожньо", resp_empty_p: "Коли людина натисне ❤ на вакансії, вона з'явиться тут",
     resp_empty_done: "Ще нікого не позначено", resp_empty_done_p: "Натисни «✓ Позначити: зв'язався» під відгуком — і він з'явиться тут",
     call: "📞 Подзвонити", no_phone: "без номера", write: "💬 Написати", no_nick: "без @ніка",
@@ -1153,28 +1298,83 @@
       (list.length ? list.map(respItem).join("")
         : S.respF === "contacted"
           ? `<div class="empty inl">${coinSvg("")}<h3>${A.resp_empty_done}</h3><p>${A.resp_empty_done_p}</p></div>`
+          : S.respF === "rejected"
+          ? `<div class="empty inl">${coinSvg("")}<h3>${A.resp_empty_rej}</h3><p>${A.resp_empty_rej_p}</p></div>`
           : `<div class="empty inl">${coinSvg("")}<h3>${S.respF === "new" ? A.resp_empty_new : A.resp_empty}</h3><p>${A.resp_empty_p}</p></div>`));
   }
   function respChips() {
     const n = (S.admin || {}).new_likes;
     const c = (k, label) => `<button class="chip${S.respF === k ? " on" : ""}" data-act="respF" data-f="${k}">${label}</button>`;
-    return c("new", A.rf_new + (n ? ` (${n})` : "")) + c("contacted", A.rf_done) + c("all", A.rf_all);
+    return c("new", A.rf_new + (n ? ` (${n})` : "")) + c("contacted", A.rf_done) + c("rejected", A.rf_rej) + c("all", A.rf_all);
   }
   ACT.respF = (el) => { if (S.respF === el.dataset.f) return; S.respF = el.dataset.f; renderAdmResp(); };
   function respItem(r, i) {
-    const done = !!r.contacted_at;
+    const rej = !!r.rejected_at;
+    const done = !!r.contacted_at && !rej;
     const tel = r.phone ? String(r.phone).replace(/[^\d+]/g, "") : "";
     const nick = r.username && /^[A-Za-z0-9_]{3,32}$/.test(r.username) ? r.username : "";
-    return `<div class="cand${done ? " done" : ""}" id="rc${i}">
+    const tags = (r.relike_at ? `<i class="tagx">${A.tag_re}</i>` : "") + (r.invited_at && !rej ? `<i class="tagx">${A.tag_inv}</i>` : "");
+    return `<div class="cand${done ? " done" : ""}${rej ? " rej" : ""}" id="rc${i}">
       <div class="ctop"><button class="ava" data-act="photoBig" data-i="${i}" aria-label="${A.photo_aria}">${avaInner(r.photo)}</button>
-      <div><b>${esc(r.name)}, ${esc(r.age)}${Number(r.age) < 18 ? `<i class="warn">16–17</i>` : ""}</b>
+      <div><b>${esc(r.name)}, ${esc(r.age)}${Number(r.age) < 18 ? `<i class="warn">16–17</i>` : ""}${tags}</b>
       <span>📍 ${esc(r.city)} · 🗣 ${esc((r.languages || []).map((x) => SPOKEN_SHORT[x] || x).join(", "))}</span>
       <span>${esc(ago(r.created_at))}${tel ? " · 📱 " + esc(r.phone) : ""}</span></div></div>
       <div class="about">❤ ${esc(r.vacancy_title)} · ${esc(r.vacancy_company)}${r.vacancy_city ? ", " + esc(r.vacancy_city) : ""}</div>
+      ${r.about ? `<div class="about me">📝 ${esc(r.about)}</div>` : ""}
       <div class="cbtns">${tel ? `<a class="mini" href="tel:${esc(tel)}">${A.call}</a>` : `<span class="mini ghost off">${A.no_phone}</span>`}` +
       (nick ? `<button class="mini ghost" data-act="write" data-u="${esc(nick)}">${A.write}</button>` : `<span class="mini ghost off">${A.no_nick}</span>`) +
-      `<button class="mark" data-act="mark" data-i="${i}">${done ? A.marked : A.mark}</button></div></div>`;
+      (rej
+        ? `<div class="rejl">❌ ${A.rej_is}${r.reject_reason && r.reject_reason !== "none" ? " · " + esc(A["rr_" + r.reject_reason] || "") : ""}</div>` +
+          `<button class="mini inv" data-act="inv" data-i="${i}">${A.inv}</button>`
+        : `<button class="mark" data-act="mark" data-i="${i}">${done ? A.marked : A.mark}</button>` +
+          `<button class="mark no" data-act="rej" data-i="${i}">${A.rej}</button>`) + `</div></div>`;
   }
+  function respRedraw(i) {
+    const r = (S.resps || [])[i];
+    const box = $("#rc" + i);
+    if (box && r) box.outerHTML = respItem(r, i);
+    const ch = $("#rChips");
+    if (ch) ch.innerHTML = respChips();
+  }
+  ACT.rej = (el) => {
+    const i = el.dataset.i;
+    openSheet(`<h3>${A.rej_h}</h3><p>${A.rej_sub}</p><div class="opts">` +
+      ["polish", "experience", "filled", "schedule", "none"].map((k) => `<button class="opt" data-act="rejGo" data-i="${i}" data-r="${k}">${A["rr_" + k]}</button>`).join("") + `</div>`);
+  };
+  ACT.rejGo = async (el) => {
+    const i = Number(el.dataset.i), r = (S.resps || [])[i], reason = el.dataset.r;
+    closeSheet();
+    if (!r || r.busy) return;
+    r.busy = true;
+    try {
+      const j = await api("adm_reject", { candidate_tg_id: r.candidate_tg_id, vacancy_id: r.vacancy_id, reason });
+      Object.assign(r, { rejected_at: new Date().toISOString(), reject_reason: reason, contacted_at: null, invited_at: null });
+      setCounts(j.counts);
+      toast(j.delivered ? A.t_rej : A.t_nd.replace("{e}", humanErr(j.deliver_error || "")), !j.delivered);
+      haptic("tap");
+    } catch (e) {
+      aErrToast(e);
+    }
+    r.busy = false;
+    respRedraw(i);
+  };
+  ACT.inv = async (el) => {
+    const i = Number(el.dataset.i), r = (S.resps || [])[i];
+    if (!r || r.busy) return;
+    if (!(await confirmBox(A.inv_q))) return;
+    r.busy = true;
+    try {
+      const j = await api("adm_invite", { candidate_tg_id: r.candidate_tg_id, vacancy_id: r.vacancy_id });
+      Object.assign(r, { rejected_at: null, reject_reason: null, contacted_at: null, invited_at: new Date().toISOString() });
+      setCounts(j.counts);
+      toast(j.delivered ? A.t_inv : A.t_nd.replace("{e}", humanErr(j.deliver_error || "")), !j.delivered);
+      haptic("like");
+    } catch (e) {
+      aErrToast(e);
+    }
+    r.busy = false;
+    respRedraw(i);
+  };
   ACT.write = (el) => {
     const url = "https://t.me/" + el.dataset.u;
     try { if (ver("6.1")) { tg.openTelegramLink(url); return; } } catch { /* нижче */ }
