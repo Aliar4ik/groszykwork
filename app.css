@@ -55,7 +55,7 @@ button{font-family:inherit;cursor:pointer}
 .sub{font-size:14px;color:var(--mute);margin:0 0 14px}
 .photo{display:flex;gap:14px;align-items:center;background:var(--surf);border:1px solid var(--line);border-radius:18px;padding:12px;margin-bottom:6px;width:100%;text-align:left;color:var(--ink)}
 .ava{width:70px;height:70px;border-radius:50%;flex:none;position:relative;background:var(--chip);display:grid;place-items:center}
-.ava img,.ava>svg{width:100%;height:100%;border-radius:50%;display:block;object-fit:cover}
+.ava img,.ava>svg{position:absolute;inset:0;width:100%;height:100%;border-radius:50%;display:block;object-fit:cover}
 .ava .ph0{font-size:28px;line-height:1}
 .ava img.broken{display:none}
 .ava em{position:absolute;right:-3px;bottom:-3px;width:26px;height:26px;border-radius:50%;background:var(--on);color:var(--onInk);display:grid;place-items:center;font-weight:800;font-size:17px;font-style:normal;line-height:1}
