@@ -72,7 +72,7 @@
       pv_btn: "👁 Як мене бачить роботодавець", pv_h: "Так тебе бачить роботодавець", pv_sub: "Цю анкету отримує роботодавець, коли ти натискаєш ❤ на його вакансії",
       pv_age: "{n} р.", pv_langs: "Мови", pv_cats: "Шукає", pv_city: "Місто", pv_phone: "Телефон", pv_nophone: "не вказано", pv_nonick: "без @ніка", pv_close: "Закрити",
       nn_btn: "🔔 Повідомити, коли з'являться нові", nn_on: "🔔 Напишемо, щойно в {city} з'являться нові вакансії", nn_done: "✅ Готово! Напишемо, щойно в {city} з'являться нові вакансії",
-      nn_b: "Нові вакансії в моєму місті", nn_s: "Повідомлення, коли в {city} з'являться нові",
+      nn_b: "Нові вакансії в моєму місті", nn_s: "Повідомлення, коли в {city} з'являться нові", nn_offd: "🔕 Вимкнено — про нові вакансії більше не писатимемо. Передумаєш — увімкни перемикач нижче", nn_was_off: "🔕 Ці повідомлення вже вимкнені",
       tab_my: "Відгуки", my_h: "Мої відгуки", my_sub: "Вакансії, які тобі сподобались, і що з ними зараз", my_empty_h: "Тут поки порожньо", my_empty_p: "Натисни ❤ на вакансії — і вона з'явиться тут", my_go: "Гортати вакансії",
       s_waiting: "⏳ Розглядаємо", s_contacted: "📞 Ми з тобою зв'язались", s_rejected: "❌ Цього разу не підійшло", s_invited: "💌 Тебе запрошують знову", s_closed: "🔒 Вакансію вже закрито",
       r_polish: "потрібна польська мова", r_experience: "потрібен досвід", r_filled: "на цю вакансію вже знайшли людину", r_schedule: "не підійшов графік або вік",
@@ -121,7 +121,7 @@
       pv_btn: "👁 Jak widzi mnie pracodawca", pv_h: "Tak widzi Cię pracodawca", pv_sub: "Ten profil dostaje pracodawca, gdy naciśniesz ❤ przy jego ofercie",
       pv_age: "{n} l.", pv_langs: "Języki", pv_cats: "Szuka", pv_city: "Miasto", pv_phone: "Telefon", pv_nophone: "nie podano", pv_nonick: "bez @nicku", pv_close: "Zamknij",
       nn_btn: "🔔 Powiadom o nowych ofertach", nn_on: "🔔 Napiszemy, gdy w {city} pojawią się nowe oferty", nn_done: "✅ Gotowe! Napiszemy, gdy w {city} pojawią się nowe oferty",
-      nn_b: "Nowe oferty w moim mieście", nn_s: "Powiadomienie, gdy w {city} pojawią się nowe",
+      nn_b: "Nowe oferty w moim mieście", nn_s: "Powiadomienie, gdy w {city} pojawią się nowe", nn_offd: "🔕 Wyłączone — nie będziemy już pisać o nowych ofertach. Zmienisz zdanie — włącz przełącznik poniżej", nn_was_off: "🔕 Te powiadomienia są już wyłączone",
       tab_my: "Zgłoszenia", my_h: "Moje zgłoszenia", my_sub: "Oferty, które Ci się spodobały, i co się z nimi dzieje", my_empty_h: "Na razie pusto", my_empty_p: "Naciśnij ❤ przy ofercie — pojawi się tutaj", my_go: "Przeglądaj oferty",
       s_waiting: "⏳ Rozpatrujemy", s_contacted: "📞 Skontaktowaliśmy się z Tobą", s_rejected: "❌ Tym razem się nie udało", s_invited: "💌 Zapraszamy ponownie", s_closed: "🔒 Oferta jest już zamknięta",
       r_polish: "potrzebny jest język polski", r_experience: "potrzebne jest doświadczenie", r_filled: "na tę ofertę już znaleziono osobę", r_schedule: "nie pasuje grafik lub wiek",
@@ -170,7 +170,7 @@
       pv_btn: "👁 How employers see me", pv_h: "This is how employers see you", pv_sub: "Employers get this profile when you tap ❤ on their job",
       pv_age: "{n} y.o.", pv_langs: "Languages", pv_cats: "Looking for", pv_city: "City", pv_phone: "Phone", pv_nophone: "not given", pv_nonick: "no @username", pv_close: "Close",
       nn_btn: "🔔 Notify me about new jobs", nn_on: "🔔 We'll message you when new jobs appear in {city}", nn_done: "✅ Done! We'll message you when new jobs appear in {city}",
-      nn_b: "New jobs in my city", nn_s: "A message when new jobs appear in {city}",
+      nn_b: "New jobs in my city", nn_s: "A message when new jobs appear in {city}", nn_offd: "🔕 Turned off — we won't message you about new jobs. Changed your mind? Use the switch below", nn_was_off: "🔕 These messages are already off",
       tab_my: "Applied", my_h: "My applications", my_sub: "Jobs you liked and what's happening with them", my_empty_h: "Nothing here yet", my_empty_p: "Tap ❤ on a job — it will appear here", my_go: "Browse jobs",
       s_waiting: "⏳ Under review", s_contacted: "📞 We've contacted you", s_rejected: "❌ Didn't work out this time", s_invited: "💌 You're invited again", s_closed: "🔒 This job is already closed",
       r_polish: "Polish is required", r_experience: "experience is required", r_filled: "the position has already been filled", r_schedule: "the schedule or age doesn't fit",
@@ -187,7 +187,7 @@
   };
   // Яку сторінку відкрити одразу: ?p=… з кнопки в повідомленні бота (напр., «📋 Відгуки в застосунку»)
   const START_PAGE = (() => { try { return new URLSearchParams(location.search).get("p") || (tg && tg.initDataUnsafe && tg.initDataUnsafe.start_param) || ""; } catch { return ""; } })();
-  const PAGE_TAB = { "adm-vacancies": "adm-vac", "adm-responses": "adm-resp", "adm-questions": "adm-q", profile: "profile", my: "my" };
+  const PAGE_TAB = { "adm-vacancies": "adm-vac", "adm-responses": "adm-resp", "adm-questions": "adm-q", profile: "profile", my: "my", "nn-off": "profile" };
   let startUsed = false;
 
   // ───────────────────────── Дрібниці ─────────────────────────
@@ -328,17 +328,19 @@
       S.cand = j.candidate;
       S.tgName = (j.user && j.user.first_name) || "";
       setLang(j.lang);
-      let tab = S.tab, openMy = false;
+      let tab = S.tab, openMy = false, nnOff = false;
       if (!startUsed) {
         startUsed = true;
         const pt = PAGE_TAB[START_PAGE];
         if (pt && (S.isAdmin || pt === "profile" || pt === "my")) tab = pt;
         openMy = pt === "my" && S.isAdmin; // в адміна «Мої відгуки» — у профілі, окремої вкладки немає
+        nnOff = START_PAGE === "nn-off"; // кнопка «🔕 Вимкнути такі повідомлення» з чату — вимикаємо одразу, без зайвих натискань
       }
       // Адмін бачить адмінку навіть без анкети кандидата
       if (S.isAdmin || (S.cand && S.cand.registered)) {
         showMain(openMy ? "profile" : tab);
         if (openMy && S.cand && S.cand.registered) ACT.myOpen();
+        if (nnOff && S.cand && S.cand.registered) nnOffFromChat();
       }
       else viewWelcome();
     } catch (e) {
@@ -944,6 +946,17 @@
   ACT.bc = (el) => setting(el, "broadcast_off", el.classList.contains("on")); // було увімкнено → вимикаємо розсилки
   ACT.pause = (el) => setting(el, "paused", el.classList.contains("on"));     // було активна → вимикаємо анкету
   ACT.nn = (el) => setting(el, "notify_new", !el.classList.contains("on"));   // було вимкнено → підписуємось
+  async function nnOffFromChat() {
+    if (!S.cand.notify_new) { toast(t("nn_was_off"), false, 4000); return; }
+    try {
+      const j = await api("settings", { notify_new: false });
+      S.cand = j.candidate;
+      toast(t("nn_offd"), false, 6000);
+    } catch (e) {
+      errToast(e);
+    }
+    if (S.tab === "profile" && $("#pane")) renderProfile();
+  }
 
   // «👁 Як мене бачить роботодавець» — та сама анкета, що приходить адміну, коли людина лайкає вакансію
   ACT.pvMe = () => {
