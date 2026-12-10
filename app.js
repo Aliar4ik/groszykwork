@@ -52,7 +52,8 @@
       e_net: "Немає зв'язку — спробуй ще раз", e_auth: "Сесія застаріла — закрий застосунок і відкрий знову", e_server: "Щось пішло не так — спробуй ще раз",
       tab_jobs: "Вакансії", tab_profile: "Профіль",
       f_all: "🌍 Усі вакансії", f_city: "📍 Моє місто", f_title: "Що показувати", f_cat: "Або одна категорія (по всіх містах)",
-      rep: "🔁 Ще раз", rep_bar: "🔁 Нових поки немає — це пропущені раніше", more: "ℹ️ Детальніше", st_yes: "ХОЧУ", st_no: "ДАЛІ",
+      rep: "🔁 Ще раз", rep_bar: "🔁 Нових немає — це пропущені раніше",
+      nnq_h: "Нові вакансії поки скінчились 🙌", nnq_p: "Хочеш, Грошик напише тобі, щойно в {city} з'являться нові? А поки можна ще раз глянути пропущені.", nnq_yes: "🔔 Так, повідомити", nnq_no: "Не зараз", nnq_s: "Вимкнути можна будь-коли в Профілі", more: "ℹ️ Детальніше", st_yes: "ХОЧУ", st_no: "ДАЛІ",
       liked: "❤️ Круто! Ми скоро з тобою зв'яжемось", repeats: "Нових вакансій поки немає — показую пропущені ще раз",
       empty_h: "Поки що це всі вакансії 🙌", empty_p: "Грошик уже шукає нові — щойно з'являться, вони будуть тут. Зазирни трохи згодом!", empty_f: "{f}: тут поки все — показую всі вакансії",
       paused_h: "Анкета вимкнена", paused_p: "Поки вона вимкнена, вакансії й розсилки не приходять", paused_on: "▶️ Увімкнути анкету",
@@ -100,7 +101,8 @@
       e_net: "Brak połączenia — spróbuj ponownie", e_auth: "Sesja wygasła — zamknij aplikację i otwórz ponownie", e_server: "Coś poszło nie tak — spróbuj ponownie",
       tab_jobs: "Oferty", tab_profile: "Profil",
       f_all: "🌍 Wszystkie oferty", f_city: "📍 Moje miasto", f_title: "Co pokazywać", f_cat: "Albo jedna kategoria (we wszystkich miastach)",
-      rep: "🔁 Jeszcze raz", rep_bar: "🔁 Na razie brak nowych — to pominięte wcześniej", more: "ℹ️ Szczegóły", st_yes: "CHCĘ", st_no: "DALEJ",
+      rep: "🔁 Jeszcze raz", rep_bar: "🔁 Brak nowych — to pominięte wcześniej",
+      nnq_h: "Nowe oferty na razie się skończyły 🙌", nnq_p: "Chcesz, żeby Groszyk napisał, gdy w {city} pojawią się nowe? A na razie możesz jeszcze raz zobaczyć pominięte.", nnq_yes: "🔔 Tak, powiadom", nnq_no: "Nie teraz", nnq_s: "Wyłączysz to w każdej chwili w Profilu", more: "ℹ️ Szczegóły", st_yes: "CHCĘ", st_no: "DALEJ",
       liked: "❤️ Super! Wkrótce się z Tobą skontaktujemy", repeats: "Na razie brak nowych ofert — pokazuję pominięte jeszcze raz",
       empty_h: "Na razie to wszystkie oferty 🙌", empty_p: "Groszyk już szuka nowych — gdy się pojawią, znajdziesz je tutaj. Zajrzyj trochę później!", empty_f: "{f}: na razie to wszystko — pokazuję wszystkie oferty",
       paused_h: "Profil wyłączony", paused_p: "Gdy jest wyłączony, nie dostajesz ofert ani wiadomości", paused_on: "▶️ Włącz profil",
@@ -148,7 +150,8 @@
       e_net: "No connection — try again", e_auth: "Session expired — close the app and open it again", e_server: "Something went wrong — try again",
       tab_jobs: "Jobs", tab_profile: "Profile",
       f_all: "🌍 All jobs", f_city: "📍 My city", f_title: "What to show", f_cat: "Or one category (all cities)",
-      rep: "🔁 Again", rep_bar: "🔁 No new jobs yet — these are ones you skipped", more: "ℹ️ Details", st_yes: "WANT", st_no: "NEXT",
+      rep: "🔁 Again", rep_bar: "🔁 No new jobs — these you skipped",
+      nnq_h: "You've seen all the new jobs 🙌", nnq_p: "Want Groszyk to message you when new jobs appear in {city}? Meanwhile, you can look through the ones you skipped.", nnq_yes: "🔔 Yes, notify me", nnq_no: "Not now", nnq_s: "You can turn it off anytime in Profile", more: "ℹ️ Details", st_yes: "WANT", st_no: "NEXT",
       liked: "❤️ Great! We'll get in touch soon", repeats: "No new jobs for now — showing skipped ones again",
       empty_h: "That's all the jobs for now 🙌", empty_p: "Groszyk is already looking for new ones — once they appear, you'll find them here. Check back a bit later!", empty_f: "{f}: that's all for now — showing all jobs",
       paused_h: "Profile is off", paused_p: "While it's off, you get no jobs or messages", paused_on: "▶️ Turn profile on",
@@ -600,8 +603,7 @@
   }
   function renderJobs() {
     $("#pane").innerHTML = `<div class="body" style="overflow:hidden">
-      <div class="bar"><button class="filter" id="bFilter" data-act="filter">${esc(filterLabel())} ▾</button></div>
-      <div class="repbar" id="repbar" hidden></div>
+      <div class="bar"><button class="filter" id="bFilter" data-act="filter">${esc(filterLabel())} ▾</button><div class="repbar" id="repbar" hidden></div></div>
       <div class="deck" id="deck"></div>
       <div class="acts"><button class="act no" id="bNo" data-act="no" aria-label="${t("st_no")}"><svg><use href="#ix"/></svg></button>` +
       `<button class="act yes" id="bYes" data-act="yes" aria-label="${t("st_yes")}"><svg><use href="#ih"/></svg></button></div></div>`;
@@ -672,8 +674,8 @@
     const can = S.status === "ok" && !!S.card;
     // Помітна смужка, поки показуємо пропущені (підказка-тост зникає надто швидко)
     const rb = $("#repbar"), rep = can && S.card.is_repeat;
-    rb.textContent = rep ? t("rep_bar") : "";
-    rb.hidden = !rep;
+    if (rep !== !rb.hidden) { rb.textContent = rep ? t("rep_bar") : ""; rb.hidden = !rep; }
+    if (rep) maybeAskNn();
     $("#bNo").disabled = !can || S.busy;
     $("#bYes").disabled = !can || S.busy;
     if (S.status === "loading") { deck.innerHTML = `<div class="card ghost">${coinSvg("spin")}</div>`; return; }
@@ -696,9 +698,7 @@
     bindDrag($("#top"));
   }
   ACT.reload = () => loadNext();
-  ACT.nnOn = async (btn) => {
-    if (btn.disabled) return;
-    btn.disabled = true;
+  async function nnSubscribe() {
     try {
       const j = await api("settings", { notify_new: true });
       S.cand = j.candidate;
@@ -707,8 +707,28 @@
     } catch (e) {
       errToast(e);
     }
+  }
+  ACT.nnOn = async (btn) => {
+    if (btn.disabled) return;
+    btn.disabled = true;
+    await nnSubscribe();
     renderDeck();
   };
+  // Нові вакансії скінчились і пішли пропущені — пропонуємо 🔔 (не частіше разу на день, щоб не набридати)
+  function maybeAskNn() {
+    const c = S.cand;
+    if (!c || c.notify_new || c.paused || S.nnAsked) return;
+    S.nnAsked = true;
+    const day = new Date().toISOString().slice(0, 10);
+    try { if (localStorage.getItem("gw_nn_ask") === day) return; localStorage.setItem("gw_nn_ask", day); } catch (e) { /* без пам'яті — питаємо раз за відкриття */ }
+    setTimeout(() => {
+      if (!$("#deck") || layerEl || $("#sheet").classList.contains("open") || (S.cand && S.cand.notify_new)) return;
+      openSheet(`<div class="nnask"><div class="nnbell">🔔</div><h3>${t("nnq_h")}</h3><p>${esc(t("nnq_p", { city: c.city || "" }))}</p></div>` +
+        `<button class="btn" data-act="nnYes">${t("nnq_yes")}</button><button class="btn2" style="margin-top:8px" data-act="nnLater">${t("nnq_no")}</button><p class="nnsmall">${t("nnq_s")}</p>`);
+    }, 700);
+  }
+  ACT.nnYes = async () => { closeSheet(); await nnSubscribe(); };
+  ACT.nnLater = () => closeSheet();
 
   // Перетягування картки пальцем; просто натиснути — деталі
   function bindDrag(card) {
