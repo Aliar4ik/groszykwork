@@ -10,8 +10,8 @@
   const SPOKEN = ["uk", "pl", "en", "ru", "other"];
   const SEX = ["f", "m", "x"]; // жіноча, чоловіча, «не вказувати»
   const CITIES = ["Warszawa", "Kraków", "Wrocław", "Poznań", "Gdańsk", "Łódź", "Katowice", "Lublin"];
-  const LANGS = ["uk", "pl", "en"];
-  const LANG_SHORT = { uk: "UA", pl: "PL", en: "EN" };
+  const LANGS = ["uk", "pl", "en", "ru"];
+  const LANG_SHORT = { uk: "UA", pl: "PL", en: "EN", ru: "RU" };
   // Картинка-заглушка вакансії без фото: емодзі й градієнт за категорією
   const CAT_LOOK = {
     warehouse: ["📦", "#FFE27A", "#F59E0B"], production: ["🏭", "#FDBA74", "#EA580C"],
@@ -24,11 +24,13 @@
     uk: { warehouse: "📦 Склад", production: "🏭 Виробництво", construction: "🏗 Будівництво", horeca: "☕ Кафе / ресторан", cleaning: "🧹 Прибирання", shop: "🛒 Магазин", delivery: "🚗 Водій / доставка", care: "🤝 Догляд", other: "✨ Інше" },
     pl: { warehouse: "📦 Magazyn", production: "🏭 Produkcja", construction: "🏗 Budowa", horeca: "☕ Gastronomia", cleaning: "🧹 Sprzątanie", shop: "🛒 Sklep", delivery: "🚗 Kierowca / dostawa", care: "🤝 Opieka", other: "✨ Inne" },
     en: { warehouse: "📦 Warehouse", production: "🏭 Production", construction: "🏗 Construction", horeca: "☕ Café / restaurant", cleaning: "🧹 Cleaning", shop: "🛒 Shop", delivery: "🚗 Driver / delivery", care: "🤝 Care", other: "✨ Other" },
+    ru: { warehouse: "📦 Склад", production: "🏭 Производство", construction: "🏗 Стройка", horeca: "☕ Кафе / ресторан", cleaning: "🧹 Уборка", shop: "🛒 Магазин", delivery: "🚗 Водитель / доставка", care: "🤝 Уход", other: "✨ Другое" },
   };
   const SPOKEN_LABEL = {
     uk: { uk: "🇺🇦 Українська", pl: "🇵🇱 Польська", en: "🇬🇧 Англійська", ru: "Російська", other: "Інша" },
     pl: { uk: "🇺🇦 Ukraiński", pl: "🇵🇱 Polski", en: "🇬🇧 Angielski", ru: "Rosyjski", other: "Inny" },
     en: { uk: "🇺🇦 Ukrainian", pl: "🇵🇱 Polish", en: "🇬🇧 English", ru: "Russian", other: "Other" },
+    ru: { uk: "🇺🇦 Украинский", pl: "🇵🇱 Польский", en: "🇬🇧 Английский", ru: "Русский", other: "Другой" },
   };
 
   const T = {
@@ -257,6 +259,81 @@
       bn_spam: "spam", bn_rude: "abusive messages", bn_fake: "fake profile",
       b_prio: "⚡ Priority", b_3: "🔥 Regular", b_5: "👑 Legend", e_not_registered: "Fill in your profile first",
     },
+    ru: {
+      loading: "Загрузка…", intro_wait: "Ищем для тебя работу", load_job: "Загружаем вакансию…", nogram_h: "Открой через Telegram", nogram_p: "Это мини-приложение бота @GroszykWorkBot. Открой бота и нажми «Открыть».", nogram_b: "Перейти к боту",
+      err_h: "Не удалось загрузить", retry: "Попробовать ещё",
+      hero_h: "Работа в Польше без резюме", hero_p: "Листай вакансии, как анкеты. Понравилась — жми ❤, и мы с тобой свяжемся.",
+      s1b: "Анкета за минуту", s1s: "Имя, возраст, город и фото. Резюме не нужно",
+      s2b: "Листай вакансии", s2s: "Вправо — хочу, влево — дальше. Есть вопрос — пиши сразу",
+      s3b: "Мы свяжемся", s3s: "Твою анкету увидят, только когда ты лайкнешь вакансию",
+      start: "Соглашаюсь, начать", consent: "Нажимая, ты соглашаешься на обработку данных. Анкету можно выключить в настройках.",
+      form_h: "Твоя анкета", form_sub: "Одна страница, и можно листать вакансии", edit_h: "Редактировать анкету", edit_sub: "Измени, что нужно, и сохрани",
+      photo_b: "Фото с лицом", photo_s: "Из галереи или камеры. Видит только работодатель", photo_ch: "Нажми, чтобы сменить фото",
+      name: "Имя", age: "Возраст", langs_l: "На каких языках говоришь", cats_l: "Какую работу ищешь", city_l: "Город", city_other: "Другой ✍️", city_ph: "Напиши свой город",
+      phone_l: "Телефон", phone_share: "📱 Поделиться номером", phone_tg: "✓ из Telegram", phone_hint: "Необязательно, но так с тобой свяжутся быстрее", phone_rm: "Убрать",
+      phone_saved: "📱 Номер сохранён", phone_wait: "Номер отправлен боту — сейчас появится", phone_old: "Обнови Telegram, чтобы поделиться номером",
+      save_first: "Сохранить и листать", save: "Сохранить", saving: "Сохраняю…", saved: "✅ Анкета сохранена",
+      e_bad_name: "Напиши имя — от 2 до 40 букв", e_too_young: "Извини, работать можно с 16 лет", e_bad_age: "Укажи возраст числом, от 16 до 80",
+      e_bad_languages: "Выбери хотя бы один язык", e_bad_categories: "Выбери хотя бы одну работу", e_bad_city: "Укажи город", e_need_photo: "Добавь фото с лицом",
+      e_need_consent: "Нужно согласие на обработку данных", e_photo_big: "Фото слишком большое — выбери другое", e_photo_type: "Это не похоже на фото — выбери другое",
+      e_photo_bad: "Это не похоже на фото — выбери другое", e_photo_read: "Не удалось открыть фото — выбери другое",
+      e_net: "Нет связи — попробуй ещё раз", e_auth: "Сессия устарела — закрой приложение и открой снова", e_server: "Что-то пошло не так — попробуй ещё раз",
+      tab_jobs: "Вакансии", tab_profile: "Профиль",
+      f_all: "🌍 Все вакансии", f_city: "📍 Мой город", f_title: "Что показывать", f_cat: "Или одна категория (по всем городам)",
+      rep: "🔁 Ещё раз", rep_bar: "🔁 Новых нет — это пропущенные раньше",
+      nnq_h: "Новые вакансии пока закончились 🙌", nnq_p: "Хочешь, Грошик напишет тебе, как только в городе {city} появятся новые? А пока можно ещё раз глянуть пропущенные.", nnq_yes: "🔔 Да, сообщить", nnq_no: "Не сейчас", nnq_s: "Выключить можно в любой момент в Профиле", more: "ℹ️ Подробнее", st_yes: "ХОЧУ", st_no: "ДАЛЬШЕ",
+      liked: "❤️ Круто! Мы скоро с тобой свяжемся", repeats: "Новых вакансий пока нет — показываю пропущенные ещё раз",
+      empty_h: "Пока это все вакансии 🙌", empty_p: "Грошик уже ищет новые — как только появятся, они будут здесь. Загляни чуть позже!", empty_f: "{f}: здесь пока всё — показываю все вакансии",
+      paused_h: "Анкета выключена", paused_p: "Пока она выключена, вакансии и рассылки не приходят", paused_on: "▶️ Включить анкету",
+      d_desc: "О работе", d_todo: "Что делать", d_offer: "Что предлагают", d_req: "Требования", ask: "💬 Задать вопрос",
+      c_uop: "Umowa o pracę", c_zlecenie: "Umowa zlecenie", c_b2b: "B2B", c_none: "Без договора",
+      p_none: "Польский не нужен", p_basic: "Базовый польский", p_fluent: "Свободный польский", h_yes: "🏠 Есть жильё", h_no: "Без жилья",
+      q_h: "Вопрос о вакансии", q_for: "Про «{t}». Ответ придёт тебе в чат с ботом",
+      q1: "Есть ли жильё?", q2: "Когда можно начать?", q3: "Нужен ли польский?", q4: "Как платят?",
+      q_ph: "Напиши свой вопрос…", q_send: "Отправить", q_sent: "💬 Отправлено! Ответ придёт в чат с ботом", q_empty: "Напиши вопрос 🙂",
+      e_bad_question: "Вопрос — от 2 до 500 символов", e_too_many_open: "У тебя уже 5 вопросов без ответа — дождись ответа",
+      e_too_many_today: "На сегодня хватит вопросов — попробуй завтра", e_bad_vacancy: "Этой вакансии уже нет",
+      pr_active: "Анкета активна", pr_paused: "Анкета выключена", pr_langs: "Языки", pr_cats: "Ищу", pr_phone: "Телефон", pr_settings: "Настройки",
+      bc_b: "Рассылки", bc_s: "Новости и срочные вакансии", on_b: "Анкета включена", on_s: "Выключишь — вакансии и рассылки не приходят", lang_b: "Язык", edit: "Редактировать анкету",
+      about_l: "О себе", about_opt: "(по желанию)", about_ph: "Например: есть водительские права, есть опыт на складе, быстро учусь", e_bad_about: "Слишком длинно — до 300 знаков",
+      pr_about: "О себе", about_add: "✍️ Добавить",
+      sex_l: "Пол", sex_f: "👩 Женский", sex_m: "👨 Мужской", sex_x: "Не указывать", sex_hint: "Некоторые фирмы ищут только девушек или только парней. Покажем то, что тебе подходит", e_bad_sex: "Выбери один вариант",
+      sxq_h: "Один короткий вопрос", sxq_f: "👩 Я девушка", sxq_m: "👨 Я парень", sxq_ok: "✅ Готово! Показываем работу для тебя",
+      v_18: "18+", v_f: "👩 Ищут девушек", v_m: "👨 Ищут парней", o18_h: "Пока вся работа с 18 лет", o18_p: "Как только появится работа, куда берут с 16, мы тебе напишем", o18_btn: "🔔 Напишите, когда появится", o18_on: "🔔 Договорились! Напишем, как только появится работа для тебя",
+      pv_btn: "👁 Как меня видит работодатель", pv_h: "Так тебя видит работодатель", pv_sub: "Эту анкету получает работодатель, когда ты нажимаешь ❤ на его вакансии",
+      pv_age: "{n}", pv_langs: "Языки", pv_cats: "Ищет", pv_city: "Город", pv_phone: "Телефон", pv_nophone: "не указан", pv_nonick: "без @ника", pv_close: "Закрыть",
+      nn_btn: "🔔 Сообщить, когда появятся новые", nn_on: "🔔 Напишем, как только в городе {city} появятся новые вакансии", nn_done: "✅ Готово! Напишем, как только в городе {city} появятся новые вакансии",
+      nn_b: "Новые вакансии в моём городе", nn_s: "Сообщение, когда в городе {city} появятся новые", nn_offd: "🔕 Выключено — о новых вакансиях больше писать не будем. Передумаешь — включи переключатель ниже", nn_was_off: "🔕 Эти сообщения уже выключены",
+      tab_my: "Отклики", my_h: "Мои отклики", my_sub: "Вакансии, которые тебе понравились, и что с ними сейчас", my_empty_h: "Здесь пока пусто", my_empty_p: "Нажми ❤ на вакансии — и она появится здесь", my_go: "Листать вакансии",
+      s_waiting: "⏳ Рассматриваем", s_contacted: "📞 Мы с тобой связались", s_rejected: "❌ В этот раз не подошло", s_invited: "💌 Тебя приглашают снова", s_closed: "🔒 Вакансия уже закрыта",
+      r_polish: "нужен польский язык", r_experience: "нужен опыт", r_filled: "на эту вакансию уже нашли человека", r_schedule: "не подошёл график или возраст",
+      relike: "🔁 Откликнуться ещё раз", relike_hint: "Обнови анкету (фото, «О себе», языки) — и сможешь откликнуться ещё раз", relike_used: "Вторая попытка уже использована", relike_done: "🔁 Готово! Мы снова рассмотрим тебя на эту вакансию",
+      e_profile_unchanged: "Сначала обнови анкету: фото, «О себе», языки или работу", e_relike_used: "Вторая попытка уже использована", e_not_rejected: "Этот отклик ещё рассматривают", e_paused: "Сначала включи анкету в профиле",
+      my_admin: "❤️ Мои отклики",
+      ivt_card_h: "Приведи друга — обоих заметят раньше", ivt_card_p: "⚡ Приоритет на 7 дней тебе и другу: ваши отклики смотрят раньше других", ivt_btn: "🎁 Пригласить друга",
+      ivt_card2_h: "Хочешь дольше? +7 дней за друга", ivt_have: "Приглашено: {n}", ivt_again: "🎁 Пригласить ещё",
+      ivt_h: "Зови своих 🤝", ivt_sub: "Вместе искать работу веселее. И заметят вас раньше",
+      ivt_l1: "1 друг", ivt_l1s: "⚡ Приоритет на 7 дней вам обоим. И ещё +7 за каждого следующего", ivt_l3: "3 друга", ivt_l3s: "Значок «Свой» в анкете навсегда", ivt_l5: "5 друзей", ivt_l5s: "«Легенда»: корона и золотая рамка анкеты навсегда",
+      ivt_more: "Деньги за друзей", ivt_more_s: "Акции от фирм и условия", ivt_rules: "Условия",
+      of_taxi: "Друг пойдёт водителем такси? По 100 zł вам обоим", of_taxi_s: "После 2 недель его работы, когда фирма их подтвердит",
+      ivt_r1: "Друг должен быть здесь впервые, заполнить анкету и хорошо полистать вакансии. Тогда ⚡ включится вам обоим", ivt_r2: "Дни приоритета складываются, максимум — 28 дней вперёд", ivt_pend: "⏳ Уже здесь, ещё листают: {n}",
+      ivt_send: "✈️ Отправить другу", ivt_copy: "🔗 Скопировать ссылку", ivt_copied: "🔗 Скопировано! Вставь в чат с другом", ivt_copy_no: "Скопируй ссылку вручную — она над кнопками",
+      ivt_text: "Ищу работу в GroszykWork: листаешь вакансии, как анкеты, и ставишь ❤️. Заходи по моей ссылке — нам обоим дадут ⚡ Приоритет на 7 дней",
+      shr_h: "Отклик улетел!", shr_p: "Показать твою анкету работодателю? Тогда тебе ответят быстрее. Он увидит имя, возраст, фото, языки и «О себе», а телефон и ник — когда возьмёт анкету в работу. Разрешение действует и для следующих ❤️, выключить можно в профиле.",
+      shr_yes: "👔 Да, показать", shr_no: "Нет, спасибо", shr_ok: "✅ Работодатель уже видит твою анкету", shr_wait: "✅ Записали! Передадим анкету работодателю", shr_b: "Показывать работодателям", shr_s: "После ❤️ анкета сразу идёт работодателю",
+      ivta_h: "Отклик улетел!", ivta_p: "Мы скоро с тобой свяжемся. Хочешь, чтобы твои отклики смотрели раньше других? Позови друга: вам обоим ⚡ Приоритет на 7 дней", ivta_no: "Листать дальше",
+      rw_fr_h: "Подарок твой!", rw_fr_p: "⚡ Приоритет включён на 7 дней: твои отклики смотрят раньше других. Твой друг получил столько же",
+      rw_in_h: "Друг уже с нами!", rw_in_p: "⚡ Приоритет действует ещё {t}. Самое время поставить ❤️", rw_3_h: "Теперь ты 🔥 «Свой»!", rw_3_p: "Значок уже в твоей анкете, и он навсегда. ⚡ Приоритет действует ещё {t}",
+      rw_5_h: "Ты — 👑 «Легенда»!", rw_5_p: "Корона и золотая рамка уже в твоей анкете, навсегда. ⚡ Приоритет действует ещё {t}", rw_ok: "🔥 Листать вакансии",
+      prio_h: "Ты в приоритете", prio_p: "Твои отклики сейчас смотрят раньше других", prio_left: "осталось", prio_dh: "{d} дн {h} ч", prio_hm: "{h} ч {m} мин",
+      hid_h: "Анкета на проверке", hid_ok: "Проверяем. Все твои ❤️ сохранены, делать ничего не нужно.", hid_st: "На проверке",
+      fix_h: "Обнови, пожалуйста, анкету", fix_b: "✏️ Исправить", fix_ok: "Спасибо! Передали на проверку 🙌", liked_hid: "❤️ Сохранено! Отправим, как только проверим анкету",
+      fx_photo: "Смени фото на такое, где хорошо видно лицо.", fx_about: "Допиши пару слов «О себе»: опыт, когда можешь работать.", fx_phone: "Добавь номер телефона, чтобы мы могли быстро тебе позвонить.",
+      fx_name: "Проверь имя и возраст: они должны быть настоящими.", fx_any: "Проверь, всё ли правильно: фото, имя, возраст, «О себе».",
+      ban_h: "Доступ закрыт", ban_t: "До {d} вакансии недоступны.", ban_f: "Вакансии больше недоступны.", ban_r: "Причина: {r}", ban_x: "Закрыть",
+      bn_spam: "спам", bn_rude: "грубое общение", bn_fake: "ненастоящая анкета",
+      b_prio: "⚡ Приоритет", b_3: "🔥 Свой", b_5: "👑 Легенда", e_not_registered: "Сначала заполни анкету",
+    },
   };
 
   let L = "uk";
@@ -283,7 +360,10 @@
   const spokenLabel = (x) => SPOKEN_LABEL[L][x] || x;
   const ver = (v) => { try { return !!(tg && tg.isVersionAtLeast && tg.isVersionAtLeast(v)); } catch { return false; } };
   function setLang(l) { L = T[l] ? l : "uk"; document.documentElement.lang = L; try { localStorage.setItem("gw_lang", L); } catch { /* приватний режим */ } }
-  const guessLang = () => { const n = (navigator.language || "").toLowerCase(); return n.startsWith("pl") ? "pl" : n.startsWith("en") ? "en" : "uk"; };
+  // Мова телефона чи Telegram: українська, польська й англійська — свої, усі інші — російська (так само на сервері й у боті)
+  const langFrom = (code) => { const n = String(code || "uk").toLowerCase().slice(0, 2); return ["uk", "pl", "en"].includes(n) ? n : "ru"; };
+  // Людина натиснула мову на першому екрані, але ще не зберегла анкету — пам'ятаємо її вибір
+  const pickedLang = () => { try { const l = localStorage.getItem("gw_lang_pick"); return T[l] ? l : ""; } catch { return ""; } };
   const coinSvg = (cls) => `<svg class="${cls}"><use href="#coin"/></svg>`;
   // Коротке очікування (план 7б Г, «лише грошик»): грошик дихає, час від часу обертається
   const waitCoin = () => `<div class="wcoin"><div class="wglow"></div><div class="wbr"><div class="wsp"><svg><use href="#coin"/></svg></div></div></div>`;
@@ -321,7 +401,7 @@
     // Мова підпису — з минулого разу або з мови Telegram (сервер ще не відповів)
     let il = "";
     try { il = localStorage.getItem("gw_lang") || ""; } catch { /* нічого */ }
-    if (!T[il]) { const c = ((tg && tg.initDataUnsafe && tg.initDataUnsafe.user && tg.initDataUnsafe.user.language_code) || "").toLowerCase(); il = c.startsWith("pl") ? "pl" : c.startsWith("en") ? "en" : "uk"; }
+    if (!T[il]) il = langFrom(tg && tg.initDataUnsafe && tg.initDataUnsafe.user && tg.initDataUnsafe.user.language_code);
     const w = $("#inWait");
     if (w) w.textContent = T[il].intro_wait;
   }
@@ -434,7 +514,7 @@
     screen(`<div class="center">${coinSvg("coin")}<h2>${t("nogram_h")}</h2><p>${t("nogram_p")}</p>` +
       `<a class="btn" href="${BOT_URL}" style="text-decoration:none">${t("nogram_b")}</a></div>`);
   }
-  const LOC = { uk: "uk-UA", pl: "pl-PL", en: "en-GB" };
+  const LOC = { uk: "uk-UA", pl: "pl-PL", en: "en-GB", ru: "ru-RU" };
   const dayMonth = (iso) => { try { return new Date(iso).toLocaleDateString(LOC[L], { day: "numeric", month: "long" }); } catch { return String(iso).slice(0, 10); } };
   function viewBanned(j) {
     setLang(j.lang || L);
@@ -451,7 +531,7 @@
   ACT.retry = () => boot();
 
   async function boot() {
-    if (!tg || !tg.initData) { setLang(guessLang()); introHide(); viewNoTg(); return; }
+    if (!tg || !tg.initData) { setLang(langFrom(navigator.language)); introHide(); viewNoTg(); return; }
     if (!introOn) viewLoading();
     try {
       const j = await api("me");
@@ -459,7 +539,7 @@
       S.admin = j.admin || null;
       S.cand = j.candidate;
       S.tgName = (j.user && j.user.first_name) || "";
-      setLang(j.lang);
+      setLang((!(S.cand && S.cand.registered) && pickedLang()) || j.lang);
       let tab = S.tab, openMy = false, nnOff = false, openInvite = false, openEdit = false;
       if (!startUsed) {
         startUsed = true;
@@ -532,7 +612,12 @@
       </div></div>
       <div class="foot"><button class="btn" data-act="start">${t("start")}</button><div class="small">${t("consent")}</div></div></div>`);
   }
-  ACT.wlang = (el) => { setLang(el.dataset.l); viewWelcome(); };
+  ACT.wlang = (el) => {
+    setLang(el.dataset.l);
+    try { localStorage.setItem("gw_lang_pick", L); } catch { /* приватний режим */ }
+    if (S.cand) api("set_lang", { lang: L }).catch(() => { /* збережеться разом з анкетою */ }); // щоб і бот писав цією мовою
+    viewWelcome();
+  };
   ACT.start = () => { S.consent = true; viewForm(false); };
 
   // ───────────────────────── Анкета ─────────────────────────
@@ -1191,9 +1276,9 @@
   const lvlOf = (c) => (c && c.level !== undefined && c.level !== null ? Number(c.level) : ownLvl(refN(c)));
   // Особливі написи: готові (з перекладом) або свої — "t:🎸 Текст"
   const SPEC = {
-    vip: { uk: "⭐ VIP", pl: "⭐ VIP", en: "⭐ VIP" }, ok: { uk: "✅ Перевірено", pl: "✅ Zweryfikowany profil", en: "✅ Verified" },
-    taxi: { uk: "🚕 Водій", pl: "🚕 Kierowca", en: "🚕 Driver" }, cour: { uk: "🛵 Кур'єр", pl: "🛵 Kurier", en: "🛵 Courier" },
-    part: { uk: "🤝 Партнер", pl: "🤝 Partner", en: "🤝 Partner" }, test: { uk: "🧪 Тестувальник", pl: "🧪 Tester", en: "🧪 Tester" },
+    vip: { uk: "⭐ VIP", pl: "⭐ VIP", en: "⭐ VIP", ru: "⭐ VIP" }, ok: { uk: "✅ Перевірено", pl: "✅ Zweryfikowany profil", en: "✅ Verified", ru: "✅ Проверено" },
+    taxi: { uk: "🚕 Водій", pl: "🚕 Kierowca", en: "🚕 Driver", ru: "🚕 Водитель" }, cour: { uk: "🛵 Кур'єр", pl: "🛵 Kurier", en: "🛵 Courier", ru: "🛵 Курьер" },
+    part: { uk: "🤝 Партнер", pl: "🤝 Partner", en: "🤝 Partner", ru: "🤝 Партнёр" }, test: { uk: "🧪 Тестувальник", pl: "🧪 Tester", en: "🧪 Tester", ru: "🧪 Тестировщик" },
   };
   function badges(prio, lvl, spec, lang = L) {
     const a = [];
@@ -1207,11 +1292,12 @@
   }
   // «Ще 2 друзі, і ти 🔥 «Свій»» — видно, скільки лишилось до наступної нагороди
   function refGoal(n, lvl = ownLvl(n)) {
-    if (lvl >= 5 || lvl < ownLvl(n)) return { uk: "Кожен новий друг — ще +7 днів ⚡", pl: "Każda nowa osoba to +7 dni ⚡", en: "Every new friend is +7 days of ⚡" }[L];
+    if (lvl >= 5 || lvl < ownLvl(n)) return { uk: "Кожен новий друг — ще +7 днів ⚡", pl: "Każda nowa osoba to +7 dni ⚡", en: "Every new friend is +7 days of ⚡", ru: "Каждый новый друг — ещё +7 дней ⚡" }[L];
     const k = lvl < 3 ? 3 - n : 5 - n;
     const st = t(lvl < 3 ? "b_3" : "b_5");
     if (L === "pl") return `Jeszcze ${k} ${k === 1 ? "osoba" : k < 5 ? "osoby" : "osób"} do: ${st}`;
     if (L === "en") return `${k} more friend${k === 1 ? "" : "s"} to: ${st}`;
+    if (L === "ru") return `Ещё ${k} ${k === 1 ? "друг" : k < 5 ? "друга" : "друзей"}, и ты ${st.split(" ")[0]} «${st.split(" ")[1]}»`;
     return `Ще ${k} ${k === 1 ? "друг" : k < 5 ? "друзі" : "друзів"}, і ти ${st.split(" ")[0]} «${st.split(" ")[1]}»`;
   }
   function inviteCard(c) {
@@ -1441,7 +1527,7 @@
     sex_warn: "⚠️ У Польщі обирати людей за статтю можна, лише якщо цього справді вимагає сама робота (напр., модель жіночого одягу). Інакше людина може піти в суд і отримати щонайменше мінімальну зарплату.", e_bad_sex: "Обери, кого шукають",
     pl_none: "Не потрібна", pl_basic: "Базова", pl_fluent: "Вільна", h_yes: "🏠 Є", h_no: "Немає", opt_hint: "Натисни ще раз, щоб зняти вибір",
     preview: "👁 Зразок", publish: "Опублікувати", save: "Зберегти", saving: "Зберігаю…",
-    t_published: "✅ Вакансію опубліковано — люди вже бачать", t_saved: "✅ Зміни збережено",
+    t_published: "✅ Вакансію опубліковано — люди вже бачать", t_saved: "✅ Зміни збережено", t_saved_tr: "✅ Збережено. Переклад застарів, тому поки всі бачать українською",
     leave_q: "Вийти без збереження? Зміни пропадуть.",
     pv_h: "Так люди бачать картку", pv_more: "А так — після «Детальніше»", pv_close: "Закрити зразок", pv_title: "Посада",
     e_title: "Напиши посаду — від 2 до 80 знаків", e_co: "Напиши назву фірми", e_cat: "Обери категорію", e_city: "Вкажи місто",
@@ -1681,7 +1767,7 @@
         description: d.description || null, photo: f.photo || undefined, remove_photo: f.removePhoto || undefined,
       });
       S.busy = false;
-      toast(j.created ? A.t_published : A.t_saved);
+      toast(j.created ? A.t_published : j.tr_dropped ? A.t_saved_tr : A.t_saved);
       haptic("like");
       showMain("adm-vac");
       return;
