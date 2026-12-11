@@ -91,6 +91,7 @@
       rw_fr_h: "Подарунок твій!", rw_fr_p: "⚡ Пріоритет увімкнено на 7 днів: твої відгуки переглядають раніше за інших. Твій друг отримав стільки ж",
       rw_in_h: "Друг уже з нами!", rw_in_p: "⚡ Пріоритет діє ще {t}. Саме час поставити ❤️", rw_3_h: "Тепер ти 🔥 «Свій»!", rw_3_p: "Значок уже в твоїй анкеті, і він назавжди. ⚡ Пріоритет діє ще {t}",
       rw_5_h: "Ти — 👑 «Легенда»!", rw_5_p: "Корона й золота рамка вже в твоїй анкеті, назавжди. ⚡ Пріоритет діє ще {t}", rw_ok: "🔥 Гортати вакансії",
+      rw_sw_h: "Сюрприз! 🎁", rw_sw_p: "Ти активно шукаєш, тож тримай +1 день ⚡ Пріоритету: твої відгуки переглядають раніше за інших. Діє ще {t}",
       prio_h: "Ти в пріоритеті", prio_p: "Твої відгуки зараз переглядають раніше за інших", prio_left: "залишилось", prio_dh: "{d} дн {h} год", prio_hm: "{h} год {m} хв",
       b_prio: "⚡ Пріоритет", b_3: "🔥 Свій", b_5: "👑 Легенда", e_not_registered: "Спершу заповни анкету",
     },
@@ -154,6 +155,7 @@
       rw_fr_h: "Prezent jest Twój!", rw_fr_p: "⚡ Priorytet włączony na 7 dni: Twoje zgłoszenia oglądamy wcześniej niż inne. Osoba, która Cię zaprosiła, dostała tyle samo",
       rw_in_h: "Znajomy już jest z nami!", rw_in_p: "⚡ Priorytet działa jeszcze {t}. To dobry moment na ❤️", rw_3_h: "Masz odznakę 🔥 „Swój”!", rw_3_p: "Jest już w Twoim profilu, na zawsze. ⚡ Priorytet działa jeszcze {t}",
       rw_5_h: "Masz tytuł 👑 „Legenda”!", rw_5_p: "Korona i złota ramka są już w Twoim profilu, na zawsze. ⚡ Priorytet działa jeszcze {t}", rw_ok: "🔥 Przeglądaj oferty",
+      rw_sw_h: "Niespodzianka! 🎁", rw_sw_p: "Aktywnie szukasz, więc masz +1 dzień ⚡ Priorytetu: Twoje zgłoszenia oglądamy wcześniej niż inne. Działa jeszcze {t}",
       prio_h: "Masz priorytet", prio_p: "Twoje zgłoszenia oglądamy teraz wcześniej niż inne", prio_left: "zostało", prio_dh: "{d} dni {h} godz.", prio_hm: "{h} godz. {m} min",
       b_prio: "⚡ Priorytet", b_3: "🔥 Swój", b_5: "👑 Legenda", e_not_registered: "Najpierw wypełnij profil",
     },
@@ -217,6 +219,7 @@
       rw_fr_h: "The gift is yours!", rw_fr_p: "⚡ Priority is on for 7 days: your applications are seen before others. Your friend got the same",
       rw_in_h: "Your friend has joined!", rw_in_p: "⚡ Priority lasts another {t}. Great time to tap ❤️", rw_3_h: "You're a 🔥 “Regular” now!", rw_3_p: "The badge is in your profile for good. ⚡ Priority lasts another {t}",
       rw_5_h: "You're a 👑 “Legend”!", rw_5_p: "The crown and gold frame are in your profile for good. ⚡ Priority lasts another {t}", rw_ok: "🔥 Browse jobs",
+      rw_sw_h: "Surprise! 🎁", rw_sw_p: "You're on a roll, so here's +1 day of ⚡ Priority: your applications are seen before others. It lasts another {t}",
       prio_h: "You have priority", prio_p: "Your applications are now seen before others", prio_left: "left", prio_dh: "{d}d {h}h", prio_hm: "{h}h {m}m",
       b_prio: "⚡ Priority", b_3: "🔥 Regular", b_5: "👑 Legend", e_not_registered: "Fill in your profile first",
     },
@@ -897,11 +900,13 @@
     S.busy = false;
     if (e) { errToast(e); renderDeck(); return; } // картка повертається на місце
     if (r.swipe === "ok" || r.swipe === "already_liked") {
-      if (r.reward_until && S.cand) S.cand.priority_until = r.reward_until;
-      const ask = !r.reward_until && liked && r.swipe === "ok" && inviteDue();
+      const won = r.bonus_until || r.reward_until;
+      if (won && S.cand) S.cand.priority_until = won;
+      const ask = !won && liked && r.swipe === "ok" && inviteDue();
       if (liked && !ask && !r.reward_until) toast(t("liked"));
       applyNext(r.next);
       if (r.reward_until) showReward("fr");
+      else if (r.bonus_until) showReward("sw");
       else if (ask) askInvite();
       else if (!v.is_repeat && S.card && S.card.is_repeat) setTimeout(() => toast(t("repeats")), liked ? 2300 : 0);
     } else if (r.swipe === "paused") {
@@ -1164,9 +1169,9 @@
 
   // Святкове віконце, коли нагороду видано
   const STAR = `<svg viewBox="0 0 100 100"><path fill="currentColor" d="M50 4C53 36 62 46 86 50 62 54 53 64 50 96 47 64 38 54 14 50 38 46 47 36 50 4Z"/></svg>`;
-  function showReward(kind) { // fr — мене запросили; in — мій друг почав гортати
+  function showReward(kind) { // fr — мене запросили; in — мій друг почав гортати; sw — сюрприз
     const c = S.cand, n = refN(c);
-    const k = kind === "fr" ? "rw_fr" : n === 5 ? "rw_5" : n === 3 ? "rw_3" : "rw_in";
+    const k = kind === "fr" || kind === "sw" ? "rw_" + kind : n === 5 ? "rw_5" : n === 3 ? "rw_3" : "rw_in";
     const left = c && c.priority_until ? prioLeft(c.priority_until) : "";
     openSheet(`<div class="rwd"><div class="rwc" aria-hidden="true"><i class="rays"></i>${[0, 1, 2, 3, 4, 5, 6, 7].map((x) => `<i class="rst" style="--a:${x * 45 + 12}deg;--r:${x % 2 ? 74 : 92}px;--z:${x % 2 ? 15 : 22}px">${STAR}</i>`).join("")}${coinSvg("rwcoin")}</div>` +
       `<h3>${t(k + "_h")}</h3><p>${t(k + "_p", { t: left })}</p></div><button class="btn" data-act="rwGo">${t("rw_ok")}</button><button class="btn2" style="margin-top:8px" data-act="invite">${t(n ? "ivt_again" : "ivt_btn")}</button>`);
