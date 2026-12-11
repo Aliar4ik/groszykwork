@@ -79,6 +79,20 @@
       relike: "🔁 Відгукнутися ще раз", relike_hint: "Онови анкету (фото, «про себе», мови) — і зможеш відгукнутися ще раз", relike_used: "Другу спробу вже використано", relike_done: "🔁 Готово! Ми знову розглянемо тебе на цю вакансію",
       e_profile_unchanged: "Спершу онови анкету: фото, «про себе», мови чи роботу", e_relike_used: "Другу спробу вже використано", e_not_rejected: "Цей відгук ще розглядають", e_paused: "Спершу увімкни анкету в профілі",
       my_admin: "❤️ Мої відгуки",
+      ivt_card_h: "Приведи друга — обох помітять раніше", ivt_card_p: "⚡ Пріоритет на 7 днів тобі й другу: ваші відгуки переглядають раніше за інших", ivt_btn: "🎁 Запросити друга",
+      ivt_card2_h: "Хочеш довше? +7 днів за друга", ivt_have: "Запрошено: {n}", ivt_again: "🎁 Запросити ще",
+      ivt_h: "Клич своїх 🤝", ivt_sub: "Разом шукати роботу веселіше. І помітять вас раніше",
+      ivt_l1: "1 друг", ivt_l1s: "⚡ Пріоритет на 7 днів вам обом. І ще +7 за кожного наступного", ivt_l3: "3 друзі", ivt_l3s: "Значок «Свій» в анкеті назавжди", ivt_l5: "5 друзів", ivt_l5s: "«Легенда»: корона й золота рамка анкети назавжди",
+      ivt_taxi: "Друг піде водієм таксі? По 100 zł вам обом", ivt_taxi_s: "Після 2 тижнів його роботи, коли фірма їх підтвердить",
+      ivt_rule: "Друг рахується, якщо він тут уперше, заповнив анкету й погортав вакансії. Пріоритет накопичується до 28 днів", ivt_pend: "⏳ Прийшли, але ще не гортали: {n}",
+      ivt_send: "✈️ Надіслати другу", ivt_copy: "🔗 Скопіювати посилання", ivt_copied: "🔗 Скопійовано! Встав у чат із другом", ivt_copy_no: "Скопіюй посилання вручну — воно над кнопками",
+      ivt_text: "Шукаю роботу в GroszykWork: гортаєш вакансії, як анкети, і ставиш ❤️. Заходь за моїм посиланням — нам обом дадуть ⚡ Пріоритет на 7 днів",
+      ivta_h: "Відгук полетів!", ivta_p: "Ми скоро з тобою зв'яжемось. Хочеш, щоб твої відгуки переглядали раніше за інших? Поклич друга: вам обом ⚡ Пріоритет на 7 днів", ivta_no: "Гортати далі",
+      rw_fr_h: "Подарунок твій!", rw_fr_p: "⚡ Пріоритет увімкнено на 7 днів: твої відгуки переглядають раніше за інших. Твій друг отримав стільки ж",
+      rw_in_h: "Друг уже з нами!", rw_in_p: "⚡ Пріоритет діє ще {t}. Саме час поставити ❤️", rw_3_h: "Тепер ти 🔥 «Свій»!", rw_3_p: "Значок уже в твоїй анкеті, і він назавжди. ⚡ Пріоритет діє ще {t}",
+      rw_5_h: "Ти — 👑 «Легенда»!", rw_5_p: "Корона й золота рамка вже в твоїй анкеті, назавжди. ⚡ Пріоритет діє ще {t}", rw_ok: "🔥 Гортати вакансії",
+      prio_h: "Ти в пріоритеті", prio_p: "Твої відгуки зараз переглядають раніше за інших", prio_left: "залишилось", prio_dh: "{d} дн {h} год", prio_hm: "{h} год {m} хв",
+      b_prio: "⚡ Пріоритет", b_3: "🔥 Свій", b_5: "👑 Легенда", e_not_registered: "Спершу заповни анкету",
     },
     pl: {
       loading: "Ładowanie…", intro_wait: "Szukamy dla Ciebie pracy", load_job: "Ładujemy ofertę…", nogram_h: "Otwórz przez Telegram", nogram_p: "To mini-aplikacja bota @GroszykWorkBot. Otwórz bota i naciśnij „Otwórz”.", nogram_b: "Przejdź do bota",
@@ -128,6 +142,20 @@
       relike: "🔁 Zgłoś się ponownie", relike_hint: "Zaktualizuj profil (zdjęcie, „O sobie”, języki) — i zgłoś się ponownie", relike_used: "Druga próba już wykorzystana", relike_done: "🔁 Gotowe! Rozpatrzymy Cię ponownie",
       e_profile_unchanged: "Najpierw zaktualizuj profil: zdjęcie, „O sobie”, języki lub pracę", e_relike_used: "Druga próba już wykorzystana", e_not_rejected: "To zgłoszenie jest jeszcze rozpatrywane", e_paused: "Najpierw włącz profil",
       my_admin: "❤️ Moje zgłoszenia",
+      ivt_card_h: "Zaproś znajomych — szybciej Was zauważą", ivt_card_p: "⚡ Priorytet na 7 dni dla Ciebie i zaproszonej osoby: Wasze zgłoszenia oglądamy wcześniej niż inne", ivt_btn: "🎁 Zaproś znajomych",
+      ivt_card2_h: "Chcesz dłużej? +7 dni za osobę", ivt_have: "Zaproszone osoby: {n}", ivt_again: "🎁 Zaproś kolejną osobę",
+      ivt_h: "Zaproś swoich 🤝", ivt_sub: "Razem szuka się pracy weselej. I szybciej Was zauważą",
+      ivt_l1: "1 osoba", ivt_l1s: "⚡ Priorytet na 7 dni dla Was obojga. I +7 za każdą kolejną", ivt_l3: "3 osoby", ivt_l3s: "Odznaka „Swój” w profilu na zawsze", ivt_l5: "5 osób", ivt_l5s: "„Legenda”: korona i złota ramka profilu na zawsze",
+      ivt_taxi: "Ktoś zostanie kierowcą taxi? Po 100 zł dla Was obojga", ivt_taxi_s: "Po 2 tygodniach jego pracy, gdy firma je potwierdzi",
+      ivt_rule: "Osoba się liczy, jeśli jest tu pierwszy raz, wypełniła profil i przejrzała oferty. Priorytet zbiera się do 28 dni", ivt_pend: "⏳ Dołączyli, ale jeszcze nie przeglądali: {n}",
+      ivt_send: "✈️ Wyślij znajomym", ivt_copy: "🔗 Skopiuj link", ivt_copied: "🔗 Skopiowano! Wklej na czacie ze znajomym", ivt_copy_no: "Skopiuj link ręcznie — jest nad przyciskami",
+      ivt_text: "Szukam pracy w GroszykWork: przeglądasz oferty jak profile i dajesz ❤️. Wejdź z mojego linku — oboje dostaniemy ⚡ Priorytet na 7 dni",
+      ivta_h: "Zgłoszenie wysłane!", ivta_p: "Wkrótce się z Tobą skontaktujemy. Chcesz, żeby Twoje zgłoszenia oglądano wcześniej niż inne? Zaproś znajomych: oboje dostaniecie ⚡ Priorytet na 7 dni", ivta_no: "Przeglądaj dalej",
+      rw_fr_h: "Prezent jest Twój!", rw_fr_p: "⚡ Priorytet włączony na 7 dni: Twoje zgłoszenia oglądamy wcześniej niż inne. Osoba, która Cię zaprosiła, dostała tyle samo",
+      rw_in_h: "Znajomy już jest z nami!", rw_in_p: "⚡ Priorytet działa jeszcze {t}. To dobry moment na ❤️", rw_3_h: "Masz odznakę 🔥 „Swój”!", rw_3_p: "Jest już w Twoim profilu, na zawsze. ⚡ Priorytet działa jeszcze {t}",
+      rw_5_h: "Masz tytuł 👑 „Legenda”!", rw_5_p: "Korona i złota ramka są już w Twoim profilu, na zawsze. ⚡ Priorytet działa jeszcze {t}", rw_ok: "🔥 Przeglądaj oferty",
+      prio_h: "Masz priorytet", prio_p: "Twoje zgłoszenia oglądamy teraz wcześniej niż inne", prio_left: "zostało", prio_dh: "{d} dni {h} godz.", prio_hm: "{h} godz. {m} min",
+      b_prio: "⚡ Priorytet", b_3: "🔥 Swój", b_5: "👑 Legenda", e_not_registered: "Najpierw wypełnij profil",
     },
     en: {
       loading: "Loading…", intro_wait: "Finding you a job", load_job: "Loading the job…", nogram_h: "Open via Telegram", nogram_p: "This is the mini app of @GroszykWorkBot. Open the bot and tap “Open”.", nogram_b: "Go to the bot",
@@ -177,6 +205,20 @@
       relike: "🔁 Apply again", relike_hint: "Update your profile (photo, “About me”, languages) and you can apply again", relike_used: "Second try already used", relike_done: "🔁 Done! We'll consider you again",
       e_profile_unchanged: "First update your profile: photo, “About me”, languages or jobs", e_relike_used: "Second try already used", e_not_rejected: "This application is still under review", e_paused: "First turn your profile on",
       my_admin: "❤️ My applications",
+      ivt_card_h: "Bring a friend — get noticed sooner", ivt_card_p: "7 days of ⚡ Priority for you and your friend: your applications are seen before others", ivt_btn: "🎁 Invite a friend",
+      ivt_card2_h: "Want more? +7 days per friend", ivt_have: "Friends invited: {n}", ivt_again: "🎁 Invite another",
+      ivt_h: "Bring your people 🤝", ivt_sub: "Job hunting is more fun together. And you both get noticed sooner",
+      ivt_l1: "1 friend", ivt_l1s: "7 days of ⚡ Priority for both of you. Plus 7 more for each next one", ivt_l3: "3 friends", ivt_l3s: "“Regular” badge in your profile for good", ivt_l5: "5 friends", ivt_l5s: "“Legend”: a crown and a gold profile frame for good",
+      ivt_taxi: "Friend becomes a taxi driver? 100 zł for each of you", ivt_taxi_s: "After they work 2 weeks and the company confirms it",
+      ivt_rule: "A friend counts if they're new here, filled in a profile and swiped some jobs. Priority adds up to 28 days", ivt_pend: "⏳ Joined but haven't swiped yet: {n}",
+      ivt_send: "✈️ Send to a friend", ivt_copy: "🔗 Copy link", ivt_copied: "🔗 Copied! Paste it in a chat with your friend", ivt_copy_no: "Copy the link by hand — it's above the buttons",
+      ivt_text: "I'm job hunting on GroszykWork: you swipe jobs like profiles and tap ❤️. Join with my link and we both get 7 days of ⚡ Priority",
+      ivta_h: "Application sent!", ivta_p: "We'll get in touch soon. Want your applications seen before others? Invite a friend: you both get 7 days of ⚡ Priority", ivta_no: "Keep swiping",
+      rw_fr_h: "The gift is yours!", rw_fr_p: "⚡ Priority is on for 7 days: your applications are seen before others. Your friend got the same",
+      rw_in_h: "Your friend has joined!", rw_in_p: "⚡ Priority lasts another {t}. Great time to tap ❤️", rw_3_h: "You're a 🔥 “Regular” now!", rw_3_p: "The badge is in your profile for good. ⚡ Priority lasts another {t}",
+      rw_5_h: "You're a 👑 “Legend”!", rw_5_p: "The crown and gold frame are in your profile for good. ⚡ Priority lasts another {t}", rw_ok: "🔥 Browse jobs",
+      prio_h: "You have priority", prio_p: "Your applications are now seen before others", prio_left: "left", prio_dh: "{d}d {h}h", prio_hm: "{h}h {m}m",
+      b_prio: "⚡ Priority", b_3: "🔥 Regular", b_5: "👑 Legend", e_not_registered: "Fill in your profile first",
     },
   };
 
@@ -187,7 +229,7 @@
   };
   // Яку сторінку відкрити одразу: ?p=… з кнопки в повідомленні бота (напр., «📋 Відгуки в застосунку»)
   const START_PAGE = (() => { try { return new URLSearchParams(location.search).get("p") || (tg && tg.initDataUnsafe && tg.initDataUnsafe.start_param) || ""; } catch { return ""; } })();
-  const PAGE_TAB = { "adm-vacancies": "adm-vac", "adm-responses": "adm-resp", "adm-questions": "adm-q", profile: "profile", my: "my", "nn-off": "profile" };
+  const PAGE_TAB = { invite: "profile", "adm-vacancies": "adm-vac", "adm-responses": "adm-resp", "adm-questions": "adm-q", profile: "profile", my: "my", "nn-off": "profile" };
   let startUsed = false;
 
   // ───────────────────────── Дрібниці ─────────────────────────
@@ -369,11 +411,12 @@
       S.cand = j.candidate;
       S.tgName = (j.user && j.user.first_name) || "";
       setLang(j.lang);
-      let tab = S.tab, openMy = false, nnOff = false;
+      let tab = S.tab, openMy = false, nnOff = false, openInvite = false;
       if (!startUsed) {
         startUsed = true;
         const pt = PAGE_TAB[START_PAGE];
         if (pt && (S.isAdmin || pt === "profile" || pt === "my")) tab = pt;
+        openInvite = START_PAGE === "invite"; // кнопка «🎁 Запросити ще» з чату
         openMy = pt === "my" && S.isAdmin; // в адміна «Мої відгуки» — у профілі, окремої вкладки немає
         nnOff = START_PAGE === "nn-off"; // кнопка «🔕 Вимкнути такі повідомлення» з чату — вимикаємо одразу, без зайвих натискань
       }
@@ -382,6 +425,9 @@
         showMain(openMy ? "profile" : tab);
         if (openMy && S.cand && S.cand.registered) ACT.myOpen();
         if (nnOff && S.cand && S.cand.registered) nnOffFromChat();
+        if (openInvite && S.cand && S.cand.registered) ACT.invite();
+        else if (introOn) introGone.then(checkReward);
+        else checkReward();
       }
       else viewWelcome();
       if (introOn) { await introPlayed; introHide(); }
@@ -741,7 +787,21 @@
     }
     deck.innerHTML = `<div class="card ghost">${coinSvg("")}</div><div class="card" id="top">${cardHTML(S.card)}</div>`;
     bindDrag($("#top"));
+    fitDesc();
   }
+  // Опис на картці — лише цілими рядками: скільки вміщується (до 3), без обрізаних навпіл літер
+  function fitDesc() {
+    document.querySelectorAll(".card .de").forEach((de) => {
+      const info = de.parentElement;
+      de.style.display = "";
+      const lh = parseFloat(getComputedStyle(de).lineHeight) || 20;
+      const room = info.clientHeight - (parseFloat(getComputedStyle(info).paddingBottom) || 0) - (de.offsetTop - info.offsetTop);
+      const n = Math.min(3, Math.floor((room + 1) / lh));
+      if (n < 1) de.style.display = "none"; else de.style.webkitLineClamp = String(n);
+    });
+  }
+  window.addEventListener("resize", fitDesc);
+  if (document.fonts && document.fonts.ready) document.fonts.ready.then(fitDesc);
   ACT.reload = () => loadNext();
   async function nnSubscribe() {
     try {
@@ -765,9 +825,11 @@
     if (!c || c.notify_new || c.paused || S.nnAsked) return;
     S.nnAsked = true;
     const day = new Date().toISOString().slice(0, 10);
-    try { if (localStorage.getItem("gw_nn_ask") === day) return; localStorage.setItem("gw_nn_ask", day); } catch (e) { /* без пам'яті — питаємо раз за відкриття */ }
+    try { if (localStorage.getItem("gw_nn_ask") === day) return; } catch (e) { /* без пам'яті — питаємо раз за відкриття */ }
     setTimeout(() => {
-      if (!$("#deck") || layerEl || $("#sheet").classList.contains("open") || (S.cand && S.cand.notify_new)) return;
+      // На екрані вже інше віконце (напр., «запроси друга») — спитаємо на наступній картці
+      if (!$("#deck") || layerEl || $("#sheet").classList.contains("open") || (S.cand && S.cand.notify_new)) { S.nnAsked = false; return; }
+      try { localStorage.setItem("gw_nn_ask", day); } catch (e) { /* приватний режим */ }
       openSheet(`<div class="nnask"><div class="nnbell">🔔</div><h3>${t("nnq_h")}</h3><p>${esc(t("nnq_p", { city: c.city || "" }))}</p></div>` +
         `<button class="btn" data-act="nnYes">${t("nnq_yes")}</button><button class="btn2" style="margin-top:8px" data-act="nnLater">${t("nnq_no")}</button><p class="nnsmall">${t("nnq_s")}</p>`);
     }, 700);
@@ -835,9 +897,13 @@
     S.busy = false;
     if (e) { errToast(e); renderDeck(); return; } // картка повертається на місце
     if (r.swipe === "ok" || r.swipe === "already_liked") {
-      if (liked) toast(t("liked"));
+      if (r.reward_until && S.cand) S.cand.priority_until = r.reward_until;
+      const ask = !r.reward_until && liked && r.swipe === "ok" && inviteDue();
+      if (liked && !ask && !r.reward_until) toast(t("liked"));
       applyNext(r.next);
-      if (!v.is_repeat && S.card && S.card.is_repeat) setTimeout(() => toast(t("repeats")), liked ? 2300 : 0);
+      if (r.reward_until) showReward("fr");
+      else if (ask) askInvite();
+      else if (!v.is_repeat && S.card && S.card.is_repeat) setTimeout(() => toast(t("repeats")), liked ? 2300 : 0);
     } else if (r.swipe === "paused") {
       S.status = "paused"; S.card = null;
       if (S.cand) S.cand.paused = true;
@@ -951,9 +1017,10 @@
   function renderProfile() {
     const c = S.cand;
     $("#pane").innerHTML = `<div class="body"><div class="pad">
-      <div class="pcard"><div class="ava">${avaInner(c.photo)}</div><div><b>${esc(c.name)}, ${esc(c.age)}</b><span>📍 ${esc(c.city)}</span>` +
-      `<span class="pst${c.paused ? " off" : ""}">${t(c.paused ? "pr_paused" : "pr_active")}</span></div>` +
+      <div class="pcard${prioOn(c) || refN(c) >= 5 ? " gold" : ""}"><div class="ava">${avaInner(c.photo)}</div><div><b>${esc(c.name)}, ${esc(c.age)}</b><span>📍 ${esc(c.city)}</span>` +
+      `<span class="pst${c.paused ? " off" : ""}">${t(c.paused ? "pr_paused" : "pr_active")}</span>${badges(prioOn(c), refN(c))}</div>` +
       `<button class="pen" data-act="edit" aria-label="${t("edit")}">✏️</button></div>
+      ${inviteCard(c)}
       <button class="btn2 pvbtn" data-act="pvMe">${t("pv_btn")}</button>
       <div class="list">
         <div class="li"><span>${t("pr_langs")}</span><b>${esc((c.languages || []).map(spokenLabel).join(", "))}</b></div>
@@ -1001,6 +1068,120 @@
     if (S.tab === "profile" && $("#pane")) renderProfile();
   }
 
+  // ───────────────────────── Запроси друга → ⚡ Пріоритет ─────────────────────────
+  // Пріоритет: відгуки людини стоять угорі списку в адміна. Нагороду видає сервер, коли друг почав гортати.
+  const prioOn = (c) => !!(c && c.priority_until && Date.parse(c.priority_until) > Date.now());
+  const refN = (c) => Number((c && c.ref_count) || 0);
+  function prioLeft(iso) {
+    const m = Math.max(1, Math.floor((Date.parse(iso) - Date.now()) / 60000));
+    return m >= 1440 ? t("prio_dh", { d: Math.floor(m / 1440), h: Math.floor((m % 1440) / 60) }) : t("prio_hm", { h: Math.floor(m / 60), m: m % 60 });
+  }
+  function badges(prio, n, tx = t) {
+    const a = [];
+    if (prio) a.push(tx("b_prio"));
+    if (n >= 5) a.push(tx("b_5")); else if (n >= 3) a.push(tx("b_3"));
+    return a.length ? `<div class="bdgs">${a.map((x) => `<i class="bdg">${x}</i>`).join("")}</div>` : "";
+  }
+  // «Ще 2 друзі, і ти 🔥 «Свій»» — видно, скільки лишилось до наступної нагороди
+  function refGoal(n) {
+    if (n >= 5) return { uk: "Кожен новий друг — ще +7 днів ⚡", pl: "Każda nowa osoba to +7 dni ⚡", en: "Every new friend is +7 days of ⚡" }[L];
+    const k = n < 3 ? 3 - n : 5 - n;
+    const st = t(n < 3 ? "b_3" : "b_5");
+    if (L === "pl") return `Jeszcze ${k} ${k === 1 ? "osoba" : "osoby"} do: ${st}`;
+    if (L === "en") return `${k} more friend${k === 1 ? "" : "s"} to: ${st}`;
+    return `Ще ${k} ${k === 1 ? "друг" : "друзі"}, і ти ${st.split(" ")[0]} «${st.split(" ")[1]}»`;
+  }
+  function inviteCard(c) {
+    const n = refN(c), on = prioOn(c);
+    const timer = on ? `<div class="prio"><div><b>${t("prio_h")}</b><span>${t("prio_p")}</span></div><div class="clock"><b>${prioLeft(c.priority_until)}</b><span>${t("prio_left")}</span></div>` +
+      `<div class="pbar"><i style="width:${Math.max(3, Math.min(100, (Date.parse(c.priority_until) - Date.now()) / 6048000))}%"></i></div></div>` : "";
+    return timer + `<div class="ivc"><div class="ivct">${coinSvg("rcoin")}<div><b>${t(on || n ? "ivt_card2_h" : "ivt_card_h")}</b>` +
+      `<span>${n ? `${t("ivt_have", { n })}. ${refGoal(n)}` : t("ivt_card_p")}</span></div></div><button class="btn" data-act="invite">${t(n ? "ivt_again" : "ivt_btn")}</button></div>`;
+  }
+  ACT.invite = async () => {
+    closeSheet();
+    openLayer(`<div class="body" id="ivt"><div class="ldr">${waitCoin()}</div></div><div class="foot ivf" id="ivtF"><button class="btn2" data-act="layerClose">${t("pv_close")}</button></div>`);
+    let j;
+    try {
+      j = await api("invite");
+    } catch (e) {
+      const box = $("#ivt");
+      if (box) box.innerHTML = `<div class="empty inl">${coinSvg("")}<h3>${t("err_h")}</h3><p>${esc(errText(e))}</p><button class="btn" data-act="invite">${t("retry")}</button></div>`;
+      return;
+    }
+    S.ivt = j;
+    if (S.cand) { S.cand.ref_count = j.ref_count; S.cand.priority_until = j.priority_until; }
+    const box = $("#ivt"), foot = $("#ivtF");
+    if (!box || !foot) return; // людина вже закрила екран
+    const n = Number(j.ref_count) || 0;
+    const lv = (need, em, h, s) => `<div class="lv${n >= need ? " done" : ""}"><i>${em}</i><div><b>${t(h)}</b><span>${t(s)}</span></div>${n >= need ? "<em>✓</em>" : ""}</div>`;
+    box.innerHTML = `<button class="ivx" data-act="layerClose" aria-label="${t("pv_close")}">✕</button><div class="pad ivt">${coinSvg("ivcoin")}<div class="h2">${t("ivt_h")}</div><p class="sub">${t("ivt_sub")}</p>
+      <div class="prog"><div class="slots">${[0, 1, 2, 3, 4].map((k) => `<i class="${k < n ? "on" : ""}" style="--k:${k}">${k < n ? coinSvg("") : ""}</i>`).join("")}</div><b>${refGoal(n)}</b>${j.pending ? `<span>${t("ivt_pend", { n: j.pending })}</span>` : ""}</div>
+      <div class="lvs">${lv(1, "⚡", "ivt_l1", "ivt_l1s")}${lv(3, "🔥", "ivt_l3", "ivt_l3s")}${lv(5, "👑", "ivt_l5", "ivt_l5s")}
+        <div class="lv cash"><i>🚕</i><div><b>${t("ivt_taxi")}</b><span>${t("ivt_taxi_s")}</span></div></div></div>
+      <p class="small">${t("ivt_rule")}</p><p class="ivlink" id="ivLink" hidden>${esc(j.link)}</p></div>`;
+    foot.innerHTML = `<button class="btn" data-act="ivtSend">${t("ivt_send")}</button><button class="btn2" data-act="ivtCopy">${t("ivt_copy")}</button>`;
+  };
+  ACT.ivtSend = () => {
+    if (!S.ivt) return;
+    const url = "https://t.me/share/url?url=" + encodeURIComponent(S.ivt.link) + "&text=" + encodeURIComponent(t("ivt_text"));
+    try { if (ver("6.1")) { tg.openTelegramLink(url); return; } } catch { /* нижче */ }
+    window.open(url, "_blank");
+  };
+  async function copyText(s) {
+    try { await navigator.clipboard.writeText(s); return true; } catch { /* старий спосіб нижче */ }
+    const ta = document.createElement("textarea");
+    ta.value = s;
+    ta.style.cssText = "position:fixed;left:0;top:0;opacity:0";
+    document.body.appendChild(ta);
+    ta.select();
+    let ok = false;
+    try { ok = document.execCommand("copy"); } catch { /* не вийшло */ }
+    ta.remove();
+    return ok;
+  }
+  ACT.ivtCopy = async () => {
+    if (!S.ivt) return;
+    if (await copyText(S.ivt.link)) { toast(t("ivt_copied")); haptic("like"); return; }
+    const el = $("#ivLink");
+    if (el) { el.hidden = false; el.scrollIntoView({ block: "center" }); }
+    toast(t("ivt_copy_no"), true);
+  };
+
+  // Одразу після ❤️: пропонуємо покликати друга (раз на день і лише тим, у кого пріоритету зараз немає)
+  function inviteDue() {
+    if (!S.cand || !S.cand.registered || prioOn(S.cand) || S.ivtAsked) return false;
+    S.ivtAsked = true;
+    const day = new Date().toISOString().slice(0, 10);
+    try { if (localStorage.getItem("gw_ivt_ask") === day) return false; localStorage.setItem("gw_ivt_ask", day); } catch { /* без пам'яті — раз за відкриття */ }
+    return true;
+  }
+  function askInvite() {
+    openSheet(`<div class="nnask"><div class="nnbell">❤️</div><h3>${t("ivta_h")}</h3><p>${t("ivta_p")}</p></div>` +
+      `<button class="btn" data-act="invite">${t("ivt_btn")}</button><button class="btn2" style="margin-top:8px" data-act="sheetClose">${t("ivta_no")}</button>`);
+  }
+  ACT.sheetClose = () => closeSheet();
+
+  // Святкове віконце, коли нагороду видано
+  const STAR = `<svg viewBox="0 0 100 100"><path fill="currentColor" d="M50 4C53 36 62 46 86 50 62 54 53 64 50 96 47 64 38 54 14 50 38 46 47 36 50 4Z"/></svg>`;
+  function showReward(kind) { // fr — мене запросили; in — мій друг почав гортати
+    const c = S.cand, n = refN(c);
+    const k = kind === "fr" ? "rw_fr" : n === 5 ? "rw_5" : n === 3 ? "rw_3" : "rw_in";
+    const left = c && c.priority_until ? prioLeft(c.priority_until) : "";
+    openSheet(`<div class="rwd"><div class="rwc" aria-hidden="true"><i class="rays"></i>${[0, 1, 2, 3, 4, 5, 6, 7].map((x) => `<i class="rst" style="--a:${x * 45 + 12}deg;--r:${x % 2 ? 74 : 92}px;--z:${x % 2 ? 15 : 22}px">${STAR}</i>`).join("")}${coinSvg("rwcoin")}</div>` +
+      `<h3>${t(k + "_h")}</h3><p>${t(k + "_p", { t: left })}</p></div><button class="btn" data-act="rwGo">${t("rw_ok")}</button><button class="btn2" style="margin-top:8px" data-act="invite">${t(n ? "ivt_again" : "ivt_btn")}</button>`);
+    haptic("like");
+  }
+  ACT.rwGo = () => { closeSheet(); if (S.tab !== "jobs") { S.tab = "jobs"; renderTabs(); renderPane(); } };
+  // Друг почав гортати, поки мене не було: при відкритті застосунку святкуємо один раз
+  function checkReward() {
+    const c = S.cand;
+    if (!c || !c.registered) return;
+    let was = 0;
+    try { was = Number(localStorage.getItem("gw_ref_n") || 0); localStorage.setItem("gw_ref_n", String(refN(c))); } catch { return; }
+    if (refN(c) > was && prioOn(c) && !layerEl && !$("#sheet").classList.contains("open")) showReward("in");
+  }
+
   // «👁 Як мене бачить роботодавець» — та сама анкета, що приходить адміну, коли людина лайкає вакансію
   ACT.pvMe = () => {
     const c = S.cand;
@@ -1008,7 +1189,7 @@
     const row = (k, v) => `<div class="li"><span>${k}</span><b>${v}</b></div>`;
     openLayer(`<div class="body">${c.photo ? `<img class="big pvph" src="${esc(c.photo)}" alt="">` : ""}<div class="pad">
       <p class="sub pvsub">${t("pv_sub")}</p>
-      <div class="h2">${esc(c.name)}, ${esc(t("pv_age", { n: c.age }))}${Number(c.age) < 18 ? `<i class="warn">16–17</i>` : ""}</div>
+      <div class="h2">${esc(c.name)}, ${esc(t("pv_age", { n: c.age }))}${Number(c.age) < 18 ? `<i class="warn">16–17</i>` : ""}</div>${badges(prioOn(c), refN(c))}
       <div class="list">${row(t("pv_langs"), esc((c.languages || []).map(spokenLabel).join(", ")))}${row(t("pv_cats"), esc((c.categories || []).map(catLabel).join(", ")))}` +
       `${row(t("pv_city"), esc(c.city))}${row(t("pv_phone"), c.phone ? esc(c.phone) : t("pv_nophone"))}${row("Telegram", c.username ? "@" + esc(c.username) : t("pv_nonick"))}</div>
       ${c.about ? `<div class="about me">📝 ${esc(c.about)}</div>` : ""}</div></div>
@@ -1105,7 +1286,7 @@
     rr_polish: "🇵🇱 Потрібна польська", rr_experience: "🛠 Потрібен досвід", rr_filled: "✅ Вже знайшли людину", rr_schedule: "🕐 Не підходить графік / вік", rr_none: "Без причини",
     inv: "💌 Запросити знову", inv_q: "Запросити знову? Людині прийде: «Гарні новини! Ми хочемо розглянути тебе ще раз»",
     t_rej: "❌ Позначено — людині надіслано ввічливе повідомлення", t_inv: "💌 Запрошення надіслано", t_nd: "Збережено, але людині не доставлено: {e}",
-    tag_re: "🔁 повторно", tag_inv: "💌 запрошено", resp_empty_rej: "Тут порожньо", resp_empty_rej_p: "Сюди потрапляють відгуки з позначкою «❌ Не підійшло»",
+    by_fr: "🤝 Від друга", tag_re: "🔁 повторно", tag_inv: "💌 запрошено", resp_empty_rej: "Тут порожньо", resp_empty_rej_p: "Сюди потрапляють відгуки з позначкою «❌ Не підійшло»",
     e_already_rejected: "Уже позначено — онови список", e_bad_reason: "Обери причину",
     resp_empty_new: "Нових відгуків немає", resp_empty: "Тут поки порожньо", resp_empty_p: "Коли людина натисне ❤ на вакансії, вона з'явиться тут",
     resp_empty_done: "Ще нікого не позначено", resp_empty_done_p: "Натисни «✓ Позначити: зв'язався» під відгуком — і він з'явиться тут",
@@ -1360,6 +1541,7 @@
     openLayer(`<div class="body"><div class="pad"><div class="pvh">${A.pv_h}</div><div class="pvcard"><div class="card">${cardHTML(v)}</div></div>
       <div class="pvh">${A.pv_more}</div></div>${phHTML(v, false)}${detailBody(v)}</div>
       <div class="dacts"><button class="btn2" data-act="layerClose">${A.pv_close}</button></div>`);
+    fitDesc();
   };
   ACT.layerClose = () => closeLayer();
 
@@ -1390,12 +1572,14 @@
     const tel = r.phone ? String(r.phone).replace(/[^\d+]/g, "") : "";
     const nick = r.username && /^[A-Za-z0-9_]{3,32}$/.test(r.username) ? r.username : "";
     const tags = (r.relike_at ? `<i class="tagx">${A.tag_re}</i>` : "") + (r.invited_at && !rej ? `<i class="tagx">${A.tag_inv}</i>` : "");
-    return `<div class="cand${done ? " done" : ""}${rej ? " rej" : ""}" id="rc${i}">
+    const by = r.invited_by && r.invited_by.name ? r.invited_by : null;
+    return `<div class="cand${done ? " done" : ""}${rej ? " rej" : ""}${r.priority ? " gold" : ""}" id="rc${i}">
       <div class="ctop"><button class="ava" data-act="photoBig" data-i="${i}" aria-label="${A.photo_aria}">${avaInner(r.photo)}</button>
       <div><b>${esc(r.name)}, ${esc(r.age)}${Number(r.age) < 18 ? `<i class="warn">16–17</i>` : ""}${tags}</b>
       <span>📍 ${esc(r.city)} · 🗣 ${esc((r.languages || []).map((x) => SPOKEN_SHORT[x] || x).join(", "))}</span>
-      <span>${esc(ago(r.created_at))}${tel ? " · 📱 " + esc(r.phone) : ""}</span></div></div>
+      <span>${esc(ago(r.created_at))}${tel ? " · 📱 " + esc(r.phone) : ""}</span>${badges(r.priority, Number(r.ref_count) || 0, (k) => T.uk[k])}</div></div>
       <div class="about">❤ ${esc(r.vacancy_title)} · ${esc(r.vacancy_company)}${r.vacancy_city ? ", " + esc(r.vacancy_city) : ""}</div>
+      ${by ? `<div class="byfr">${A.by_fr}: <b>${esc(by.name)}</b>${by.username ? " · @" + esc(by.username) : ""}</div>` : ""}
       ${r.about ? `<div class="about me">📝 ${esc(r.about)}</div>` : ""}
       <div class="cbtns">${tel ? `<a class="mini" href="tel:${esc(tel)}">${A.call}</a>` : `<span class="mini ghost off">${A.no_phone}</span>`}` +
       (nick ? `<button class="mini ghost" data-act="write" data-u="${esc(nick)}">${A.write}</button>` : `<span class="mini ghost off">${A.no_nick}</span>`) +
