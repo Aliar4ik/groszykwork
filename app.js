@@ -88,6 +88,8 @@
       ivt_r1: "Друг має бути тут уперше, заповнити анкету й добре погортати вакансії. Тоді ⚡ увімкнеться вам обом", ivt_r2: "Дні пріоритету додаються, найбільше — 28 днів наперед", ivt_pend: "⏳ Уже тут, ще гортають: {n}",
       ivt_send: "✈️ Надіслати другу", ivt_copy: "🔗 Скопіювати посилання", ivt_copied: "🔗 Скопійовано! Встав у чат із другом", ivt_copy_no: "Скопіюй посилання вручну — воно над кнопками",
       ivt_text: "Шукаю роботу в GroszykWork: гортаєш вакансії, як анкети, і ставиш ❤️. Заходь за моїм посиланням — нам обом дадуть ⚡ Пріоритет на 7 днів",
+      shr_h: "Відгук полетів!", shr_p: "Показати твою анкету роботодавцю? Тоді тобі відповідять швидше. Він побачить ім'я, вік, фото, мови й «Про себе», а телефон і нік — коли візьме анкету в роботу. Дозвіл діє й для наступних ❤️, вимкнути можна в профілі.",
+      shr_yes: "👔 Так, показати", shr_no: "Ні, дякую", shr_ok: "✅ Роботодавець уже бачить твою анкету", shr_wait: "✅ Записали! Передамо анкету роботодавцю", shr_b: "Показувати роботодавцям", shr_s: "Після ❤️ анкета одразу йде роботодавцю",
       ivta_h: "Відгук полетів!", ivta_p: "Ми скоро з тобою зв'яжемось. Хочеш, щоб твої відгуки переглядали раніше за інших? Поклич друга: вам обом ⚡ Пріоритет на 7 днів", ivta_no: "Гортати далі",
       rw_fr_h: "Подарунок твій!", rw_fr_p: "⚡ Пріоритет увімкнено на 7 днів: твої відгуки переглядають раніше за інших. Твій друг отримав стільки ж",
       rw_in_h: "Друг уже з нами!", rw_in_p: "⚡ Пріоритет діє ще {t}. Саме час поставити ❤️", rw_3_h: "Тепер ти 🔥 «Свій»!", rw_3_p: "Значок уже в твоїй анкеті, і він назавжди. ⚡ Пріоритет діє ще {t}",
@@ -158,6 +160,8 @@
       ivt_r1: "Zaproszona osoba musi być tu pierwszy raz, wypełnić profil i przejrzeć sporo ofert. Wtedy ⚡ włączy się Wam obojgu", ivt_r2: "Dni priorytetu się sumują, maksymalnie 28 dni do przodu", ivt_pend: "⏳ Już tu są, jeszcze przeglądają: {n}",
       ivt_send: "✈️ Wyślij znajomym", ivt_copy: "🔗 Skopiuj link", ivt_copied: "🔗 Skopiowano! Wklej na czacie ze znajomym", ivt_copy_no: "Skopiuj link ręcznie — jest nad przyciskami",
       ivt_text: "Szukam pracy w GroszykWork: przeglądasz oferty jak profile i dajesz ❤️. Wejdź z mojego linku — oboje dostaniemy ⚡ Priorytet na 7 dni",
+      shr_h: "Zgłoszenie wysłane!", shr_p: "Pokazać Twój profil pracodawcy? Szybciej dostaniesz odpowiedź. Zobaczy imię, wiek, zdjęcie, języki i „O sobie”, a telefon i nick dopiero, gdy zajmie się profilem. Zgoda obejmie też kolejne ❤️, wyłączysz ją w profilu.",
+      shr_yes: "👔 Tak, pokaż", shr_no: "Nie, dziękuję", shr_ok: "✅ Pracodawca widzi już Twój profil", shr_wait: "✅ Zapisane! Przekażemy profil pracodawcy", shr_b: "Pokazuj pracodawcom", shr_s: "Po ❤️ profil od razu trafia do pracodawcy",
       ivta_h: "Zgłoszenie wysłane!", ivta_p: "Wkrótce się z Tobą skontaktujemy. Chcesz, żeby Twoje zgłoszenia oglądano wcześniej niż inne? Zaproś znajomych: oboje dostaniecie ⚡ Priorytet na 7 dni", ivta_no: "Przeglądaj dalej",
       rw_fr_h: "Prezent jest Twój!", rw_fr_p: "⚡ Priorytet włączony na 7 dni: Twoje zgłoszenia oglądamy wcześniej niż inne. Osoba, która Cię zaprosiła, dostała tyle samo",
       rw_in_h: "Znajomy już jest z nami!", rw_in_p: "⚡ Priorytet działa jeszcze {t}. To dobry moment na ❤️", rw_3_h: "Masz odznakę 🔥 „Swój”!", rw_3_p: "Jest już w Twoim profilu, na zawsze. ⚡ Priorytet działa jeszcze {t}",
@@ -228,6 +232,8 @@
       ivt_r1: "Your friend has to be new here, fill in a profile and swipe through plenty of jobs. Then ⚡ turns on for you both", ivt_r2: "Priority days add up, 28 days ahead at most", ivt_pend: "⏳ Joined, still swiping: {n}",
       ivt_send: "✈️ Send to a friend", ivt_copy: "🔗 Copy link", ivt_copied: "🔗 Copied! Paste it in a chat with your friend", ivt_copy_no: "Copy the link by hand — it's above the buttons",
       ivt_text: "I'm job hunting on GroszykWork: you swipe jobs like profiles and tap ❤️. Join with my link and we both get 7 days of ⚡ Priority",
+      shr_h: "Application sent!", shr_p: "Show your profile to the employer? You'll get an answer faster. They'll see your name, age, photo, languages and “About me”; your phone and nick only once they take your profile on. This also covers your next ❤️; turn it off in your profile.",
+      shr_yes: "👔 Yes, show it", shr_no: "No, thanks", shr_ok: "✅ The employer can already see your profile", shr_wait: "✅ Saved! We'll pass your profile to the employer", shr_b: "Show to employers", shr_s: "After ❤️ your profile goes straight to the employer",
       ivta_h: "Application sent!", ivta_p: "We'll get in touch soon. Want your applications seen before others? Invite a friend: you both get 7 days of ⚡ Priority", ivta_no: "Keep swiping",
       rw_fr_h: "The gift is yours!", rw_fr_p: "⚡ Priority is on for 7 days: your applications are seen before others. Your friend got the same",
       rw_in_h: "Your friend has joined!", rw_in_p: "⚡ Priority lasts another {t}. Great time to tap ❤️", rw_3_h: "You're a 🔥 “Regular” now!", rw_3_p: "The badge is in your profile for good. ⚡ Priority lasts another {t}",
@@ -945,10 +951,12 @@
     if (e) { errToast(e); renderDeck(); return; } // картка повертається на місце
     if (r.swipe === "ok" || r.swipe === "already_liked") {
       if (r.reward_until && S.cand) S.cand.priority_until = r.reward_until;
-      const ask = !r.reward_until && liked && r.swipe === "ok" && inviteDue();
-      if (liked && !ask && !r.reward_until) toast(t(S.cand && S.cand.hidden ? "liked_hid" : "liked"));
+      const shr = !r.reward_until && r.share && shareDue();
+      const ask = !shr && !r.reward_until && liked && r.swipe === "ok" && inviteDue();
+      if (liked && !ask && !shr && !r.reward_until) toast(t(S.cand && S.cand.hidden ? "liked_hid" : "liked"));
       applyNext(r.next);
       if (r.reward_until) showReward("fr");
+      else if (shr) askShare(v.id);
       else if (ask) askInvite();
       else if (!v.is_repeat && S.card && S.card.is_repeat) setTimeout(() => toast(t("repeats")), liked ? 2300 : 0);
     } else if (r.swipe === "paused") {
@@ -1081,6 +1089,7 @@
       <div class="list">
         ${sw("bc", t("bc_b"), t("bc_s"), !c.broadcast_off)}
         ${sw("nn", t("nn_b"), esc(t("nn_s", { city: c.city || "" })), !!c.notify_new)}
+        ${c.share || S.shrSeen ? sw("shr", t("shr_b"), t("shr_s"), !!c.share) : ""}
         ${sw("pause", t("on_b"), t("on_s"), !c.paused)}
         <div class="set"><div><b>${t("lang_b")}</b></div><div class="seg">${LANGS.map((l) => `<button class="${l === L ? "on" : ""}" data-act="plang" data-l="${l}">${LANG_SHORT[l]}</button>`).join("")}</div></div>
       </div></div></div>`;
@@ -1111,6 +1120,7 @@
   ACT.bc = (el) => setting(el, "broadcast_off", el.classList.contains("on")); // було увімкнено → вимикаємо розсилки
   ACT.pause = (el) => setting(el, "paused", el.classList.contains("on"));     // було активна → вимикаємо анкету
   ACT.nn = (el) => setting(el, "notify_new", !el.classList.contains("on"));   // було вимкнено → підписуємось
+  ACT.shr = (el) => { S.shrSeen = true; return setting(el, "share", !el.classList.contains("on")); }; // дозвіл показувати анкету роботодавцям
   async function nnOffFromChat() {
     if (!S.cand.notify_new) { toast(t("nn_was_off"), false, 4000); return; }
     try {
@@ -1240,6 +1250,35 @@
       `<button class="btn" data-act="invite">${t("ivt_btn")}</button><button class="btn2" style="margin-top:8px" data-act="sheetClose">${t("ivta_no")}</button>`);
   }
   ACT.sheetClose = () => closeSheet();
+
+  // Після ❤️ на вакансію, яку веде роботодавець: питаємо, чи показати йому анкету. «Ні» — не питаємо тиждень
+  function shareDue() {
+    try { return Date.now() - Number(localStorage.getItem("gw_shr_no") || 0) > 7 * 864e5; } catch { return !S.shrNo; }
+  }
+  function askShare(vid) {
+    openSheet(`<div class="nnask"><div class="nnbell">👔</div><h3>${t("shr_h")}</h3><p>${t("shr_p")}</p></div>` +
+      `<button class="btn" data-act="shrYes" data-id="${vid}">${t("shr_yes")}</button><button class="btn2" style="margin-top:8px" data-act="shrNo">${t("shr_no")}</button>`);
+  }
+  ACT.shrYes = async (el) => {
+    if (el.dataset.busy) return;
+    el.dataset.busy = "1";
+    try {
+      const j = await api("share", { vacancy_id: Number(el.dataset.id) });
+      if (S.cand) S.cand.share = true;
+      closeSheet();
+      haptic("like");
+      toast(t(j.shared ? "shr_ok" : "shr_wait"), false, 3500);
+    } catch (e) {
+      delete el.dataset.busy;
+      errToast(e);
+    }
+  };
+  ACT.shrNo = () => {
+    S.shrNo = true;
+    try { localStorage.setItem("gw_shr_no", String(Date.now())); } catch { /* без пам'яті — до закриття застосунку */ }
+    closeSheet();
+    toast(t("liked"));
+  };
 
   // Святкове віконце, коли нагороду видано
   const STAR = `<svg viewBox="0 0 100 100"><path fill="currentColor" d="M50 4C53 36 62 46 86 50 62 54 53 64 50 96 47 64 38 54 14 50 38 46 47 36 50 4Z"/></svg>`;
