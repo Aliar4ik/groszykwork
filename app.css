@@ -484,3 +484,19 @@ svg.in-l{display:block}
 .sheet .rwd p{font-size:14.5px;line-height:1.4;margin:0 0 14px}
 @media(max-height:620px){.rwc{height:150px}.rwcoin{width:90px;height:90px}.rst{--r:66px!important}}
 @media(prefers-reduced-motion:reduce){.slots i.on,.rays,.rwcoin,.rst,.ivterms{animation:none!important}.rst{transform:rotate(var(--a)) translateY(calc(var(--r)*-1))}}
+/* Особливі написи від адміна, «Анкета на перевірці», «Доступ закрито» */
+.bdg.spec{background:linear-gradient(135deg,#FFE9A8,#FFC21A 55%,#E8A600);color:#03123F;border-color:#FFE9A8;max-width:100%;overflow:hidden;text-overflow:ellipsis}
+.pst.wait::before{background:#FFC21A}
+.fixb{display:grid;grid-template-columns:auto minmax(0,1fr);gap:4px 12px;align-items:center;background:linear-gradient(135deg,#1A3A99,#0D2266);border:1px solid #E8A600;border-radius:20px;padding:13px 14px;margin-bottom:10px}
+.h2+.fixb{margin-top:10px}
+.fixb>i{font-style:normal;font-size:26px;line-height:1}
+.fixb b{display:block;font:700 15px/1.25 Unbounded,"Segoe UI",sans-serif;margin-bottom:3px}
+.fixb span{display:block;font-size:14px;line-height:1.35;color:#C9D4F5;overflow-wrap:anywhere;white-space:pre-line}
+.fixb .btn{grid-column:1/-1;margin-top:8px;padding:12px}
+.fixs{display:flex;align-items:center;gap:8px;width:calc(100% - 28px);margin:10px 14px 0;padding:9px 13px;border:1px solid #E8A600;border-radius:14px;background:#12307F;color:var(--ink);font:700 14px/1.25 Manrope,"Segoe UI",sans-serif;text-align:left;cursor:pointer}
+.fixs em{margin-left:auto;font-style:normal;font-size:20px;line-height:1;color:#FFC21A}
+.fld.ask input,.fld.ask textarea,.fld.ask .photo{border-color:#FFC21A;box-shadow:0 0 0 3px rgba(255,194,26,.28)}
+#fPhone.ask .btn2{border-color:#FFC21A;box-shadow:0 0 0 3px rgba(255,194,26,.28)}
+.banic{font-size:64px;line-height:1}
+.center .banr{color:var(--ink);font-weight:700;overflow-wrap:anywhere}
+.center .btn2{max-width:280px;margin-top:8px}

@@ -93,6 +93,12 @@
       rw_in_h: "Друг уже з нами!", rw_in_p: "⚡ Пріоритет діє ще {t}. Саме час поставити ❤️", rw_3_h: "Тепер ти 🔥 «Свій»!", rw_3_p: "Значок уже в твоїй анкеті, і він назавжди. ⚡ Пріоритет діє ще {t}",
       rw_5_h: "Ти — 👑 «Легенда»!", rw_5_p: "Корона й золота рамка вже в твоїй анкеті, назавжди. ⚡ Пріоритет діє ще {t}", rw_ok: "🔥 Гортати вакансії",
       prio_h: "Ти в пріоритеті", prio_p: "Твої відгуки зараз переглядають раніше за інших", prio_left: "залишилось", prio_dh: "{d} дн {h} год", prio_hm: "{h} год {m} хв",
+      hid_h: "Анкета на перевірці", hid_ok: "Перевіряємо. Усі твої ❤️ збережено, робити нічого не треба.", hid_st: "На перевірці",
+      fix_h: "Онови, будь ласка, анкету", fix_b: "✏️ Виправити", fix_ok: "Дякуємо! Передали на перевірку 🙌", liked_hid: "❤️ Збережено! Надішлемо, щойно перевіримо анкету",
+      fx_photo: "Зміни фото на таке, де добре видно обличчя.", fx_about: "Допиши кілька слів «Про себе»: досвід, коли можеш працювати.", fx_phone: "Додай номер телефону, щоб ми могли швидко тобі подзвонити.",
+      fx_name: "Перевір ім'я та вік: вони мають бути справжніми.", fx_any: "Перевір, чи все правильно: фото, ім'я, вік, «Про себе».",
+      ban_h: "Доступ закрито", ban_t: "До {d} вакансії недоступні.", ban_f: "Вакансії більше недоступні.", ban_r: "Причина: {r}", ban_x: "Закрити",
+      bn_spam: "спам", bn_rude: "грубе спілкування", bn_fake: "несправжня анкета",
       b_prio: "⚡ Пріоритет", b_3: "🔥 Свій", b_5: "👑 Легенда", e_not_registered: "Спершу заповни анкету",
     },
     pl: {
@@ -157,6 +163,12 @@
       rw_in_h: "Znajomy już jest z nami!", rw_in_p: "⚡ Priorytet działa jeszcze {t}. To dobry moment na ❤️", rw_3_h: "Masz odznakę 🔥 „Swój”!", rw_3_p: "Jest już w Twoim profilu, na zawsze. ⚡ Priorytet działa jeszcze {t}",
       rw_5_h: "Masz tytuł 👑 „Legenda”!", rw_5_p: "Korona i złota ramka są już w Twoim profilu, na zawsze. ⚡ Priorytet działa jeszcze {t}", rw_ok: "🔥 Przeglądaj oferty",
       prio_h: "Masz priorytet", prio_p: "Twoje zgłoszenia oglądamy teraz wcześniej niż inne", prio_left: "zostało", prio_dh: "{d} dni {h} godz.", prio_hm: "{h} godz. {m} min",
+      hid_h: "Profil jest sprawdzany", hid_ok: "Sprawdzamy. Wszystkie Twoje ❤️ są zapisane, nic nie musisz robić.", hid_st: "Sprawdzamy profil",
+      fix_h: "Zaktualizuj, proszę, profil", fix_b: "✏️ Popraw", fix_ok: "Dziękujemy! Przekazane do sprawdzenia 🙌", liked_hid: "❤️ Zapisane! Wyślemy, gdy tylko sprawdzimy profil",
+      fx_photo: "Zmień zdjęcie na takie, na którym dobrze widać twarz.", fx_about: "Napisz kilka słów w polu „O sobie”: doświadczenie, kiedy możesz pracować.", fx_phone: "Dodaj numer telefonu, żebyśmy mogli szybko zadzwonić.",
+      fx_name: "Sprawdź imię i wiek: muszą być prawdziwe.", fx_any: "Sprawdź, czy wszystko się zgadza: zdjęcie, imię, wiek, „O sobie”.",
+      ban_h: "Dostęp zablokowany", ban_t: "Do {d} oferty są niedostępne.", ban_f: "Oferty nie są już dostępne.", ban_r: "Powód: {r}", ban_x: "Zamknij",
+      bn_spam: "spam", bn_rude: "obraźliwe wiadomości", bn_fake: "nieprawdziwy profil",
       b_prio: "⚡ Priorytet", b_3: "🔥 Swój", b_5: "👑 Legenda", e_not_registered: "Najpierw wypełnij profil",
     },
     en: {
@@ -221,6 +233,12 @@
       rw_in_h: "Your friend has joined!", rw_in_p: "⚡ Priority lasts another {t}. Great time to tap ❤️", rw_3_h: "You're a 🔥 “Regular” now!", rw_3_p: "The badge is in your profile for good. ⚡ Priority lasts another {t}",
       rw_5_h: "You're a 👑 “Legend”!", rw_5_p: "The crown and gold frame are in your profile for good. ⚡ Priority lasts another {t}", rw_ok: "🔥 Browse jobs",
       prio_h: "You have priority", prio_p: "Your applications are now seen before others", prio_left: "left", prio_dh: "{d}d {h}h", prio_hm: "{h}h {m}m",
+      hid_h: "Profile under review", hid_ok: "We're checking it. All your ❤️ are saved, nothing for you to do.", hid_st: "Under review",
+      fix_h: "Please update your profile", fix_b: "✏️ Fix it", fix_ok: "Thanks! Sent for review 🙌", liked_hid: "❤️ Saved! We'll send it once your profile is checked",
+      fx_photo: "Change your photo to one where your face is clearly visible.", fx_about: "Add a few words in “About me”: experience, when you can work.", fx_phone: "Add your phone number so we can call you quickly.",
+      fx_name: "Check your name and age: they must be real.", fx_any: "Check that everything is right: photo, name, age, “About me”.",
+      ban_h: "Access closed", ban_t: "Jobs are unavailable until {d}.", ban_f: "Jobs are no longer available.", ban_r: "Reason: {r}", ban_x: "Close",
+      bn_spam: "spam", bn_rude: "abusive messages", bn_fake: "fake profile",
       b_prio: "⚡ Priority", b_3: "🔥 Regular", b_5: "👑 Legend", e_not_registered: "Fill in your profile first",
     },
   };
@@ -232,7 +250,7 @@
   };
   // Яку сторінку відкрити одразу: ?p=… з кнопки в повідомленні бота (напр., «📋 Відгуки в застосунку»)
   const START_PAGE = (() => { try { return new URLSearchParams(location.search).get("p") || (tg && tg.initDataUnsafe && tg.initDataUnsafe.start_param) || ""; } catch { return ""; } })();
-  const PAGE_TAB = { invite: "profile", "adm-vacancies": "adm-vac", "adm-responses": "adm-resp", "adm-questions": "adm-q", profile: "profile", my: "my", "nn-off": "profile" };
+  const PAGE_TAB = { invite: "profile", edit: "profile", "adm-vacancies": "adm-vac", "adm-responses": "adm-resp", "adm-questions": "adm-q", profile: "profile", my: "my", "nn-off": "profile" };
   let startUsed = false;
 
   // ───────────────────────── Дрібниці ─────────────────────────
@@ -295,7 +313,7 @@
   const chip = (label, on, act, val) => `<button type="button" class="chip${on ? " on" : ""}" data-act="${act}" data-v="${esc(val)}">${esc(label)}</button>`;
 
   // ───────────────────────── Сервер ─────────────────────────
-  class ApiError extends Error { constructor(code) { super(code); this.code = code; } }
+  class ApiError extends Error { constructor(code, data) { super(code); this.code = code; this.data = data || null; } }
   async function api(action, data = {}) {
     let res;
     try {
@@ -308,6 +326,7 @@
     try { j = await res.json(); } catch { /* нижче */ }
     if (res.status === 401) throw new ApiError("auth");
     if (!j) throw new ApiError("server");
+    if (j.error === "banned") { viewBanned(j); throw new ApiError("banned", j); }
     if (!j.ok) throw new ApiError(j.error || "server");
     return j;
   }
@@ -328,7 +347,7 @@
   }
   // Показати підказку після тієї, що зараз на екрані (щоб не перебити «❤️ Круто!»)
   const toastNext = (msg, ms) => setTimeout(() => toast(msg, false, ms), Math.max(0, toastUntil - Date.now()));
-  const errToast = (e) => { toast(errText(e), true); haptic("err"); };
+  const errToast = (e) => { if (e && e.code === "banned") return; toast(errText(e), true); haptic("err"); }; // бан має свій екран
   function haptic(kind) {
     try {
       if (!ver("6.1")) return;
@@ -399,7 +418,18 @@
     screen(`<div class="center">${coinSvg("coin")}<h2>${t("nogram_h")}</h2><p>${t("nogram_p")}</p>` +
       `<a class="btn" href="${BOT_URL}" style="text-decoration:none">${t("nogram_b")}</a></div>`);
   }
+  const LOC = { uk: "uk-UA", pl: "pl-PL", en: "en-GB" };
+  const dayMonth = (iso) => { try { return new Date(iso).toLocaleDateString(LOC[L], { day: "numeric", month: "long" }); } catch { return String(iso).slice(0, 10); } };
+  function viewBanned(j) {
+    setLang(j.lang || L);
+    const r = !j.reason ? "" : String(j.reason).startsWith("t:") ? j.reason.slice(2) : T[L]["bn_" + j.reason] ? t("bn_" + j.reason) : "";
+    S.busy = false;
+    screen(`<div class="center"><div class="banic" aria-hidden="true">🚫</div><h2>${t("ban_h")}</h2><p>${j.until ? t("ban_t", { d: dayMonth(j.until) }) : t("ban_f")}</p>` +
+      (r ? `<p class="banr">${t("ban_r", { r: esc(r) })}</p>` : "") + `<button class="btn2" data-act="banClose">${t("ban_x")}</button></div>`);
+  }
+  ACT.banClose = () => { try { tg.close(); } catch { /* поза Telegram закривати нічого */ } };
   function viewError(e) {
+    if (e && e.code === "banned") return; // екран «Доступ закрито» вже показано
     screen(`<div class="center">${coinSvg("coin")}<h2>${t("err_h")}</h2><p>${esc(errText(e))}</p><button class="btn" data-act="retry">${t("retry")}</button></div>`);
   }
   ACT.retry = () => boot();
@@ -414,12 +444,13 @@
       S.cand = j.candidate;
       S.tgName = (j.user && j.user.first_name) || "";
       setLang(j.lang);
-      let tab = S.tab, openMy = false, nnOff = false, openInvite = false;
+      let tab = S.tab, openMy = false, nnOff = false, openInvite = false, openEdit = false;
       if (!startUsed) {
         startUsed = true;
         const pt = PAGE_TAB[START_PAGE];
         if (pt && (S.isAdmin || pt === "profile" || pt === "my")) tab = pt;
         openInvite = START_PAGE === "invite"; // кнопка «🎁 Запросити ще» з чату
+        openEdit = START_PAGE === "edit"; // кнопка «✏️ Виправити анкету» з чату
         openMy = pt === "my" && S.isAdmin; // в адміна «Мої відгуки» — у профілі, окремої вкладки немає
         nnOff = START_PAGE === "nn-off"; // кнопка «🔕 Вимкнути такі повідомлення» з чату — вимикаємо одразу, без зайвих натискань
       }
@@ -429,6 +460,7 @@
         if (openMy && S.cand && S.cand.registered) ACT.myOpen();
         if (nnOff && S.cand && S.cand.registered) nnOffFromChat();
         if (openInvite && S.cand && S.cand.registered) ACT.invite();
+        else if (openEdit && S.cand && S.cand.registered) viewForm(true);
         else if (introOn) introGone.then(checkReward);
         else checkReward();
       }
@@ -477,7 +509,7 @@
     const back = () => { S.form = null; if (edit) showMain("profile"); else viewWelcome(); };
     screen(`<div class="scr"><div class="body"><div class="pad">
       <div class="h2">${t(edit ? "edit_h" : "form_h")}</div>
-      <p class="sub">${t(edit ? "edit_sub" : "form_sub")}</p>
+      ${edit && c.fix ? fixBox(c, false) : `<p class="sub">${t(edit ? "edit_sub" : "form_sub")}</p>`}
       <div class="fld" id="fPhoto"><button type="button" class="photo" data-act="pickPhoto"><div class="ava" id="fAva">${avaInner(f.photoUrl)}<em>+</em></div>
         <div><b>${t("photo_b")}</b><span>${t(f.photoUrl ? "photo_ch" : "photo_s")}</span></div></button><div class="err"></div></div>
       <div class="two">
@@ -493,6 +525,9 @@
       <div class="fld"><span class="l">${t("phone_l")}</span><div id="fPhone">${phoneBox()}</div></div>
     </div></div>
     <div class="foot"><button class="btn" id="bSave" data-act="saveProfile">${t(edit ? "save" : "save_first")}</button></div></div>`, back);
+    const ask = edit && c.fix ? { photo: ["fPhoto"], about: ["fAbout"], phone: ["fPhone"], name: ["fName", "fAge"] }[c.fix.kind] || [] : [];
+    ask.forEach((id) => { const el = document.getElementById(id); if (el) el.classList.add("ask"); });
+    if (ask[0] && ask[0] !== "fPhoto") scrollToErr(ask[0]);
   }
   function setErr(id, msg) {
     const f = document.getElementById(id);
@@ -569,11 +604,16 @@
 
   // Номер — лише кнопкою Telegram (підписаний Telegram, підробити не можна)
   function setPhone(p) {
-    if (S.cand) S.cand.phone = p;
+    if (S.cand) {
+      S.cand.phone = p;
+      if (p && S.cand.fix && S.cand.fix.kind === "phone") S.cand.fix = null; // саме про це й просили
+    }
     if (S.form) S.form.phone = p;
     const b = $("#fPhone");
     if (b) b.innerHTML = phoneBox();
-    if (!S.form && S.tab === "profile" && $("#pane")) renderProfile();
+    const fx = S.form && p && $(".fixb"); // прохання «додай телефон» виконано прямо у формі
+    if (fx && S.cand && !S.cand.fix) fx.remove();
+    if (!S.form && $("#pane") && (S.tab === "profile" || S.tab === "jobs")) renderPane();
   }
   ACT.phone = () => {
     if (!ver("6.9")) { toast(t("phone_old"), true); return; }
@@ -626,11 +666,12 @@
         name, age, languages: [...f.langs], categories: [...f.cats], city, lang: L, about,
         consent: S.consent ? true : undefined, photo: f.photo || undefined,
       });
+      const asked = !!(S.cand && S.cand.fix);
       S.cand = j.candidate;
       S.form = null;
       S.jobsStale = true;
       S.busy = false;
-      toast(t("saved"));
+      toast(t(asked && !S.cand.fix ? "fix_ok" : "saved"));
       haptic("like");
       showMain(f.edit ? "profile" : "jobs");
       return;
@@ -696,7 +737,10 @@
     return t("f_all");
   }
   function renderJobs() {
-    $("#pane").innerHTML = `<div class="body" style="overflow:hidden">
+    const c = S.cand || {};
+    const strip = c.fix ? `<button class="fixs" data-act="${c.fix.kind === "phone" ? "phone" : "edit"}">${c.hidden ? "🔎" : "✏️"} <b>${t(c.hidden ? "hid_h" : "fix_h")}</b><em>›</em></button>`
+      : c.hidden ? `<button class="fixs" data-act="tab" data-tab="profile">🔎 <b>${t("hid_h")}</b><em>›</em></button>` : "";
+    $("#pane").innerHTML = `<div class="body" style="overflow:hidden">${strip}
       <div class="bar"><button class="filter" id="bFilter" data-act="filter">${esc(filterLabel())} ▾</button><div class="repbar" id="repbar" hidden></div></div>
       <div class="deck" id="deck"></div>
       <div class="acts"><button class="act no" id="bNo" data-act="no" aria-label="${t("st_no")}"><svg><use href="#ix"/></svg></button>` +
@@ -902,7 +946,7 @@
     if (r.swipe === "ok" || r.swipe === "already_liked") {
       if (r.reward_until && S.cand) S.cand.priority_until = r.reward_until;
       const ask = !r.reward_until && liked && r.swipe === "ok" && inviteDue();
-      if (liked && !ask && !r.reward_until) toast(t("liked"));
+      if (liked && !ask && !r.reward_until) toast(t(S.cand && S.cand.hidden ? "liked_hid" : "liked"));
       applyNext(r.next);
       if (r.reward_until) showReward("fr");
       else if (ask) askInvite();
@@ -1020,8 +1064,8 @@
   function renderProfile() {
     const c = S.cand;
     $("#pane").innerHTML = `<div class="body"><div class="pad">
-      <div class="pcard${prioOn(c) || refN(c) >= 5 ? " gold" : ""}"><div class="ava">${avaInner(c.photo)}</div><div><b>${esc(c.name)}, ${esc(c.age)}</b><span>📍 ${esc(c.city)}</span>` +
-      `<span class="pst${c.paused ? " off" : ""}">${t(c.paused ? "pr_paused" : "pr_active")}</span>${badges(prioOn(c), refN(c))}</div>` +
+      ${fixBox(c)}<div class="pcard${prioOn(c) || lvlOf(c) >= 5 ? " gold" : ""}"><div class="ava">${avaInner(c.photo)}</div><div><b>${esc(c.name)}, ${esc(c.age)}</b><span>📍 ${esc(c.city)}</span>` +
+      `<span class="pst${c.paused ? " off" : c.hidden ? " wait" : ""}">${t(c.paused ? "pr_paused" : c.hidden ? "hid_st" : "pr_active")}</span>${badges(prioOn(c), lvlOf(c), c.badges)}</div>` +
       `<button class="pen" data-act="edit" aria-label="${t("edit")}">✏️</button></div>
       ${inviteCard(c)}
       <button class="btn2 pvbtn" data-act="pvMe">${t("pv_btn")}</button>
@@ -1042,6 +1086,14 @@
       </div></div></div>`;
   }
   ACT.edit = () => viewForm(true);
+  // «Анкета на перевірці» / «Онови, будь ласка, анкету»: що саме попросив адмін
+  function fixBox(c, btn = true) {
+    if (!c || (!c.fix && !c.hidden)) return "";
+    const f = c.fix;
+    const txt = !f ? t("hid_ok") : f.kind === "own" ? esc(f.text) : t(T[L]["fx_" + f.kind] ? "fx_" + f.kind : "fx_any");
+    const act = !f || !btn ? "" : f.kind === "phone" ? `<button class="btn" data-act="phone">${t("phone_share")}</button>` : `<button class="btn" data-act="edit">${t("fix_b")}</button>`;
+    return `<div class="fixb"><i aria-hidden="true">${c.hidden ? "🔎" : "✏️"}</i><div><b>${t(c.hidden ? "hid_h" : "fix_h")}</b><span>${txt}</span></div>${act}</div>`;
+  }
   async function setting(el, key, val) {
     if (el.dataset.busy) return;
     el.dataset.busy = "1";
@@ -1079,27 +1131,40 @@
     const m = Math.max(1, Math.floor((Date.parse(iso) - Date.now()) / 60000));
     return m >= 1440 ? t("prio_dh", { d: Math.floor(m / 1440), h: Math.floor((m % 1440) / 60) }) : t("prio_hm", { h: Math.floor(m / 60), m: m % 60 });
   }
-  function badges(prio, n, tx = t) {
+  // Рівень рахує сервер (0 — звичайний, 3 — «Свій», 5 — «Легенда»)
+  const ownLvl = (n) => (n >= 5 ? 5 : n >= 3 ? 3 : 0);
+  const lvlOf = (c) => (c && c.level !== undefined && c.level !== null ? Number(c.level) : ownLvl(refN(c)));
+  // Особливі написи: готові (з перекладом) або свої — "t:🎸 Текст"
+  const SPEC = {
+    vip: { uk: "⭐ VIP", pl: "⭐ VIP", en: "⭐ VIP" }, ok: { uk: "✅ Перевірено", pl: "✅ Zweryfikowany profil", en: "✅ Verified" },
+    taxi: { uk: "🚕 Водій", pl: "🚕 Kierowca", en: "🚕 Driver" }, cour: { uk: "🛵 Кур'єр", pl: "🛵 Kurier", en: "🛵 Courier" },
+    part: { uk: "🤝 Партнер", pl: "🤝 Partner", en: "🤝 Partner" }, test: { uk: "🧪 Тестувальник", pl: "🧪 Tester", en: "🧪 Tester" },
+  };
+  function badges(prio, lvl, spec, lang = L) {
     const a = [];
-    if (prio) a.push(tx("b_prio"));
-    if (n >= 5) a.push(tx("b_5")); else if (n >= 3) a.push(tx("b_3"));
-    return a.length ? `<div class="bdgs">${a.map((x) => `<i class="bdg">${x}</i>`).join("")}</div>` : "";
+    if (prio) a.push(`<i class="bdg">${T[lang].b_prio}</i>`);
+    if (lvl >= 5) a.push(`<i class="bdg">${T[lang].b_5}</i>`); else if (lvl >= 3) a.push(`<i class="bdg">${T[lang].b_3}</i>`);
+    for (const b of spec || []) {
+      const x = String(b).startsWith("t:") ? String(b).slice(2) : SPEC[b] ? SPEC[b][lang] : "";
+      if (x) a.push(`<i class="bdg spec">${esc(x)}</i>`);
+    }
+    return a.length ? `<div class="bdgs">${a.join("")}</div>` : "";
   }
   // «Ще 2 друзі, і ти 🔥 «Свій»» — видно, скільки лишилось до наступної нагороди
-  function refGoal(n) {
-    if (n >= 5) return { uk: "Кожен новий друг — ще +7 днів ⚡", pl: "Każda nowa osoba to +7 dni ⚡", en: "Every new friend is +7 days of ⚡" }[L];
-    const k = n < 3 ? 3 - n : 5 - n;
-    const st = t(n < 3 ? "b_3" : "b_5");
-    if (L === "pl") return `Jeszcze ${k} ${k === 1 ? "osoba" : "osoby"} do: ${st}`;
+  function refGoal(n, lvl = ownLvl(n)) {
+    if (lvl >= 5 || lvl < ownLvl(n)) return { uk: "Кожен новий друг — ще +7 днів ⚡", pl: "Każda nowa osoba to +7 dni ⚡", en: "Every new friend is +7 days of ⚡" }[L];
+    const k = lvl < 3 ? 3 - n : 5 - n;
+    const st = t(lvl < 3 ? "b_3" : "b_5");
+    if (L === "pl") return `Jeszcze ${k} ${k === 1 ? "osoba" : k < 5 ? "osoby" : "osób"} do: ${st}`;
     if (L === "en") return `${k} more friend${k === 1 ? "" : "s"} to: ${st}`;
-    return `Ще ${k} ${k === 1 ? "друг" : "друзі"}, і ти ${st.split(" ")[0]} «${st.split(" ")[1]}»`;
+    return `Ще ${k} ${k === 1 ? "друг" : k < 5 ? "друзі" : "друзів"}, і ти ${st.split(" ")[0]} «${st.split(" ")[1]}»`;
   }
   function inviteCard(c) {
     const n = refN(c), on = prioOn(c);
     const timer = on ? `<div class="prio"><div><b>${t("prio_h")}</b><span>${t("prio_p")}</span></div><div class="clock"><b>${prioLeft(c.priority_until)}</b><span>${t("prio_left")}</span></div>` +
       `<div class="pbar"><i style="width:${Math.max(3, Math.min(100, (Date.parse(c.priority_until) - Date.now()) / 6048000))}%"></i></div></div>` : "";
     return timer + `<div class="ivc"><div class="ivct">${coinSvg("rcoin")}<div><b>${t(on || n ? "ivt_card2_h" : "ivt_card_h")}</b>` +
-      `<span>${n ? `${t("ivt_have", { n })}. ${refGoal(n)}` : t("ivt_card_p")}</span></div></div><button class="btn" data-act="invite">${t(n ? "ivt_again" : "ivt_btn")}</button></div>`;
+      `<span>${n ? `${t("ivt_have", { n })}. ${refGoal(n, lvlOf(c))}` : t("ivt_card_p")}</span></div></div><button class="btn" data-act="invite">${t(n ? "ivt_again" : "ivt_btn")}</button></div>`;
   }
   // Акції від фірм за приведеного друга. Нова акція: рядок тут + тексти of_<id> і of_<id>_s трьома мовами.
   const OFFERS = [{ id: "taxi", em: "🚕" }];
@@ -1115,14 +1180,14 @@
       return;
     }
     S.ivt = j;
-    if (S.cand) { S.cand.ref_count = j.ref_count; S.cand.priority_until = j.priority_until; }
+    if (S.cand) { S.cand.ref_count = j.ref_count; S.cand.level = j.level; S.cand.priority_until = j.priority_until; }
     const box = $("#ivt"), foot = $("#ivtF");
     if (!box || !foot) return; // людина вже закрила екран
-    const n = Number(j.ref_count) || 0;
-    const lv = (need, em, h, s) => `<div class="lv${n >= need ? " done" : ""}"><i>${em}</i><div><b>${t(h)}</b><span>${t(s)}</span></div>${n >= need ? "<em>✓</em>" : ""}</div>`;
+    const n = Number(j.ref_count) || 0, lvl = lvlOf(j);
+    const lv = (need, em, h, s, ok = n >= need) => `<div class="lv${ok ? " done" : ""}"><i>${em}</i><div><b>${t(h)}</b><span>${t(s)}</span></div>${ok ? "<em>✓</em>" : ""}</div>`;
     box.innerHTML = `<button class="ivx" data-act="layerClose" aria-label="${t("pv_close")}">✕</button><div class="pad ivt">${coinSvg("ivcoin")}<div class="h2">${t("ivt_h")}</div><p class="sub">${t("ivt_sub")}</p>
-      <div class="prog"><div class="slots">${[0, 1, 2, 3, 4].map((k) => `<i class="${k < n ? "on" : ""}" style="--k:${k}">${k < n ? coinSvg("") : ""}</i>`).join("")}</div><b>${refGoal(n)}</b>${j.pending ? `<span>${t("ivt_pend", { n: j.pending })}</span>` : ""}</div>
-      <div class="lvs">${lv(1, "⚡", "ivt_l1", "ivt_l1s")}${lv(3, "🔥", "ivt_l3", "ivt_l3s")}${lv(5, "👑", "ivt_l5", "ivt_l5s")}
+      <div class="prog"><div class="slots">${[0, 1, 2, 3, 4].map((k) => `<i class="${k < n ? "on" : ""}" style="--k:${k}">${k < n ? coinSvg("") : ""}</i>`).join("")}</div><b>${refGoal(n, lvl)}</b>${j.pending ? `<span>${t("ivt_pend", { n: j.pending })}</span>` : ""}</div>
+      <div class="lvs">${lv(1, "⚡", "ivt_l1", "ivt_l1s")}${lv(3, "🔥", "ivt_l3", "ivt_l3s", lvl >= 3)}${lv(5, "👑", "ivt_l5", "ivt_l5s", lvl >= 5)}
         <button class="lv ivmore" data-act="ivtMore" aria-expanded="false" aria-controls="ivTerms"><i>💰</i><div><b>${t("ivt_more")}</b><span>${t("ivt_more_s")}</span></div><em>›</em></button></div>
       <div class="lvs ivterms" id="ivTerms" hidden>${OFFERS.map((o) => `<div class="lv cash"><i>${o.em}</i><div><b>${t("of_" + o.id)}</b><span>${t("of_" + o.id + "_s")}</span></div></div>`).join("")}
         <div class="ivrules"><b>${t("ivt_rules")}</b><p>${t("ivt_r1")}</p><p>${t("ivt_r2")}</p></div></div>
@@ -1164,7 +1229,7 @@
 
   // Одразу після ❤️: пропонуємо покликати друга (раз на день і лише тим, у кого пріоритету зараз немає)
   function inviteDue() {
-    if (!S.cand || !S.cand.registered || prioOn(S.cand) || S.ivtAsked) return false;
+    if (!S.cand || !S.cand.registered || S.cand.hidden || prioOn(S.cand) || S.ivtAsked) return false;
     S.ivtAsked = true;
     const day = new Date().toISOString().slice(0, 10);
     try { if (localStorage.getItem("gw_ivt_ask") === day) return false; localStorage.setItem("gw_ivt_ask", day); } catch { /* без пам'яті — раз за відкриття */ }
@@ -1179,8 +1244,8 @@
   // Святкове віконце, коли нагороду видано
   const STAR = `<svg viewBox="0 0 100 100"><path fill="currentColor" d="M50 4C53 36 62 46 86 50 62 54 53 64 50 96 47 64 38 54 14 50 38 46 47 36 50 4Z"/></svg>`;
   function showReward(kind) { // fr — мене запросили; in — мого друга зараховано
-    const c = S.cand, n = refN(c);
-    const k = kind === "fr" ? "rw_fr" : n === 5 ? "rw_5" : n === 3 ? "rw_3" : "rw_in";
+    const c = S.cand, n = refN(c), own = lvlOf(c) === ownLvl(n);
+    const k = kind === "fr" ? "rw_fr" : !own ? "rw_in" : n === 5 ? "rw_5" : n === 3 ? "rw_3" : "rw_in";
     const left = c && c.priority_until ? prioLeft(c.priority_until) : "";
     openSheet(`<div class="rwd"><div class="rwc" aria-hidden="true"><i class="rays"></i>${[0, 1, 2, 3, 4, 5, 6, 7].map((x) => `<i class="rst" style="--a:${x * 45 + 12}deg;--r:${x % 2 ? 74 : 92}px;--z:${x % 2 ? 15 : 22}px">${STAR}</i>`).join("")}${coinSvg("rwcoin")}</div>` +
       `<h3>${t(k + "_h")}</h3><p>${t(k + "_p", { t: left })}</p></div><button class="btn" data-act="rwGo">${t("rw_ok")}</button><button class="btn2" style="margin-top:8px" data-act="invite">${t(n ? "ivt_again" : "ivt_btn")}</button>`);
@@ -1203,7 +1268,7 @@
     const row = (k, v) => `<div class="li"><span>${k}</span><b>${v}</b></div>`;
     openLayer(`<div class="body">${c.photo ? `<img class="big pvph" src="${esc(c.photo)}" alt="">` : ""}<div class="pad">
       <p class="sub pvsub">${t("pv_sub")}</p>
-      <div class="h2">${esc(c.name)}, ${esc(t("pv_age", { n: c.age }))}${Number(c.age) < 18 ? `<i class="warn">16–17</i>` : ""}</div>${badges(prioOn(c), refN(c))}
+      <div class="h2">${esc(c.name)}, ${esc(t("pv_age", { n: c.age }))}${Number(c.age) < 18 ? `<i class="warn">16–17</i>` : ""}</div>${badges(prioOn(c), lvlOf(c), c.badges)}
       <div class="list">${row(t("pv_langs"), esc((c.languages || []).map(spokenLabel).join(", ")))}${row(t("pv_cats"), esc((c.categories || []).map(catLabel).join(", ")))}` +
       `${row(t("pv_city"), esc(c.city))}${row(t("pv_phone"), c.phone ? esc(c.phone) : t("pv_nophone"))}${row("Telegram", c.username ? "@" + esc(c.username) : t("pv_nonick"))}</div>
       ${c.about ? `<div class="about me">📝 ${esc(c.about)}</div>` : ""}</div></div>
@@ -1591,7 +1656,7 @@
       <div class="ctop"><button class="ava" data-act="photoBig" data-i="${i}" aria-label="${A.photo_aria}">${avaInner(r.photo)}</button>
       <div><b>${esc(r.name)}, ${esc(r.age)}${Number(r.age) < 18 ? `<i class="warn">16–17</i>` : ""}${tags}</b>
       <span>📍 ${esc(r.city)} · 🗣 ${esc((r.languages || []).map((x) => SPOKEN_SHORT[x] || x).join(", "))}</span>
-      <span>${esc(ago(r.created_at))}${tel ? " · 📱 " + esc(r.phone) : ""}</span>${badges(r.priority, Number(r.ref_count) || 0, (k) => T.uk[k])}</div></div>
+      <span>${esc(ago(r.created_at))}${tel ? " · 📱 " + esc(r.phone) : ""}</span>${badges(r.priority, lvlOf(r), r.badges, "uk")}</div></div>
       <div class="about">❤ ${esc(r.vacancy_title)} · ${esc(r.vacancy_company)}${r.vacancy_city ? ", " + esc(r.vacancy_city) : ""}</div>
       ${by ? `<div class="byfr">${A.by_fr}: <b>${esc(by.name)}</b>${by.username ? " · @" + esc(by.username) : ""}</div>` : ""}
       ${r.about ? `<div class="about me">📝 ${esc(r.about)}</div>` : ""}
