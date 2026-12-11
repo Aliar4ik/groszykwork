@@ -83,15 +83,15 @@
       ivt_card2_h: "Хочеш довше? +7 днів за друга", ivt_have: "Запрошено: {n}", ivt_again: "🎁 Запросити ще",
       ivt_h: "Клич своїх 🤝", ivt_sub: "Разом шукати роботу веселіше. І помітять вас раніше",
       ivt_l1: "1 друг", ivt_l1s: "⚡ Пріоритет на 7 днів вам обом. І ще +7 за кожного наступного", ivt_l3: "3 друзі", ivt_l3s: "Значок «Свій» в анкеті назавжди", ivt_l5: "5 друзів", ivt_l5s: "«Легенда»: корона й золота рамка анкети назавжди",
-      ivt_taxi: "Друг піде водієм таксі? По 100 zł вам обом", ivt_taxi_s: "Після 2 тижнів його роботи, коли фірма їх підтвердить",
-      ivt_rule: "Друг рахується, якщо він тут уперше, заповнив анкету й погортав вакансії. Пріоритет накопичується до 28 днів", ivt_pend: "⏳ Прийшли, але ще не гортали: {n}",
+      ivt_more: "Гроші за друзів", ivt_more_s: "Акції від фірм та умови", ivt_rules: "Умови",
+      of_taxi: "Друг піде водієм таксі? По 100 zł вам обом", of_taxi_s: "Після 2 тижнів його роботи, коли фірма їх підтвердить",
+      ivt_r1: "Друг має бути тут уперше, заповнити анкету й добре погортати вакансії. Тоді ⚡ увімкнеться вам обом", ivt_r2: "Дні пріоритету додаються, найбільше — 28 днів наперед", ivt_pend: "⏳ Уже тут, ще гортають: {n}",
       ivt_send: "✈️ Надіслати другу", ivt_copy: "🔗 Скопіювати посилання", ivt_copied: "🔗 Скопійовано! Встав у чат із другом", ivt_copy_no: "Скопіюй посилання вручну — воно над кнопками",
       ivt_text: "Шукаю роботу в GroszykWork: гортаєш вакансії, як анкети, і ставиш ❤️. Заходь за моїм посиланням — нам обом дадуть ⚡ Пріоритет на 7 днів",
       ivta_h: "Відгук полетів!", ivta_p: "Ми скоро з тобою зв'яжемось. Хочеш, щоб твої відгуки переглядали раніше за інших? Поклич друга: вам обом ⚡ Пріоритет на 7 днів", ivta_no: "Гортати далі",
       rw_fr_h: "Подарунок твій!", rw_fr_p: "⚡ Пріоритет увімкнено на 7 днів: твої відгуки переглядають раніше за інших. Твій друг отримав стільки ж",
       rw_in_h: "Друг уже з нами!", rw_in_p: "⚡ Пріоритет діє ще {t}. Саме час поставити ❤️", rw_3_h: "Тепер ти 🔥 «Свій»!", rw_3_p: "Значок уже в твоїй анкеті, і він назавжди. ⚡ Пріоритет діє ще {t}",
       rw_5_h: "Ти — 👑 «Легенда»!", rw_5_p: "Корона й золота рамка вже в твоїй анкеті, назавжди. ⚡ Пріоритет діє ще {t}", rw_ok: "🔥 Гортати вакансії",
-      rw_sw_h: "Сюрприз! 🎁", rw_sw_p: "Ти активно шукаєш, тож тримай +1 день ⚡ Пріоритету: твої відгуки переглядають раніше за інших. Діє ще {t}",
       prio_h: "Ти в пріоритеті", prio_p: "Твої відгуки зараз переглядають раніше за інших", prio_left: "залишилось", prio_dh: "{d} дн {h} год", prio_hm: "{h} год {m} хв",
       b_prio: "⚡ Пріоритет", b_3: "🔥 Свій", b_5: "👑 Легенда", e_not_registered: "Спершу заповни анкету",
     },
@@ -147,15 +147,15 @@
       ivt_card2_h: "Chcesz dłużej? +7 dni za osobę", ivt_have: "Zaproszone osoby: {n}", ivt_again: "🎁 Zaproś kolejną osobę",
       ivt_h: "Zaproś swoich 🤝", ivt_sub: "Razem szuka się pracy weselej. I szybciej Was zauważą",
       ivt_l1: "1 osoba", ivt_l1s: "⚡ Priorytet na 7 dni dla Was obojga. I +7 za każdą kolejną", ivt_l3: "3 osoby", ivt_l3s: "Odznaka „Swój” w profilu na zawsze", ivt_l5: "5 osób", ivt_l5s: "„Legenda”: korona i złota ramka profilu na zawsze",
-      ivt_taxi: "Ktoś zostanie kierowcą taxi? Po 100 zł dla Was obojga", ivt_taxi_s: "Po 2 tygodniach jego pracy, gdy firma je potwierdzi",
-      ivt_rule: "Osoba się liczy, jeśli jest tu pierwszy raz, wypełniła profil i przejrzała oferty. Priorytet zbiera się do 28 dni", ivt_pend: "⏳ Dołączyli, ale jeszcze nie przeglądali: {n}",
+      ivt_more: "Pieniądze za znajomych", ivt_more_s: "Promocje firm i zasady", ivt_rules: "Zasady",
+      of_taxi: "Ktoś zostanie kierowcą taxi? Po 100 zł dla Was obojga", of_taxi_s: "Po 2 tygodniach jego pracy, gdy firma je potwierdzi",
+      ivt_r1: "Zaproszona osoba musi być tu pierwszy raz, wypełnić profil i przejrzeć sporo ofert. Wtedy ⚡ włączy się Wam obojgu", ivt_r2: "Dni priorytetu się sumują, maksymalnie 28 dni do przodu", ivt_pend: "⏳ Już tu są, jeszcze przeglądają: {n}",
       ivt_send: "✈️ Wyślij znajomym", ivt_copy: "🔗 Skopiuj link", ivt_copied: "🔗 Skopiowano! Wklej na czacie ze znajomym", ivt_copy_no: "Skopiuj link ręcznie — jest nad przyciskami",
       ivt_text: "Szukam pracy w GroszykWork: przeglądasz oferty jak profile i dajesz ❤️. Wejdź z mojego linku — oboje dostaniemy ⚡ Priorytet na 7 dni",
       ivta_h: "Zgłoszenie wysłane!", ivta_p: "Wkrótce się z Tobą skontaktujemy. Chcesz, żeby Twoje zgłoszenia oglądano wcześniej niż inne? Zaproś znajomych: oboje dostaniecie ⚡ Priorytet na 7 dni", ivta_no: "Przeglądaj dalej",
       rw_fr_h: "Prezent jest Twój!", rw_fr_p: "⚡ Priorytet włączony na 7 dni: Twoje zgłoszenia oglądamy wcześniej niż inne. Osoba, która Cię zaprosiła, dostała tyle samo",
       rw_in_h: "Znajomy już jest z nami!", rw_in_p: "⚡ Priorytet działa jeszcze {t}. To dobry moment na ❤️", rw_3_h: "Masz odznakę 🔥 „Swój”!", rw_3_p: "Jest już w Twoim profilu, na zawsze. ⚡ Priorytet działa jeszcze {t}",
       rw_5_h: "Masz tytuł 👑 „Legenda”!", rw_5_p: "Korona i złota ramka są już w Twoim profilu, na zawsze. ⚡ Priorytet działa jeszcze {t}", rw_ok: "🔥 Przeglądaj oferty",
-      rw_sw_h: "Niespodzianka! 🎁", rw_sw_p: "Aktywnie szukasz, więc masz +1 dzień ⚡ Priorytetu: Twoje zgłoszenia oglądamy wcześniej niż inne. Działa jeszcze {t}",
       prio_h: "Masz priorytet", prio_p: "Twoje zgłoszenia oglądamy teraz wcześniej niż inne", prio_left: "zostało", prio_dh: "{d} dni {h} godz.", prio_hm: "{h} godz. {m} min",
       b_prio: "⚡ Priorytet", b_3: "🔥 Swój", b_5: "👑 Legenda", e_not_registered: "Najpierw wypełnij profil",
     },
@@ -211,15 +211,15 @@
       ivt_card2_h: "Want more? +7 days per friend", ivt_have: "Friends invited: {n}", ivt_again: "🎁 Invite another",
       ivt_h: "Bring your people 🤝", ivt_sub: "Job hunting is more fun together. And you both get noticed sooner",
       ivt_l1: "1 friend", ivt_l1s: "7 days of ⚡ Priority for both of you. Plus 7 more for each next one", ivt_l3: "3 friends", ivt_l3s: "“Regular” badge in your profile for good", ivt_l5: "5 friends", ivt_l5s: "“Legend”: a crown and a gold profile frame for good",
-      ivt_taxi: "Friend becomes a taxi driver? 100 zł for each of you", ivt_taxi_s: "After they work 2 weeks and the company confirms it",
-      ivt_rule: "A friend counts if they're new here, filled in a profile and swiped some jobs. Priority adds up to 28 days", ivt_pend: "⏳ Joined but haven't swiped yet: {n}",
+      ivt_more: "Cash for friends", ivt_more_s: "Company offers and terms", ivt_rules: "Terms",
+      of_taxi: "Friend becomes a taxi driver? 100 zł for each of you", of_taxi_s: "After they work 2 weeks and the company confirms it",
+      ivt_r1: "Your friend has to be new here, fill in a profile and swipe through plenty of jobs. Then ⚡ turns on for you both", ivt_r2: "Priority days add up, 28 days ahead at most", ivt_pend: "⏳ Joined, still swiping: {n}",
       ivt_send: "✈️ Send to a friend", ivt_copy: "🔗 Copy link", ivt_copied: "🔗 Copied! Paste it in a chat with your friend", ivt_copy_no: "Copy the link by hand — it's above the buttons",
       ivt_text: "I'm job hunting on GroszykWork: you swipe jobs like profiles and tap ❤️. Join with my link and we both get 7 days of ⚡ Priority",
       ivta_h: "Application sent!", ivta_p: "We'll get in touch soon. Want your applications seen before others? Invite a friend: you both get 7 days of ⚡ Priority", ivta_no: "Keep swiping",
       rw_fr_h: "The gift is yours!", rw_fr_p: "⚡ Priority is on for 7 days: your applications are seen before others. Your friend got the same",
       rw_in_h: "Your friend has joined!", rw_in_p: "⚡ Priority lasts another {t}. Great time to tap ❤️", rw_3_h: "You're a 🔥 “Regular” now!", rw_3_p: "The badge is in your profile for good. ⚡ Priority lasts another {t}",
       rw_5_h: "You're a 👑 “Legend”!", rw_5_p: "The crown and gold frame are in your profile for good. ⚡ Priority lasts another {t}", rw_ok: "🔥 Browse jobs",
-      rw_sw_h: "Surprise! 🎁", rw_sw_p: "You're on a roll, so here's +1 day of ⚡ Priority: your applications are seen before others. It lasts another {t}",
       prio_h: "You have priority", prio_p: "Your applications are now seen before others", prio_left: "left", prio_dh: "{d}d {h}h", prio_hm: "{h}h {m}m",
       b_prio: "⚡ Priority", b_3: "🔥 Regular", b_5: "👑 Legend", e_not_registered: "Fill in your profile first",
     },
@@ -900,13 +900,11 @@
     S.busy = false;
     if (e) { errToast(e); renderDeck(); return; } // картка повертається на місце
     if (r.swipe === "ok" || r.swipe === "already_liked") {
-      const won = r.bonus_until || r.reward_until;
-      if (won && S.cand) S.cand.priority_until = won;
-      const ask = !won && liked && r.swipe === "ok" && inviteDue();
+      if (r.reward_until && S.cand) S.cand.priority_until = r.reward_until;
+      const ask = !r.reward_until && liked && r.swipe === "ok" && inviteDue();
       if (liked && !ask && !r.reward_until) toast(t("liked"));
       applyNext(r.next);
       if (r.reward_until) showReward("fr");
-      else if (r.bonus_until) showReward("sw");
       else if (ask) askInvite();
       else if (!v.is_repeat && S.card && S.card.is_repeat) setTimeout(() => toast(t("repeats")), liked ? 2300 : 0);
     } else if (r.swipe === "paused") {
@@ -1074,7 +1072,7 @@
   }
 
   // ───────────────────────── Запроси друга → ⚡ Пріоритет ─────────────────────────
-  // Пріоритет: відгуки людини стоять угорі списку в адміна. Нагороду видає сервер, коли друг почав гортати.
+  // Пріоритет: відгуки людини стоять угорі списку в адміна. Коли видати нагороду, вирішує сервер.
   const prioOn = (c) => !!(c && c.priority_until && Date.parse(c.priority_until) > Date.now());
   const refN = (c) => Number((c && c.ref_count) || 0);
   function prioLeft(iso) {
@@ -1103,6 +1101,8 @@
     return timer + `<div class="ivc"><div class="ivct">${coinSvg("rcoin")}<div><b>${t(on || n ? "ivt_card2_h" : "ivt_card_h")}</b>` +
       `<span>${n ? `${t("ivt_have", { n })}. ${refGoal(n)}` : t("ivt_card_p")}</span></div></div><button class="btn" data-act="invite">${t(n ? "ivt_again" : "ivt_btn")}</button></div>`;
   }
+  // Акції від фірм за приведеного друга. Нова акція: рядок тут + тексти of_<id> і of_<id>_s трьома мовами.
+  const OFFERS = [{ id: "taxi", em: "🚕" }];
   ACT.invite = async () => {
     closeSheet();
     openLayer(`<div class="body" id="ivt"><div class="ldr">${waitCoin()}</div></div><div class="foot ivf" id="ivtF"><button class="btn2" data-act="layerClose">${t("pv_close")}</button></div>`);
@@ -1123,9 +1123,18 @@
     box.innerHTML = `<button class="ivx" data-act="layerClose" aria-label="${t("pv_close")}">✕</button><div class="pad ivt">${coinSvg("ivcoin")}<div class="h2">${t("ivt_h")}</div><p class="sub">${t("ivt_sub")}</p>
       <div class="prog"><div class="slots">${[0, 1, 2, 3, 4].map((k) => `<i class="${k < n ? "on" : ""}" style="--k:${k}">${k < n ? coinSvg("") : ""}</i>`).join("")}</div><b>${refGoal(n)}</b>${j.pending ? `<span>${t("ivt_pend", { n: j.pending })}</span>` : ""}</div>
       <div class="lvs">${lv(1, "⚡", "ivt_l1", "ivt_l1s")}${lv(3, "🔥", "ivt_l3", "ivt_l3s")}${lv(5, "👑", "ivt_l5", "ivt_l5s")}
-        <div class="lv cash"><i>🚕</i><div><b>${t("ivt_taxi")}</b><span>${t("ivt_taxi_s")}</span></div></div></div>
-      <p class="small">${t("ivt_rule")}</p><p class="ivlink" id="ivLink" hidden>${esc(j.link)}</p></div>`;
+        <button class="lv ivmore" data-act="ivtMore" aria-expanded="false" aria-controls="ivTerms"><i>💰</i><div><b>${t("ivt_more")}</b><span>${t("ivt_more_s")}</span></div><em>›</em></button></div>
+      <div class="lvs ivterms" id="ivTerms" hidden>${OFFERS.map((o) => `<div class="lv cash"><i>${o.em}</i><div><b>${t("of_" + o.id)}</b><span>${t("of_" + o.id + "_s")}</span></div></div>`).join("")}
+        <div class="ivrules"><b>${t("ivt_rules")}</b><p>${t("ivt_r1")}</p><p>${t("ivt_r2")}</p></div></div>
+      <p class="ivlink" id="ivLink" hidden>${esc(j.link)}</p></div>`;
     foot.innerHTML = `<button class="btn" data-act="ivtSend">${t("ivt_send")}</button><button class="btn2" data-act="ivtCopy">${t("ivt_copy")}</button>`;
+  };
+  // «💰 Гроші за друзів»: розкриває акції від фірм і умови
+  ACT.ivtMore = (btn) => {
+    const box = $("#ivTerms"), open = box.hidden;
+    box.hidden = !open;
+    btn.setAttribute("aria-expanded", String(open));
+    if (open) box.scrollIntoView({ block: "nearest", behavior: matchMedia("(prefers-reduced-motion:reduce)").matches ? "auto" : "smooth" });
   };
   ACT.ivtSend = () => {
     if (!S.ivt) return;
@@ -1169,16 +1178,16 @@
 
   // Святкове віконце, коли нагороду видано
   const STAR = `<svg viewBox="0 0 100 100"><path fill="currentColor" d="M50 4C53 36 62 46 86 50 62 54 53 64 50 96 47 64 38 54 14 50 38 46 47 36 50 4Z"/></svg>`;
-  function showReward(kind) { // fr — мене запросили; in — мій друг почав гортати; sw — сюрприз
+  function showReward(kind) { // fr — мене запросили; in — мого друга зараховано
     const c = S.cand, n = refN(c);
-    const k = kind === "fr" || kind === "sw" ? "rw_" + kind : n === 5 ? "rw_5" : n === 3 ? "rw_3" : "rw_in";
+    const k = kind === "fr" ? "rw_fr" : n === 5 ? "rw_5" : n === 3 ? "rw_3" : "rw_in";
     const left = c && c.priority_until ? prioLeft(c.priority_until) : "";
     openSheet(`<div class="rwd"><div class="rwc" aria-hidden="true"><i class="rays"></i>${[0, 1, 2, 3, 4, 5, 6, 7].map((x) => `<i class="rst" style="--a:${x * 45 + 12}deg;--r:${x % 2 ? 74 : 92}px;--z:${x % 2 ? 15 : 22}px">${STAR}</i>`).join("")}${coinSvg("rwcoin")}</div>` +
       `<h3>${t(k + "_h")}</h3><p>${t(k + "_p", { t: left })}</p></div><button class="btn" data-act="rwGo">${t("rw_ok")}</button><button class="btn2" style="margin-top:8px" data-act="invite">${t(n ? "ivt_again" : "ivt_btn")}</button>`);
     haptic("like");
   }
   ACT.rwGo = () => { closeSheet(); if (S.tab !== "jobs") { S.tab = "jobs"; renderTabs(); renderPane(); } };
-  // Друг почав гортати, поки мене не було: при відкритті застосунку святкуємо один раз
+  // Друга зарахували, поки мене не було: при відкритті застосунку святкуємо один раз
   function checkReward() {
     const c = S.cand;
     if (!c || !c.registered) return;

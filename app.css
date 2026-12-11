@@ -457,6 +457,15 @@ svg.in-l{display:block}
 .lv.done{border-color:#E8A600}
 .lv.cash{background:linear-gradient(135deg,#1A3A99,#0D2266);border-color:#E8A600}
 .lv.cash span{color:#C9D4F5}
+.ivmore{width:100%;color:var(--ink);font:inherit;text-align:left;cursor:pointer;border-color:#E8A600}
+.ivmore em{font-size:24px;line-height:1;transition:transform .2s}
+.ivmore[aria-expanded=true] em{transform:rotate(90deg)}
+.ivterms{margin-top:6px;animation:ivIn .25s ease;scroll-margin-bottom:10px}
+.ivterms[hidden]{display:none}
+@keyframes ivIn{from{opacity:0;transform:translateY(-8px)}to{opacity:1;transform:none}}
+.ivrules{padding:8px 12px 2px;font-size:13px;line-height:1.4;color:var(--mute)}
+.ivrules b{color:var(--ink);font-size:14px}
+.ivrules p{margin:4px 0 0}
 .ivlink{margin:8px 0 0;font-weight:700;font-size:14px;color:#FFC21A;overflow-wrap:anywhere;user-select:all;-webkit-user-select:all}
 .ivf{display:flex;flex-direction:column;gap:8px;border-top:1px solid var(--line);background:var(--tab)}
 .ivf .btn,.ivf .btn2{padding:13px;max-width:528px;margin:0 auto}
@@ -474,4 +483,4 @@ svg.in-l{display:block}
 .rwd h3{font-size:21px;margin:0 0 6px}
 .sheet .rwd p{font-size:14.5px;line-height:1.4;margin:0 0 14px}
 @media(max-height:620px){.rwc{height:150px}.rwcoin{width:90px;height:90px}.rst{--r:66px!important}}
-@media(prefers-reduced-motion:reduce){.slots i.on,.rays,.rwcoin,.rst{animation:none!important}.rst{transform:rotate(var(--a)) translateY(calc(var(--r)*-1))}}
+@media(prefers-reduced-motion:reduce){.slots i.on,.rays,.rwcoin,.rst,.ivterms{animation:none!important}.rst{transform:rotate(var(--a)) translateY(calc(var(--r)*-1))}}
