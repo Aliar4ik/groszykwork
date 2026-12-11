@@ -461,6 +461,7 @@
   // Екран, шар (деталі вакансії) і шторка знизу
   let layerEl = null;
   function screen(html, back) {
+    stopPull();
     backs.length = 0;
     if (layerEl) { layerEl.remove(); layerEl = null; }
     $("#sheet").classList.remove("open");
@@ -834,7 +835,7 @@
     if (S.vform) { S.vform = null; closingConfirm(false); }
     const list = tabsList();
     S.tab = list.some((x) => x[0] === tab) ? tab : list[0][0];
-    screen(`<div class="scr"><div class="scr" id="pane"></div><nav class="tabs" id="tabs"></nav></div>`);
+    screen(`<div class="scr pwrap"><div class="ptr" id="ptr" aria-hidden="true"><i>${coinSvg("")}</i></div><div class="scr" id="pane"></div><nav class="tabs" id="tabs"></nav></div>`);
     renderTabs();
     renderPane();
   }
@@ -848,6 +849,7 @@
   ACT.tab = (el) => {
     const id = el.dataset.tab;
     if (S.tab === id) { if (id.startsWith("adm-")) renderPane(); return; } // повторне натискання в адмінці — оновити
+    stopPull();
     S.tab = id;
     renderTabs();
     renderPane();
@@ -861,6 +863,91 @@
     else if (S.tab === "adm-q") renderAdmQ();
   }
 
+  // ───────────────────────── Потягнути вниз → оновити ─────────────────────────
+  // Лише «Вакансії», «Відгуки», «Профіль». Куди йде палець, вирішуємо один раз, з перших ~10 px, і запам'ятовуємо в axis:
+  // "y" — явно вниз (оновлення), "x" — усе інше (картка йде за пальцем або звичайне гортання сторінки).
+  const PULL_TABS = { jobs: "next", my: "my_likes", profile: "" }; // вкладка → що ще взяти із сервера, крім анкети
+  const PULL_AT = 60, PULL_HOLD = 64;
+  let axis = null, pull = null, refreshing = false, pullRun = 0;
+  const axisOf = (dx, dy) => (Math.hypot(dx, dy) < 10 ? null : dy > Math.abs(dx) * 1.5 ? "y" : "x");
+  function pullTo(d, smooth) {
+    const pane = $("#pane"), c = $("#ptr");
+    if (!pane || !c) return;
+    pane.style.transition = c.style.transition = smooth ? "transform .25s ease, opacity .25s ease" : "none";
+    pane.style.transform = d ? `translateY(${d}px)` : "";
+    const k = Math.min(1, d / PULL_AT);
+    c.style.opacity = k;
+    c.style.transform = `translateY(${d / 2 - 22}px) scale(${0.5 + k / 2}) rotate(${(k - 1) * 180}deg)`;
+  }
+  function stopPull() {
+    if (!pull && !refreshing) return;
+    pullRun++; // відповідь сервера, яка ще в дорозі, вже не потрібна
+    pull = null;
+    refreshing = false;
+    const pane = $("#pane"), c = $("#ptr");
+    if (pane) pane.classList.remove("hold");
+    if (c) c.classList.remove("go");
+    pullTo(0, true);
+  }
+  document.addEventListener("pointerdown", (e) => { if (e.isPrimary) axis = null; }, true);
+  app.addEventListener("touchstart", (e) => {
+    if (e.touches.length > 1) { if (!refreshing) stopPull(); return; }
+    axis = null;
+    const pane = e.target.closest("#pane"), body = pane && pane.querySelector(".body");
+    if (!body || refreshing || introOn || layerEl || S.busy || !(S.tab in PULL_TABS) || body.scrollTop > 0) return;
+    if (S.tab === "jobs" && S.status === "loading") return;
+    pull = { x: e.touches[0].clientX, y: e.touches[0].clientY, d: 0 };
+    // Якщо картку під пальцем тим часом перемалюють, подія до #app не дійде — слухаємо й саму картку
+    for (const n of ["touchend", "touchcancel"]) e.target.addEventListener(n, pullEnd, { once: true });
+  }, { passive: true });
+  app.addEventListener("touchmove", (e) => {
+    if (!pull) return;
+    const q = e.touches[0], dx = q.clientX - pull.x, dy = q.clientY - pull.y;
+    if (!axis) axis = axisOf(dx, dy);
+    if (axis === "x") { pull = null; return; }
+    if (e.cancelable && (axis || (dy > 3 && dy > Math.abs(dx)))) e.preventDefault(); // інакше телефон почне гортати сторінку сам
+    if (!axis) return;
+    const was = pull.d;
+    pull.d = 130 * (1 - Math.exp(-Math.max(0, dy - 10) / 170)); // що далі, то «тугіше»
+    if (was < PULL_AT && pull.d >= PULL_AT) haptic("tap"); // можна відпускати
+    pullTo(pull.d, false);
+  }, { passive: false });
+  function pullEnd(e) {
+    const p = pull;
+    pull = null;
+    if (!p || !p.d) return;
+    if (e.type === "touchend" && p.d >= PULL_AT) refresh(); else pullTo(0, true);
+  }
+  app.addEventListener("touchend", pullEnd);
+  app.addEventListener("touchcancel", pullEnd);
+  async function refresh() {
+    const run = ++pullRun, tab = S.tab, cand = S.cand, more = PULL_TABS[tab];
+    refreshing = true;
+    pullTo(PULL_HOLD, true);
+    $("#ptr").classList.add("go");
+    $("#pane").classList.add("hold"); // поки оновлюється, старі кнопки не натискаються
+    try {
+      const [me, x] = await Promise.race([
+        Promise.all([api("me"), more ? api(more) : null, sleep(700)]), // 0,7 с — щоб грошик встиг крутнутись
+        sleep(15000).then(() => { throw new ApiError("net"); }),
+      ]);
+      if (run !== pullRun) return; // людина вже пішла на іншу вкладку
+      stopPull();
+      if (S.cand === cand) S.cand = me.candidate;
+      S.admin = me.admin || null;
+      if (!S.cand || !S.cand.registered) { boot(); return; }
+      renderTabs();
+      if (tab === "jobs") { S.jobsStale = false; jobsShell(); applyNext(x); }
+      else if (tab === "my") { const box = $("#myList"); if (box) box.innerHTML = myItems(x.likes || []); }
+      else renderProfile();
+      checkReward();
+    } catch (e) {
+      if (run !== pullRun) return;
+      stopPull();
+      errToast(e); // те, що було на екрані, лишається
+    }
+  }
+
   // ───────────────────────── Вакансії (свайп) ─────────────────────────
   function filterLabel() {
     const b = S.cand && S.cand.browse;
@@ -868,7 +955,7 @@
     if (b && b.startsWith("cat:")) return catLabel(b.slice(4));
     return t("f_all");
   }
-  function renderJobs() {
+  function jobsShell() {
     const c = S.cand || {};
     const strip = c.fix ? `<button class="fixs" data-act="${c.fix.kind === "phone" ? "phone" : "edit"}">${c.hidden ? "🔎" : "✏️"} <b>${t(c.hidden ? "hid_h" : "fix_h")}</b><em>›</em></button>`
       : c.hidden ? `<button class="fixs" data-act="tab" data-tab="profile">🔎 <b>${t("hid_h")}</b><em>›</em></button>` : "";
@@ -877,6 +964,9 @@
       <div class="deck" id="deck"></div>
       <div class="acts"><button class="act no" id="bNo" data-act="no" aria-label="${t("st_no")}"><svg><use href="#ix"/></svg></button>` +
       `<button class="act yes" id="bYes" data-act="yes" aria-label="${t("st_yes")}"><svg><use href="#ih"/></svg></button></div></div>`;
+  }
+  function renderJobs() {
+    jobsShell();
     if (S.jobsStale || (!S.card && S.status !== "empty" && S.status !== "paused")) loadNext();
     else renderDeck();
   }
@@ -981,7 +1071,7 @@
       if (n < 1) de.style.display = "none"; else de.style.webkitLineClamp = String(n);
     });
   }
-  window.addEventListener("resize", fitDesc);
+  window.addEventListener("resize", () => { lowScreen(); fitDesc(); });
   if (document.fonts && document.fonts.ready) document.fonts.ready.then(fitDesc);
   ACT.reload = () => loadNext();
   async function nnSubscribe() {
@@ -1034,6 +1124,10 @@
       if (x0 === null) return;
       dx = e.clientX - x0;
       if (Math.abs(dx) > 8 || Math.abs(e.clientY - y0) > 8) moved = true;
+      if (e.pointerType === "touch") {
+        if (!axis) axis = axisOf(dx, e.clientY - y0);
+        if (axis === "y") dx = 0; // тягнуть униз, щоб оновити, — картка лишається на місці
+      }
       card.style.transform = `translateX(${dx}px) rotate(${dx / 16}deg)`;
       yes.style.opacity = Math.max(0, Math.min(1, dx / 90));
       no.style.opacity = Math.max(0, Math.min(1, -dx / 90));
@@ -1457,16 +1551,16 @@
       `<div><b>${esc(x.title)}</b><span>${esc(x.company)} · 📍 ${esc(x.city)}</span></div></div>` +
       `<div class="mst">${t("s_" + x.status)}${why}</div>` + (x.active ? "" : `<div class="mnote">${t("s_closed")}</div>`) + tail + `</div>`;
   }
+  const myItems = (list) => (list.length ? list.map(myItem).join("")
+    : `<div class="empty inl">${coinSvg("")}<h3>${t("my_empty_h")}</h3><p>${t("my_empty_p")}</p>` +
+      (S.isAdmin ? "" : `<button class="btn" data-act="tab" data-tab="jobs">${t("my_go")}</button>`) + `</div>`);
   async function fillMy() {
     if (!$("#myList")) return;
     try {
       const j = await api("my_likes");
       const box = $("#myList");
       if (!box) return;
-      const list = j.likes || [];
-      box.innerHTML = list.length ? list.map(myItem).join("")
-        : `<div class="empty inl">${coinSvg("")}<h3>${t("my_empty_h")}</h3><p>${t("my_empty_p")}</p>` +
-          (S.isAdmin ? "" : `<button class="btn" data-act="tab" data-tab="jobs">${t("my_go")}</button>`) + `</div>`;
+      box.innerHTML = myItems(j.likes || []);
     } catch (e) {
       const box = $("#myList");
       if (box) box.innerHTML = `<div class="empty inl">${coinSvg("")}<h3>${t("err_h")}</h3><p>${esc(errText(e))}</p><button class="btn" data-act="myReload">${t("retry")}</button></div>`;
@@ -1972,6 +2066,26 @@
     }
   };
 
+  // ───────────────────────── Повний екран ─────────────────────────
+  // На весь екран — лише телефони з Telegram від 8.0. Годинник телефона й кнопки Telegram («Закрити», «⋯») лежать поверх
+  // застосунку, тому все своє починаємо нижче: --safe-t = смуга телефона + смуга кнопок Telegram.
+  let safeTop = 0;
+  function lowScreen() { // висота, яка справді лишається нам
+    const h = window.innerHeight - safeTop, cl = document.documentElement.classList;
+    cl.toggle("lo7", h <= 700);
+    cl.toggle("lo6", h <= 600);
+  }
+  function applySafe() {
+    const st = document.documentElement.style, n = (o, k) => Number(o && o[k]) || 0;
+    const full = !!(tg && tg.isFullscreen), s = full && tg.safeAreaInset, c = full && tg.contentSafeAreaInset;
+    safeTop = full ? n(s, "top") + (n(c, "top") || 46) : 0; // 46 — висота кнопок, якщо Telegram її не повідомив
+    const bottom = n(s, "bottom") + n(c, "bottom");
+    st.setProperty("--safe-t", safeTop + "px");
+    if (bottom) st.setProperty("--safe-b", `max(env(safe-area-inset-bottom,0px),${bottom}px)`); else st.removeProperty("--safe-b");
+    lowScreen();
+    fitDesc();
+  }
+
   // ───────────────────────── Запуск ─────────────────────────
   if (tg) {
     try {
@@ -1980,7 +2094,12 @@
       if (ver("6.1")) { tg.setHeaderColor("#03123F"); tg.setBackgroundColor("#03123F"); tg.BackButton.onClick(onBack); }
       if (ver("7.10")) tg.setBottomBarColor("#020E33");
       if (ver("7.7")) tg.disableVerticalSwipes(); // щоб свайп картки не закривав застосунок
+      if (ver("8.0")) {
+        for (const ev of ["safeAreaChanged", "contentSafeAreaChanged", "fullscreenChanged"]) tg.onEvent(ev, applySafe);
+        if ((tg.platform === "ios" || tg.platform === "android") && !tg.isFullscreen) tg.requestFullscreen();
+      }
     } catch { /* старий Telegram — працюємо без цього */ }
   }
+  applySafe();
   boot();
 })();

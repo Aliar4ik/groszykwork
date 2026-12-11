@@ -8,12 +8,13 @@
   --toastBg:#E8A600;--toastInk:#03123F;--ok:#FFC21A;--bad:#FF7A7A;--shadow:0 14px 30px rgba(0,0,0,.5);
   --ring1:#E8A600;--ring2:#FFFFFF;--coinfill:url(#cgD);--mouth:#03123F;--pupil:#03123F;
   --safe-b:env(safe-area-inset-bottom,0px);
+  --safe-t:0px; /* повний екран: смуга зверху під годинник телефона й кнопки Telegram (ставить app.js) */
 }
 *{box-sizing:border-box;min-width:0;-webkit-tap-highlight-color:transparent}
 html,body{margin:0;height:100%;background:var(--bg);overscroll-behavior:none}
 body{color:var(--ink);font:16px/1.5 Manrope,"Segoe UI",system-ui,sans-serif}
 button{font-family:inherit;cursor:pointer}
-#app{position:fixed;inset:0;display:flex;flex-direction:column;background:var(--bgimg);overflow:hidden}
+#app{position:fixed;inset:0;display:flex;flex-direction:column;background:var(--bgimg);overflow:hidden;padding-top:var(--safe-t)}
 .scr{flex:1;display:flex;flex-direction:column;min-height:0}
 .body{flex:1;overflow-y:auto;scrollbar-width:none;position:relative;display:flex;flex-direction:column;-webkit-overflow-scrolling:touch}
 .body::-webkit-scrollbar{display:none}
@@ -23,7 +24,7 @@ button{font-family:inherit;cursor:pointer}
 .btn2{background:var(--chip);color:var(--chipInk);border:1px solid var(--line)}
 .btn:disabled,.btn2:disabled{opacity:.55}
 .small{font-size:13px;color:var(--mute);text-align:center;margin-top:9px;line-height:1.35}
-.toast{position:fixed;left:14px;right:14px;top:12px;z-index:50;background:var(--toastBg);color:var(--toastInk);border-radius:16px;padding:12px 14px;font-weight:700;font-size:14px;box-shadow:var(--shadow);opacity:0;visibility:hidden;transform:translateY(-14px);transition:transform .3s,opacity .3s,visibility .3s;pointer-events:none}
+.toast{position:fixed;left:14px;right:14px;top:calc(12px + var(--safe-t));z-index:50;background:var(--toastBg);color:var(--toastInk);border-radius:16px;padding:12px 14px;font-weight:700;font-size:14px;box-shadow:var(--shadow);opacity:0;visibility:hidden;transform:translateY(-14px);transition:transform .3s,opacity .3s,visibility .3s;pointer-events:none}
 .toast.show{transform:none;opacity:1;visibility:visible}
 .toast.bad{background:#FF7A7A;color:#2A0610}
 /* ── завантаження / помилка / поза Telegram ── */
@@ -134,12 +135,22 @@ input:focus,textarea:focus{border-color:var(--on)}
 .empty p{margin:0 0 6px;font-size:14px;color:var(--mute)}
 .empty .btn,.empty .btn2{padding:12px;font-size:15px;max-width:320px}
 .tabs{flex:none;display:grid;grid-auto-flow:column;grid-auto-columns:1fr;background:var(--tab);border-top:1px solid var(--line);padding:8px 0 calc(10px + var(--safe-b))}
+.tabs{position:relative;z-index:1} /* екран, який тягнуть униз, заходить під вкладки */
+/* ── потягнути вниз → оновити: екран з'їжджає, над ним грошик ── */
+.pwrap{position:relative}
+.ptr{position:absolute;left:50%;top:0;width:44px;height:44px;margin-left:-22px;opacity:0;pointer-events:none}
+.ptr i{display:block;width:100%;height:100%}
+.ptr svg{display:block;width:100%;height:100%}
+.ptr.go i{animation:ptrSpin .9s linear infinite}
+@keyframes ptrSpin{from{transform:perspective(300px) rotateY(0)}to{transform:perspective(300px) rotateY(360deg)}}
+#pane.hold{pointer-events:none}
+@media(prefers-reduced-motion:reduce){.ptr.go i{animation:gwSoft 1.6s ease-in-out infinite}}
 .tab{position:relative;display:flex;flex-direction:column;align-items:center;gap:2px;font-weight:700;font-size:12px;color:var(--mute);background:none;border:0;padding:0}
 .tab svg{width:24px;height:24px}
 .tab.on{color:var(--tabOn)}
 .bd{position:absolute;top:-4px;left:calc(50% + 6px);min-width:19px;height:19px;padding:0 5px;border-radius:10px;background:#FF4D6D;color:#fff;font-size:12px;font-weight:800;display:grid;place-items:center;line-height:1}
 /* ── деталі вакансії ── */
-.layer{position:fixed;inset:0;z-index:20;display:flex;flex-direction:column;background:var(--bgimg);animation:slide .22s ease}
+.layer{position:fixed;inset:0;z-index:20;display:flex;flex-direction:column;background:var(--bgimg);padding-top:var(--safe-t);animation:slide .22s ease}
 @keyframes slide{from{transform:translateX(30px);opacity:0}}
 .dph{height:220px;flex:none}
 .dt{padding:14px 16px 16px;max-width:640px;width:100%;margin:0 auto}
@@ -158,7 +169,7 @@ input:focus,textarea:focus{border-color:var(--on)}
 /* ── нижня шторка ── */
 .scrim{position:fixed;inset:0;z-index:30;background:rgba(0,0,0,.45);opacity:0;pointer-events:none;transition:opacity .3s}
 .scrim.open{opacity:1;pointer-events:auto}
-.sheet{position:fixed;left:0;right:0;bottom:0;z-index:31;background:var(--surf);border-top:1px solid var(--line);border-radius:24px 24px 0 0;padding:10px 16px calc(16px + var(--safe-b));transform:translateY(105%);transition:transform .3s;max-height:85%;overflow-y:auto}
+.sheet{position:fixed;left:0;right:0;bottom:0;z-index:31;background:var(--surf);border-top:1px solid var(--line);border-radius:24px 24px 0 0;padding:10px 16px calc(16px + var(--safe-b));transform:translateY(105%);transition:transform .3s;max-height:min(85%,calc(100% - var(--safe-t) - 12px));overflow-y:auto}
 .sheet.open{transform:none}
 .grab{width:40px;height:5px;border-radius:9px;background:var(--line);margin:0 auto 12px}
 .sheet h3{font:700 17px/1.2 Unbounded,"Segoe UI",sans-serif;margin:0 0 4px}
@@ -302,7 +313,7 @@ img.pvph{max-height:46vh}
 #intro{position:fixed;inset:0;z-index:100;background:var(--bgimg);overflow:hidden;transition:opacity .35s ease}
 #intro.bye{opacity:0;pointer-events:none}
 #intro svg{overflow:visible}
-.in-box{position:absolute;left:50%;top:50%;width:300px;height:470px;margin:-250px 0 0 -150px}
+.in-box{position:absolute;left:50%;top:calc(50% + var(--safe-t)/2);width:300px;height:470px;margin:-250px 0 0 -150px}
 @media(max-height:560px){.in-box{transform:scale(.8)}}
 .in-ttl{position:absolute;left:0;right:0;top:26px;text-align:center;font:800 17px Unbounded,"Segoe UI",sans-serif;color:#FFC21A;opacity:0;animation:inFade .5s ease 1.65s both}
 .in-wait{position:absolute;left:0;right:0;top:420px;text-align:center;color:var(--mute);font-weight:600;font-size:15px;opacity:0;animation:inFade .5s ease 1.75s both}
@@ -410,9 +421,9 @@ svg.in-l{display:block}
 /* «не те» — грошик хитає головою, сторінка відлітає, приїжджає наступна */
 .srshake{animation:srShake 3.2s ease-in-out infinite both}
 @keyframes srShake{0%,80%{transform:none}82.5%{transform:rotate(-11deg)}85%{transform:rotate(10deg)}87.5%{transform:rotate(-7deg)}90%,100%{transform:none}}
-/* невисокий екран — сцену трохи зменшуємо, щоб тексти й кнопка вмістились */
-@media(max-height:700px){.srst{transform:scale(.8);margin:-21px -26px}}
-@media(max-height:600px){.srst{transform:scale(.62);margin:-40px -50px}}
+/* невисокий екран (класи lo7/lo6 ставить app.js: висота без смуги під кнопки Telegram) — сцену трохи зменшуємо, щоб тексти й кнопка вмістились */
+.lo7 .srst{transform:scale(.8);margin:-21px -26px}
+.lo6 .srst{transform:scale(.62);margin:-40px -50px}
 /* «Менше анімацій»: грошик з лупою стоїть над газетою */
 @media(prefers-reduced-motion:reduce){
   .srdoc,.srmag,.srunit,.srbob,.srshake{animation:none!important}
