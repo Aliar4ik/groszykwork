@@ -292,6 +292,9 @@ img.pvph{max-height:46vh}
 .nnbell{font-size:44px;line-height:1;margin:2px 0 8px;animation:repin .5s ease}
 .nnask h3{margin:0 0 6px}
 .nnask p{margin:0 0 14px;color:var(--mute);font-size:14.5px;line-height:1.4}
+.sxq{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:8px}
+.sxx{display:block;width:100%;margin-top:6px;padding:12px;background:none;border:0;color:var(--mute);font-weight:700;font-size:14.5px}
+.warnh{color:var(--ink);border-left:3px solid var(--gold,#FFC21A);padding-left:10px;margin-top:10px}
 .sheet .nnsmall{text-align:center;font-size:12.5px;color:var(--mute);margin:10px 0 0}
 
 /* ── План 7б Г: анімація завантаження ── */

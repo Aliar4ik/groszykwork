@@ -8,6 +8,7 @@
 
   const CATS = ["warehouse", "production", "construction", "horeca", "cleaning", "shop", "delivery", "care", "other"];
   const SPOKEN = ["uk", "pl", "en", "ru", "other"];
+  const SEX = ["f", "m", "x"]; // жіноча, чоловіча, «не вказувати»
   const CITIES = ["Warszawa", "Kraków", "Wrocław", "Poznań", "Gdańsk", "Łódź", "Katowice", "Lublin"];
   const LANGS = ["uk", "pl", "en"];
   const LANG_SHORT = { uk: "UA", pl: "PL", en: "EN" };
@@ -69,6 +70,9 @@
       bc_b: "Розсилки", bc_s: "Новини й термінові вакансії", on_b: "Анкета увімкнена", on_s: "Вимкнеш — вакансії й розсилки не приходять", lang_b: "Мова", edit: "Редагувати анкету",
       about_l: "Про себе", about_opt: "(за бажанням)", about_ph: "Наприклад: маю водійські права, є досвід на складі, швидко вчуся", e_bad_about: "Задовго — до 300 знаків",
       pr_about: "Про себе", about_add: "✍️ Додати",
+      sex_l: "Стать", sex_f: "👩 Жіноча", sex_m: "👨 Чоловіча", sex_x: "Не вказувати", sex_hint: "Деякі фірми шукають лише дівчат або лише хлопців. Покажемо те, що тобі підходить", e_bad_sex: "Обери один варіант",
+      sxq_h: "Одне коротке питання", sxq_f: "👩 Я дівчина", sxq_m: "👨 Я хлопець", sxq_ok: "✅ Готово! Показуємо роботу для тебе",
+      v_18: "18+", v_f: "👩 Шукають дівчат", v_m: "👨 Шукають хлопців", o18_h: "Поки вся робота з 18 років", o18_p: "Щойно з'явиться робота, куди беруть з 16, ми тобі напишемо", o18_btn: "🔔 Напишіть, коли з'явиться", o18_on: "🔔 Домовились! Напишемо, щойно з'явиться робота для тебе",
       pv_btn: "👁 Як мене бачить роботодавець", pv_h: "Так тебе бачить роботодавець", pv_sub: "Цю анкету отримує роботодавець, коли ти натискаєш ❤ на його вакансії",
       pv_age: "{n} р.", pv_langs: "Мови", pv_cats: "Шукає", pv_city: "Місто", pv_phone: "Телефон", pv_nophone: "не вказано", pv_nonick: "без @ніка", pv_close: "Закрити",
       nn_btn: "🔔 Повідомити, коли з'являться нові", nn_on: "🔔 Напишемо, щойно в {city} з'являться нові вакансії", nn_done: "✅ Готово! Напишемо, щойно в {city} з'являться нові вакансії",
@@ -141,6 +145,9 @@
       bc_b: "Wiadomości", bc_s: "Nowości i pilne oferty", on_b: "Profil włączony", on_s: "Wyłączysz — nie dostaniesz ofert ani wiadomości", lang_b: "Język", edit: "Edytuj profil",
       about_l: "O sobie", about_opt: "(opcjonalnie)", about_ph: "Np.: mam prawo jazdy, doświadczenie w magazynie, szybko się uczę", e_bad_about: "Za długo — do 300 znaków",
       pr_about: "O sobie", about_add: "✍️ Dodaj",
+      sex_l: "Płeć", sex_f: "👩 Kobieta", sex_m: "👨 Mężczyzna", sex_x: "Nie podaję", sex_hint: "Niektóre firmy szukają tylko kobiet albo tylko mężczyzn. Pokażemy to, co Ci pasuje", e_bad_sex: "Wybierz jedną opcję",
+      sxq_h: "Jedno krótkie pytanie", sxq_f: "👩 Jestem kobietą", sxq_m: "👨 Jestem mężczyzną", sxq_ok: "✅ Gotowe! Pokazujemy pracę dla Ciebie",
+      v_18: "18+", v_f: "👩 Szukają kobiet", v_m: "👨 Szukają mężczyzn", o18_h: "Na razie wszystkie oferty są od 18 lat", o18_p: "Napiszemy, gdy tylko pojawi się praca od 16 lat", o18_btn: "🔔 Napiszcie, gdy się pojawi", o18_on: "🔔 Umowa stoi! Napiszemy, gdy pojawi się praca dla Ciebie",
       pv_btn: "👁 Jak widzi mnie pracodawca", pv_h: "Tak widzi Cię pracodawca", pv_sub: "Ten profil dostaje pracodawca, gdy naciśniesz ❤ przy jego ofercie",
       pv_age: "{n} l.", pv_langs: "Języki", pv_cats: "Szuka", pv_city: "Miasto", pv_phone: "Telefon", pv_nophone: "nie podano", pv_nonick: "bez @nicku", pv_close: "Zamknij",
       nn_btn: "🔔 Powiadom o nowych ofertach", nn_on: "🔔 Napiszemy, gdy w {city} pojawią się nowe oferty", nn_done: "✅ Gotowe! Napiszemy, gdy w {city} pojawią się nowe oferty",
@@ -213,6 +220,9 @@
       bc_b: "Messages", bc_s: "News and urgent jobs", on_b: "Profile on", on_s: "Turn it off — no jobs or messages", lang_b: "Language", edit: "Edit profile",
       about_l: "About me", about_opt: "(optional)", about_ph: "E.g.: I have a driving licence, warehouse experience, I learn fast", e_bad_about: "Too long — up to 300 characters",
       pr_about: "About me", about_add: "✍️ Add",
+      sex_l: "Gender", sex_f: "👩 Female", sex_m: "👨 Male", sex_x: "Prefer not to say", sex_hint: "Some companies look only for women or only for men. We'll show you what fits you", e_bad_sex: "Choose one option",
+      sxq_h: "One quick question", sxq_f: "👩 I'm a woman", sxq_m: "👨 I'm a man", sxq_ok: "✅ Done! Showing jobs for you",
+      v_18: "18+", v_f: "👩 Looking for women", v_m: "👨 Looking for men", o18_h: "All jobs are 18+ for now", o18_p: "We'll message you as soon as there's a job for 16-year-olds", o18_btn: "🔔 Message me when there is", o18_on: "🔔 Deal! We'll message you when there's a job for you",
       pv_btn: "👁 How employers see me", pv_h: "This is how employers see you", pv_sub: "Employers get this profile when you tap ❤ on their job",
       pv_age: "{n} y.o.", pv_langs: "Languages", pv_cats: "Looking for", pv_city: "City", pv_phone: "Phone", pv_nophone: "not given", pv_nonick: "no @username", pv_close: "Close",
       nn_btn: "🔔 Notify me about new jobs", nn_on: "🔔 We'll message you when new jobs appear in {city}", nn_done: "✅ Done! We'll message you when new jobs appear in {city}",
@@ -467,8 +477,8 @@
         if (nnOff && S.cand && S.cand.registered) nnOffFromChat();
         if (openInvite && S.cand && S.cand.registered) ACT.invite();
         else if (openEdit && S.cand && S.cand.registered) viewForm(true);
-        else if (introOn) introGone.then(checkReward);
-        else checkReward();
+        else if (introOn) introGone.then(afterOpen);
+        else afterOpen();
       }
       else viewWelcome();
       if (introOn) { await introPlayed; introHide(); }
@@ -477,6 +487,34 @@
       viewError(e);
     }
   }
+
+  // Після відкриття: спершу святкуємо друга, інакше — одне питання про стать тим, у кого її в анкеті ще немає
+  function afterOpen() {
+    checkReward();
+    const c = S.cand;
+    if (!c || !c.registered || c.sex || S.sexAsked || layerEl || $("#sheet").classList.contains("open")) return;
+    S.sexAsked = true;
+    openSheet(`<div class="nnask"><div class="nnbell">👋</div><h3>${t("sxq_h")}</h3><p>${t("sex_hint")}</p></div>` +
+      `<div class="two-btn sxq"><button class="btn2" data-act="sexSet" data-v="f">${t("sxq_f")}</button><button class="btn2" data-act="sexSet" data-v="m">${t("sxq_m")}</button></div>` +
+      `<button class="sxx" data-act="sexSet" data-v="x">${t("sex_x")}</button>`);
+  }
+  ACT.sexSet = async (el) => {
+    if (S.sexBusy) return;
+    S.sexBusy = true;
+    try {
+      const j = await api("settings", { sex: el.dataset.v });
+      S.cand = j.candidate;
+      S.jobsStale = true;
+      closeSheet();
+      haptic("like");
+      toast(t("sxq_ok"));
+      if (S.tab === "jobs" && $("#deck") && !S.busy) loadNext();
+      else if (S.tab === "profile" && $("#pane") && !S.form) renderProfile();
+    } catch (e) {
+      errToast(e);
+    }
+    S.sexBusy = false;
+  };
 
   // ───────────────────────── Привітання ─────────────────────────
   function viewWelcome() {
@@ -509,7 +547,7 @@
     S.form = {
       edit, photo: null, photoUrl: c.photo || null,
       langs: new Set(c.languages || []), cats: new Set(c.categories || []),
-      city: c.city || "", other, phone: c.phone || null,
+      city: c.city || "", other, phone: c.phone || null, sex: c.sex || "",
     };
     const f = S.form;
     const back = () => { S.form = null; if (edit) showMain("profile"); else viewWelcome(); };
@@ -522,6 +560,7 @@
         <div class="fld" id="fName"><label class="l" for="iName">${t("name")}</label><input id="iName" maxlength="40" autocomplete="given-name" value="${esc(c.name || S.tgName || "")}"><div class="err"></div></div>
         <div class="fld" id="fAge"><label class="l" for="iAge">${t("age")}</label><input id="iAge" inputmode="numeric" maxlength="2" value="${esc(c.age ?? "")}"><div class="err"></div></div>
       </div>
+      <div class="fld" id="fSex"><span class="l">${t("sex_l")}</span><div class="chips">${SEX.map((x) => chip(t("sex_" + x), f.sex === x, "pickSex", x)).join("")}</div><div class="hint">${t("sex_hint")}</div><div class="err"></div></div>
       <div class="fld" id="fLangs"><span class="l">${t("langs_l")}</span><div class="chips">${SPOKEN.map((x) => chip(spokenLabel(x), f.langs.has(x), "tglLang", x)).join("")}</div><div class="err"></div></div>
       <div class="fld" id="fCats"><span class="l">${t("cats_l")}</span><div class="chips">${CATS.map((x) => chip(catLabel(x), f.cats.has(x), "tglCat", x)).join("")}</div><div class="err"></div></div>
       <div class="fld" id="fCity"><span class="l">${t("city_l")}</span><div class="chips">${CITIES.map((x) => chip(x, !other && f.city === x, "pickCity", x)).join("")}${chip(t("city_other"), other, "cityOther", "")}</div>
@@ -553,6 +592,7 @@
   function toggleIn(set, v, el) { if (set.has(v)) set.delete(v); else set.add(v); el.classList.toggle("on", set.has(v)); }
   ACT.tglLang = (el) => { toggleIn(S.form.langs, el.dataset.v, el); clearErr("fLangs"); };
   ACT.tglCat = (el) => { toggleIn(S.form.cats, el.dataset.v, el); clearErr("fCats"); };
+  ACT.pickSex = (el) => { S.form.sex = el.dataset.v; markOne(el); clearErr("fSex"); };
   ACT.pickCity = (el) => { S.form.other = false; S.form.city = el.dataset.v; $("#iCity").hidden = true; markOne(el); clearErr("fCity"); };
   ACT.cityOther = (el) => { S.form.other = true; markOne(el); const i = $("#iCity"); i.hidden = false; i.focus(); clearErr("fCity"); };
   app.addEventListener("input", (e) => {
@@ -653,6 +693,7 @@
     if (name.length < 2 || name.length > 40 || name.startsWith("/")) errs.push(["fName", "bad_name"]);
     if (!/^\d{1,2}$/.test(ageS) || age > 80) errs.push(["fAge", "bad_age"]);
     else if (age < 16) errs.push(["fAge", "too_young"]);
+    if (!f.sex) errs.push(["fSex", "bad_sex"]);
     if (!f.langs.size) errs.push(["fLangs", "bad_languages"]);
     if (!f.cats.size) errs.push(["fCats", "bad_categories"]);
     if (city.length < 2 || city.length > 40) errs.push(["fCity", "bad_city"]);
@@ -669,7 +710,7 @@
     btn.textContent = t("saving");
     try {
       const j = await api("save_profile", {
-        name, age, languages: [...f.langs], categories: [...f.cats], city, lang: L, about,
+        name, age, sex: f.sex, languages: [...f.langs], categories: [...f.cats], city, lang: L, about,
         consent: S.consent ? true : undefined, photo: f.photo || undefined,
       });
       const asked = !!(S.cand && S.cand.fix);
@@ -682,7 +723,7 @@
       showMain(f.edit ? "profile" : "jobs");
       return;
     } catch (e) {
-      const FIELD = { bad_name: "fName", too_young: "fAge", bad_age: "fAge", bad_languages: "fLangs", bad_categories: "fCats", bad_city: "fCity", need_photo: "fPhoto", photo_big: "fPhoto", photo_type: "fPhoto", photo_bad: "fPhoto", bad_about: "fAbout" };
+      const FIELD = { bad_name: "fName", too_young: "fAge", bad_age: "fAge", bad_sex: "fSex", bad_languages: "fLangs", bad_categories: "fCats", bad_city: "fCity", need_photo: "fPhoto", photo_big: "fPhoto", photo_type: "fPhoto", photo_bad: "fPhoto", bad_about: "fAbout" };
       if (e.code === "need_consent") { S.busy = false; viewWelcome(); return; }
       if (FIELD[e.code]) { setErr(FIELD[e.code], errText(e)); scrollToErr(FIELD[e.code]); haptic("err"); } else errToast(e);
     }
@@ -772,6 +813,7 @@
     // Під фільтром (місто / категорія) вакансії скінчились — одразу показуємо всі, без зайвих екранів і натискань
     if (n.status === "empty" && !noFallback && S.cand && S.cand.browse) { showAllInstead(); return; }
     S.status = n.status;
+    S.only18 = n.status === "empty" && !!n.only18;
     S.card = n.status === "ok" ? n.card : null;
     if (n.status === "paused" && S.cand) S.cand.paused = true;
     renderDeck();
@@ -790,7 +832,7 @@
       if (fb) fb.textContent = filterLabel() + " ▾";
       let n = j.next;
       // щойно пропущену вакансію одразу знову не показуємо
-      if (n.status === "ok" && n.card && n.card.is_repeat && n.card.id === S.lastNo) n = { status: "empty", card: null };
+      if (n.status === "ok" && n.card && n.card.is_repeat && n.card.id === S.lastNo) n = { status: "empty", card: null, only18: n.only18 };
       if (n.status === "ok") toastNext(t("empty_f", { f: was }), 3500);
       applyNext(n, true);
     } catch (e) {
@@ -834,8 +876,9 @@
     if (!can) {
       // Сюди потрапляємо лише коли вакансій немає зовсім (фільтр уже знято) — тож жодних кнопок-фільтрів
       const c = S.cand || {};
-      deck.innerHTML = `<div class="empty">${searchAnim()}<h3>${t("empty_h")}</h3><p>${t("empty_p")}</p>` +
-        (c.notify_new ? `<p class="nnon">${esc(t("nn_on", { city: c.city || "" }))}</p>` : `<button class="btn" data-act="nnOn">${t("nn_btn")}</button>`) + `</div>`;
+      deck.innerHTML = `<div class="empty">${searchAnim()}<h3>${t(S.only18 ? "o18_h" : "empty_h")}</h3>` +
+        (S.only18 && c.notify_new ? "" : `<p>${t(S.only18 ? "o18_p" : "empty_p")}</p>`) +
+        (c.notify_new ? `<p class="nnon">${esc(t(S.only18 ? "o18_on" : "nn_on", { city: c.city || "" }))}</p>` : `<button class="btn" data-act="nnOn">${t(S.only18 ? "o18_btn" : "nn_btn")}</button>`) + `</div>`;
       return;
     }
     deck.innerHTML = `<div class="card ghost">${coinSvg("")}</div><div class="card" id="top">${cardHTML(S.card)}</div>`;
@@ -1018,6 +1061,8 @@
     const a = [];
     if (v.salary) a.push(`<span class="pay">${esc(v.salary)}</span>`);
     if (v.schedule) a.push(`<span class="fact">🕐 ${esc(v.schedule)}</span>`);
+    if (v.adults_only) a.push(`<span class="fact">${t("v_18")}</span>`);
+    if (v.sex) a.push(`<span class="fact">${t("v_" + v.sex)}</span>`);
     if (v.contract) a.push(`<span class="fact">📄 ${esc(t("c_" + v.contract))}</span>`);
     if (v.polish) a.push(`<span class="fact">🗣 ${esc(t("p_" + v.polish))}</span>`);
     if (v.housing === true) a.push(`<span class="fact">${t("h_yes")}</span>`);
@@ -1308,7 +1353,7 @@
     openLayer(`<div class="body">${c.photo ? `<img class="big pvph" src="${esc(c.photo)}" alt="">` : ""}<div class="pad">
       <p class="sub pvsub">${t("pv_sub")}</p>
       <div class="h2">${esc(c.name)}, ${esc(t("pv_age", { n: c.age }))}${Number(c.age) < 18 ? `<i class="warn">16–17</i>` : ""}</div>${badges(prioOn(c), lvlOf(c), c.badges)}
-      <div class="list">${row(t("pv_langs"), esc((c.languages || []).map(spokenLabel).join(", ")))}${row(t("pv_cats"), esc((c.categories || []).map(catLabel).join(", ")))}` +
+      <div class="list">${c.sex && c.sex !== "x" ? row(t("sex_l"), t("sex_" + c.sex)) : ""}${row(t("pv_langs"), esc((c.languages || []).map(spokenLabel).join(", ")))}${row(t("pv_cats"), esc((c.categories || []).map(catLabel).join(", ")))}` +
       `${row(t("pv_city"), esc(c.city))}${row(t("pv_phone"), c.phone ? esc(c.phone) : t("pv_nophone"))}${row("Telegram", c.username ? "@" + esc(c.username) : t("pv_nonick"))}</div>
       ${c.about ? `<div class="about me">📝 ${esc(c.about)}</div>` : ""}</div></div>
       <div class="dacts"><button class="btn2" data-act="layerClose">${t("pv_close")}</button><button class="btn" data-act="pvEdit">${t("edit")}</button></div>`);
@@ -1392,6 +1437,8 @@
     ph_title: "Напр.: Бариста, можна без досвіду", ph_co: "Напр.: Кав'ярня «Зерно»", ph_city: "Напиши місто", ph_addr: "Напр.: Mokotów, біля метро",
     ph_pay: "28–32 zł/год", ph_sch: "2/2, 8:00–20:00", ph_desc: "Коротко: що за робота і для кого",
     ph_duties: "Готувати каву\nПриймати замовлення", ph_offers: "Навчання 2 тижні\nОбід безкоштовно", ph_requirements: "Від 18 років\nОхайність",
+    f_age: "З якого віку", age_18: "Лише 18+", age_16: "З 16 років", f_sex: "Кого шукають", sex_all: "Усіх", sex_f: "👩 Лише дівчат", sex_m: "👨 Лише хлопців",
+    sex_warn: "⚠️ У Польщі обирати людей за статтю можна, лише якщо цього справді вимагає сама робота (напр., модель жіночого одягу). Інакше людина може піти в суд і отримати щонайменше мінімальну зарплату.", e_bad_sex: "Обери, кого шукають",
     pl_none: "Не потрібна", pl_basic: "Базова", pl_fluent: "Вільна", h_yes: "🏠 Є", h_no: "Немає", opt_hint: "Натисни ще раз, щоб зняти вибір",
     preview: "👁 Зразок", publish: "Опублікувати", save: "Зберегти", saving: "Зберігаю…",
     t_published: "✅ Вакансію опубліковано — люди вже бачать", t_saved: "✅ Зміни збережено",
@@ -1489,7 +1536,7 @@
   function vItem(v) {
     const nl = v.new_likes ? ` <em>+${v.new_likes}</em>` : "", nq = v.open_questions ? ` <em>+${v.open_questions}</em>` : "";
     return `<div class="vi${v.is_active ? "" : " off"}" data-act="vEdit" data-id="${v.id}">${vacThumb(v)}
-      <div class="t"><b>${esc(v.title)}</b><span>${esc(v.company)} · ${esc(v.city)}</span>
+      <div class="t"><b>${esc(v.title)}</b><span>${esc(v.company)} · ${esc(v.city)} · ${v.adults_only ? "18+" : "з 16"}${v.sex ? " · " + (v.sex === "f" ? "👩" : "👨") : ""}</span>
       <div class="n">❤ ${v.likes}${nl} · 💬 ${v.questions}${nq} · ${v.is_active ? A.shown : A.hidden}</div></div>
       <button class="sw${v.is_active ? " on" : ""}" role="switch" aria-checked="${v.is_active}" aria-label="${A.show_aria}" data-act="vTgl" data-id="${v.id}"></button></div>`;
   }
@@ -1533,7 +1580,7 @@
     S.vform = {
       id: e.id || null, photo: null, photoUrl: e.photo || null, removePhoto: false, category: e.category || "",
       city: e.city || "", other, contract: e.contract || null, polish: e.polish || null,
-      housing: typeof e.housing === "boolean" ? e.housing : null, dirty: false,
+      housing: typeof e.housing === "boolean" ? e.housing : null, adults: v ? !!e.adults_only : true, sex: e.sex || "all", dirty: false,
     };
     const f = S.vform;
     const one = (key, val, label) => `<button type="button" class="chip${f[key] === val ? " on" : ""}" data-act="vOne" data-k="${key}" data-v="${esc(String(val))}">${esc(label)}</button>`;
@@ -1550,6 +1597,8 @@
         <input class="other" id="vCityI" maxlength="40" placeholder="${A.ph_city}" value="${esc(other ? f.city : "")}"${other ? "" : " hidden"}><div class="err"></div></div>
       ${inp("vAddr", "vfAddr", A.f_addr, 120, e.address, A.ph_addr)}
       <div class="half">${inp("vPay", "vfPay", A.f_pay, 60, e.salary, A.ph_pay)}${inp("vSch", "vfSch", A.f_sch, 80, e.schedule, A.ph_sch)}</div>
+      <div class="fld"><span class="l">${A.f_age}</span><div class="chips">${one("adults", true, A.age_18)}${one("adults", false, A.age_16)}</div></div>
+      <div class="fld"><span class="l">${A.f_sex}</span><div class="chips">${["all", "f", "m"].map((x) => one("sex", x, A["sex_" + x])).join("")}</div><div class="hint warnh" id="vSexW"${f.sex === "all" ? " hidden" : ""}>${A.sex_warn}</div></div>
       <div class="fld"><span class="l">${A.f_contract}</span><div class="chips">${CONTRACTS.map((c) => one("contract", c, T.uk["c_" + c])).join("")}</div></div>
       <div class="fld"><span class="l">${A.f_polish}</span><div class="chips">${POLISH.map((c) => one("polish", c, A["pl_" + c])).join("")}</div></div>
       <div class="fld"><span class="l">${A.f_housing}</span><div class="chips">${one("housing", true, A.h_yes)}${one("housing", false, A.h_no)}</div><div class="hint">${A.opt_hint}</div></div>
@@ -1580,10 +1629,11 @@
     const f = S.vform;
     if (!f) return;
     const k = el.dataset.k;
-    const val = k === "housing" ? el.dataset.v === "true" : el.dataset.v;
-    if (k !== "category" && f[k] === val) { f[k] = null; el.classList.remove("on"); } // необов'язкове — можна зняти
+    const val = k === "housing" || k === "adults" ? el.dataset.v === "true" : el.dataset.v;
+    if (!["category", "adults", "sex"].includes(k) && f[k] === val) { f[k] = null; el.classList.remove("on"); } // необов'язкове — можна зняти
     else { f[k] = val; markOne(el); }
     if (k === "category") { clearErr("vfCat"); upPaint(); }
+    if (k === "sex") $("#vSexW").hidden = val === "all";
     vDirty();
   };
   ACT.vCity = (el) => { const f = S.vform; if (!f) return; f.other = false; f.city = el.dataset.v; $("#vCityI").hidden = true; markOne(el); clearErr("vfCity"); vDirty(); };
@@ -1597,7 +1647,7 @@
       title: one1($("#vTitle").value), company: one1($("#vCo").value), address: one1($("#vAddr").value),
       salary: one1($("#vPay").value), schedule: one1($("#vSch").value),
       description: $("#vDesc").value.trim().replace(/[ \t]+/g, " ").replace(/\n{3,}/g, "\n\n"),
-      contract: f.contract, polish: f.polish, housing: f.housing,
+      contract: f.contract, polish: f.polish, housing: f.housing, adults_only: f.adults, sex: f.sex === "all" ? null : f.sex,
       duties: linesOf("#v_duties"), offers: linesOf("#v_offers"), requirements: linesOf("#v_requirements"),
     };
   }
@@ -1693,7 +1743,7 @@
     const by = r.invited_by && r.invited_by.name ? r.invited_by : null;
     return `<div class="cand${done ? " done" : ""}${rej ? " rej" : ""}${r.priority ? " gold" : ""}" id="rc${i}">
       <div class="ctop"><button class="ava" data-act="photoBig" data-i="${i}" aria-label="${A.photo_aria}">${avaInner(r.photo)}</button>
-      <div><b>${esc(r.name)}, ${esc(r.age)}${Number(r.age) < 18 ? `<i class="warn">16–17</i>` : ""}${tags}</b>
+      <div><b>${esc(r.name)}, ${esc(r.age)}${r.sex === "f" ? " 👩" : r.sex === "m" ? " 👨" : ""}${Number(r.age) < 18 ? `<i class="warn">16–17</i>` : ""}${tags}</b>
       <span>📍 ${esc(r.city)} · 🗣 ${esc((r.languages || []).map((x) => SPOKEN_SHORT[x] || x).join(", "))}</span>
       <span>${esc(ago(r.created_at))}${tel ? " · 📱 " + esc(r.phone) : ""}</span>${badges(r.priority, lvlOf(r), r.badges, "uk")}</div></div>
       <div class="about">❤ ${esc(r.vacancy_title)} · ${esc(r.vacancy_company)}${r.vacancy_city ? ", " + esc(r.vacancy_city) : ""}</div>
