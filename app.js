@@ -1621,7 +1621,7 @@
     sex_warn: "⚠️ У Польщі обирати людей за статтю можна, лише якщо цього справді вимагає сама робота (напр., модель жіночого одягу). Інакше людина може піти в суд і отримати щонайменше мінімальну зарплату.", e_bad_sex: "Обери, кого шукають",
     pl_none: "Не потрібна", pl_basic: "Базова", pl_fluent: "Вільна", h_yes: "🏠 Є", h_no: "Немає", opt_hint: "Натисни ще раз, щоб зняти вибір",
     preview: "👁 Зразок", publish: "Опублікувати", save: "Зберегти", saving: "Зберігаю…",
-    t_published: "✅ Вакансію опубліковано — люди вже бачать", t_saved: "✅ Зміни збережено", t_saved_tr: "✅ Збережено. Переклад застарів, тому поки всі бачать українською",
+    t_published: "✅ Вакансію опубліковано — люди вже бачать", t_saved: "✅ Зміни збережено", t_tr_wait: "🌐 Переклад ще не готовий: поки всі бачать українською, перекладу сам трохи згодом",
     leave_q: "Вийти без збереження? Зміни пропадуть.",
     pv_h: "Так люди бачать картку", pv_more: "А так — після «Детальніше»", pv_close: "Закрити зразок", pv_title: "Посада",
     e_title: "Напиши посаду — від 2 до 80 знаків", e_co: "Напиши назву фірми", e_cat: "Обери категорію", e_city: "Вкажи місто",
@@ -1702,6 +1702,8 @@
   ACT.admReload = () => renderPane();
 
   // ── Мої вакансії ──
+  // Якими мовами вакансію вже видно: українська завжди, решту перекладає сервер
+  const trTag = (ls) => { const l = (ls || []).map((x) => x.toUpperCase()); return l.length === 3 ? "🌐 PL EN RU" : l.length ? "🌐 " + l.join(" ") + ", решта — скоро" : "🌐 поки лише UA"; };
   async function renderAdmVac() {
     const j = await admLoad("adm-vac", A.vac_h, "adm_vacancies", {}, "admReload");
     if (!j) return;
@@ -1716,7 +1718,7 @@
   function vItem(v) {
     const nl = v.new_likes ? ` <em>+${v.new_likes}</em>` : "", nq = v.open_questions ? ` <em>+${v.open_questions}</em>` : "";
     return `<div class="vi${v.is_active ? "" : " off"}" data-act="vEdit" data-id="${v.id}">${vacThumb(v)}
-      <div class="t"><b>${esc(v.title)}</b><span>${esc(v.company)} · ${esc(v.city)} · ${v.adults_only ? "18+" : "з 16"}${v.sex ? " · " + (v.sex === "f" ? "👩" : "👨") : ""}</span>
+      <div class="t"><b>${esc(v.title)}</b><span>${esc(v.company)} · ${esc(v.city)} · ${v.adults_only ? "18+" : "з 16"} · ${trTag(v.langs)}${v.sex ? " · " + (v.sex === "f" ? "👩" : "👨") : ""}</span>
       <div class="n">❤ ${v.likes}${nl} · 💬 ${v.questions}${nq} · ${v.is_active ? A.shown : A.hidden}</div></div>
       <button class="sw${v.is_active ? " on" : ""}" role="switch" aria-checked="${v.is_active}" aria-label="${A.show_aria}" data-act="vTgl" data-id="${v.id}"></button></div>`;
   }
@@ -1861,7 +1863,8 @@
         description: d.description || null, photo: f.photo || undefined, remove_photo: f.removePhoto || undefined,
       });
       S.busy = false;
-      toast(j.created ? A.t_published : j.tr_dropped ? A.t_saved_tr : A.t_saved);
+      toast(j.created ? A.t_published : A.t_saved);
+      if (j.langs && j.langs.length < 3) toastNext(A.t_tr_wait, 4000); // DeepL не відповів — сервер доперекладе сам
       haptic("like");
       showMain("adm-vac");
       return;
