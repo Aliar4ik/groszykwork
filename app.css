@@ -153,6 +153,24 @@ input:focus,textarea:focus{border-color:var(--on)}
 .layer{position:fixed;inset:0;z-index:20;display:flex;flex-direction:column;background:var(--bgimg);padding-top:var(--safe-t);animation:slide .22s ease}
 @keyframes slide{from{transform:translateX(30px);opacity:0}}
 .dph{height:220px;flex:none}
+/* кілька фото: гортання пальцем, крапки, на весь екран */
+.dph.gal{height:clamp(220px,62vw,340px)}
+.gtrack{position:absolute;inset:0;display:flex;overflow-x:auto;overflow-y:hidden;scroll-snap-type:x mandatory;scrollbar-width:none;overscroll-behavior-x:contain;cursor:zoom-in}
+.gtrack::-webkit-scrollbar{display:none}
+.ph .gtrack img{position:static;flex:0 0 100%;width:100%;height:100%;object-fit:cover;scroll-snap-align:start;scroll-snap-stop:always;pointer-events:auto;-webkit-user-drag:none;user-select:none}
+.ph .gtrack img.broken{display:block;visibility:hidden}
+.gdots{position:absolute;left:0;right:0;bottom:10px;z-index:1;display:flex;justify-content:center;gap:6px;pointer-events:none}
+.gdots i{width:7px;height:7px;border-radius:4px;background:rgba(255,255,255,.55);box-shadow:0 0 3px rgba(0,0,0,.45);transition:width .2s,background .2s}
+.gdots i.on{width:18px;background:#fff}
+.pcnt{position:absolute;left:12px;bottom:12px;z-index:1;background:rgba(3,18,63,.6);color:#fff;font-weight:700;font-size:13px;padding:5px 10px;border-radius:99px}
+.zoomv{position:fixed;inset:0;z-index:45;background:#000;padding-top:var(--safe-t);display:flex;flex-direction:column;animation:fade .2s}
+@keyframes fade{from{opacity:0}}
+.zoomv .gtrack{position:relative;flex:1;inset:auto;cursor:default}
+.zoomv .gtrack img{flex:0 0 100%;width:100%;height:100%;object-fit:contain;scroll-snap-align:start;scroll-snap-stop:always;-webkit-user-drag:none;user-select:none}
+.zoomv .gtrack img.broken{visibility:hidden}
+.ztop{position:absolute;left:0;right:0;top:var(--safe-t);z-index:1;display:flex;justify-content:space-between;align-items:center;padding:10px 14px;pointer-events:none}
+.zcnt{color:#fff;font-weight:700;font-size:14px;text-shadow:0 1px 3px #000}
+.zx{pointer-events:auto;width:42px;height:42px;border-radius:50%;border:0;background:rgba(255,255,255,.18);color:#fff;font-size:20px;line-height:1}
 .dt{padding:14px 16px 16px;max-width:640px;width:100%;margin:0 auto}
 .dt .co{color:var(--mute)}
 .dt .ti{margin:4px 0 10px;font-size:21px}
@@ -231,6 +249,16 @@ input:focus,textarea:focus{border-color:var(--on)}
 .upload span{position:absolute;right:10px;bottom:10px;font-size:13px;font-weight:700;padding:5px 10px;border-radius:99px;background:rgba(3,18,63,.65);color:#fff}
 .fld.bad .upload{outline:2px solid var(--bad)}
 .uprow{margin-top:6px;min-height:20px}
+.vths{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:2px}
+.vth{position:relative;width:76px;height:76px;border-radius:12px;overflow:hidden;background:var(--chip);display:grid;place-items:center;flex:none}
+.vth img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.vth img.broken{display:none}
+.vth i{font-style:normal;font-size:26px}
+.vth.main{outline:2px solid #E8A600;outline-offset:-2px}
+.vth em{position:absolute;left:0;right:0;bottom:0;font-style:normal;font-size:10px;font-weight:800;text-align:center;padding:2px 0;background:rgba(3,18,63,.75);color:#FFC21A}
+.vth button{position:absolute;width:30px;height:30px;border:0;border-radius:50%;display:grid;place-items:center;font-size:14px;line-height:1;padding:0}
+.vth .vrm{right:3px;top:3px;background:rgba(0,0,0,.6);color:#fff}
+.vth .vmain{left:3px;bottom:3px;background:rgba(3,18,63,.75)}
 .link.rm{color:var(--bad);font-size:13px;text-align:left}
 .half{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:10px}
 .foot.two-btn{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:10px}

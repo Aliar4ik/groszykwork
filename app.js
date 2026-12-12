@@ -459,10 +459,11 @@
   function onBack() { const fn = backs[backs.length - 1]; if (fn) fn(); }
 
   // Екран, шар (деталі вакансії) і шторка знизу
-  let layerEl = null;
+  let layerEl = null, zoomEl = null, layerAt = 0;
   function screen(html, back) {
     stopPull();
     backs.length = 0;
+    if (zoomEl) { zoomEl.remove(); zoomEl = null; }
     if (layerEl) { layerEl.remove(); layerEl = null; }
     $("#sheet").classList.remove("open");
     $("#scrim").classList.remove("open");
@@ -474,11 +475,13 @@
     closeLayer();
     layerEl = document.createElement("div");
     layerEl.className = "layer";
+    layerAt = Date.now();
     layerEl.innerHTML = html;
     document.body.appendChild(layerEl);
     pushBack(closeLayer);
   }
   function closeLayer() {
+    if (zoomEl) closeZoom();
     if (layerEl) { layerEl.remove(); layerEl = null; }
     popBack(closeLayer);
   }
@@ -705,23 +708,28 @@
       URL.revokeObjectURL(url);
     }
   }
-  ACT.pickPhoto = () => $("#file").click();
+  ACT.pickPhoto = () => { const i = $("#file"); i.multiple = false; i.click(); };
   $("#file").addEventListener("change", async (e) => {
-    const file = e.target.files && e.target.files[0];
+    const files = Array.from(e.target.files || []); // до скидання value: список «живий»
+    const file = files[0];
     e.target.value = "";
     if (!file) return;
-    if (S.vform) { // фото вакансії (адмінка)
-      try {
-        const data = await shrink(file);
-        if (!S.vform) return;
-        S.vform.photo = data;
-        S.vform.removePhoto = false;
-        upPaint();
-        clearErr("vPhoto");
-        vDirty();
-      } catch {
-        setErr("vPhoto", A.e_photo_read);
+    if (S.vform) { // фото вакансії (адмінка): кілька, разом до VPH_MAX
+      const f = S.vform, room = Math.max(0, VPH_MAX - f.gal.length);
+      let added = 0, bad = false;
+      for (const fl of files.slice(0, room)) {
+        try {
+          const data = await shrink(fl);
+          if (S.vform !== f) return;
+          f.gal.push({ data });
+          added++;
+        } catch {
+          bad = true;
+        }
       }
+      if (added) { upPaint(); clearErr("vPhoto"); vDirty(); }
+      if (bad) setErr("vPhoto", A.e_photo_read);
+      else if (files.length > room) toast(A.ph_max.replace("{n}", added));
       return;
     }
     if (!S.form) return;
@@ -1022,8 +1030,50 @@
     return `<div class="ph${onCard ? "" : " dph"}" style="background:linear-gradient(135deg,${g1},${g2})"><span class="em">${em}</span>` +
       (v.photo ? `<img src="${esc(v.photo)}" alt="">` : "") +
       `<span class="tag">${esc(catLabel(v.category))}</span>` + (v.is_repeat ? `<span class="rep">${t("rep")}</span>` : "") +
+      (onCard && vPhotos(v).length > 1 ? `<span class="pcnt">📷 ${vPhotos(v).length}</span>` : "") +
       (onCard ? `<span class="more">${t("more")}</span><b class="st yes">${t("st_yes")}</b><b class="st no">${t("st_no")}</b>` : "") + `</div>`;
   }
+  // Кілька фото: у «Детальніше» гортаються пальцем (крапки знизу), натиснув — на весь екран
+  const vPhotos = (v) => (v.photos && v.photos.length ? v.photos : v.photo ? [v.photo] : []);
+  function galHTML(v) {
+    const ps = vPhotos(v);
+    if (!ps.length) return phHTML(v, false);
+    const [em, g1, g2] = CAT_LOOK[v.category] || CAT_LOOK.other;
+    return `<div class="ph dph gal" style="background:linear-gradient(135deg,${g1},${g2})"><span class="em">${em}</span>` +
+      `<div class="gtrack" data-act="gZoom">${ps.map((u) => `<img src="${esc(u)}" alt="" draggable="false">`).join("")}</div>` +
+      `<span class="tag">${esc(catLabel(v.category))}</span>` +
+      (ps.length > 1 ? `<div class="gdots">${ps.map((_, i) => `<i${i ? "" : ' class="on"'}></i>`).join("")}</div>` : "") + `</div>`;
+  }
+  const gIdx = (tr) => Math.max(0, Math.round(tr.scrollLeft / Math.max(1, tr.clientWidth)));
+  function gSync(tr) {
+    const i = gIdx(tr), box = tr.parentElement, n = tr.children.length;
+    box.querySelectorAll(".gdots i").forEach((d, k) => d.classList.toggle("on", k === i));
+    const c = box.querySelector(".zcnt");
+    if (c) c.textContent = n > 1 ? `${Math.min(i, n - 1) + 1} / ${n}` : "";
+  }
+  document.addEventListener("scroll", (e) => { const tr = e.target; if (tr && tr.classList && tr.classList.contains("gtrack")) gSync(tr); }, true);
+  ACT.gZoom = (tr) => {
+    if (Date.now() - layerAt < 500) return; // той самий дотик, що відкрив «Детальніше», не розкриває фото
+    const urls = [...tr.querySelectorAll("img")].map((i) => i.getAttribute("src"));
+    if (!urls.length) return;
+    const start = gIdx(tr);
+    if (zoomEl) zoomEl.remove();
+    zoomEl = document.createElement("div");
+    zoomEl.className = "zoomv";
+    zoomEl.innerHTML = `<div class="gtrack ztrack">${urls.map((u) => `<img src="${esc(u)}" alt="" draggable="false">`).join("")}</div>` +
+      `<div class="ztop"><span class="zcnt"></span><button type="button" class="zx" data-act="zClose" aria-label="✕">✕</button></div>`;
+    document.body.appendChild(zoomEl);
+    const zt = zoomEl.querySelector(".gtrack");
+    zt.scrollLeft = start * zt.clientWidth;
+    gSync(zt);
+    popBack(closeZoom);
+    pushBack(closeZoom);
+  };
+  function closeZoom() {
+    if (zoomEl) { zoomEl.remove(); zoomEl = null; }
+    popBack(closeZoom);
+  }
+  ACT.zClose = () => closeZoom();
   function cardHTML(v) {
     return phHTML(v, true) + `<div class="info"><div class="co">${esc(v.company)} · 📍 ${esc(v.city)}</div><div class="ti">${esc(v.title)}</div>` +
       `<div class="meta">${v.salary ? `<span class="pay">${esc(v.salary)}</span>` : ""}${v.schedule ? `<span class="sch">🕐 ${esc(v.schedule)}</span>` : ""}</div>` +
@@ -1258,7 +1308,7 @@
   function openDetail() {
     const v = S.card;
     if (!v) return;
-    openLayer(`<div class="body">${phHTML(v, false)}${detailBody(v)}</div>
+    openLayer(`<div class="body">${galHTML(v)}${detailBody(v)}</div>
       <div class="dacts"><button class="act no" data-act="dNo" aria-label="${t("st_no")}"><svg><use href="#ix"/></svg></button>` +
       `<button class="btn2" data-act="ask">${t("ask")}</button>` +
       `<button class="act yes" data-act="dYes" aria-label="${t("st_yes")}"><svg><use href="#ih"/></svg></button></div>`);
@@ -1610,7 +1660,10 @@
     vac_empty_h: "Ще немає вакансій", vac_empty_p: "Додай першу — люди одразу побачать її, коли гортатимуть",
     t_shown: "👁 Вакансію знову видно людям", t_hidden: "🙈 Вакансію сховано — люди її не бачать",
     f_new: "Нова вакансія", f_new_sub: "Заповни й опублікуй — люди одразу побачать", f_edit: "Редагувати вакансію", f_edit_sub: "Зміни, що треба, і збережи",
-    ph_add: "📷 Додати фото", ph_change: "📷 Змінити фото", ph_rm: "🗑 Прибрати фото", ph_hint: "Без фото буде яскрава картинка за категорією",
+    ph_add: "📷 Додати фото", ph_change: "📷 Змінити фото", ph_rm: "Прибрати фото", ph_full: "📷 Уже 5 фото — це максимум",
+    ph_main: "Зробити головним", ph_main_s: "Головне", ph_max: "Максимум 5 фото — додано {n}",
+    ph_hint2: "Перше фото — головне, його видно на картці. Решту людина гортає в «Детальніше». Можна вибрати кілька одразу",
+    e_too_many_photos: "Максимум 5 фото", e_photo_stale: "Фото вже змінились — відкрий вакансію ще раз", e_too_big: "Фото разом завеликі — додай частину, збережи, потім решту", ph_hint: "Без фото буде яскрава картинка за категорією",
     f_title: "Посада", f_co: "Фірма", f_cat: "Категорія", f_city: "Місто", f_addr: "Район / адреса", f_pay: "Зарплата", f_sch: "Графік",
     f_contract: "Договір", f_polish: "Польська мова", f_housing: "Житло", f_desc: "Про роботу",
     f_duties: "Що робити", f_offers: "Що пропонують", f_requirements: "Вимоги", lines_hint: "Кожен пункт — з нового рядка (до 8 пунктів)",
@@ -1760,7 +1813,8 @@
     const e = v || {};
     const other = !!e.city && !CITIES.includes(e.city);
     S.vform = {
-      id: e.id || null, photo: null, photoUrl: e.photo || null, removePhoto: false, category: e.category || "",
+      id: e.id || null, category: e.category || "",
+      gal: (e.gallery || (e.photo ? [e.photo] : [])).map((url, i) => ({ old: i, url })),
       city: e.city || "", other, contract: e.contract || null, polish: e.polish || null,
       housing: typeof e.housing === "boolean" ? e.housing : null, adults: v ? !!e.adults_only : true, sex: e.sex || "all", dirty: false,
     };
@@ -1800,13 +1854,35 @@
     const f = S.vform, b = $("#vUp");
     if (!f || !b) return;
     const [em, g1, g2] = CAT_LOOK[f.category] || CAT_LOOK.other;
-    const src = f.photo || (f.removePhoto ? null : f.photoUrl);
+    const n = f.gal.length, src = n ? gSrc(f.gal[0]) : null;
     b.style.background = `linear-gradient(135deg,${g1},${g2})`;
-    b.innerHTML = `<i>${f.category ? em : "🖼"}</i>` + (src ? `<img src="${esc(src)}" alt="">` : "") + `<span>${src ? A.ph_change : A.ph_add}</span>`;
-    $("#vUpRow").innerHTML = src ? `<button type="button" class="link rm" data-act="vPhotoRm">${A.ph_rm}</button>` : `<span class="hint">${A.ph_hint}</span>`;
+    b.innerHTML = `<i>${f.category ? em : "🖼"}</i>` + (src ? `<img src="${esc(src)}" alt="">` : "") +
+      `<span>${n >= VPH_MAX ? A.ph_full : A.ph_add + (n ? ` (${n}/${VPH_MAX})` : "")}</span>`;
+    $("#vUpRow").innerHTML = n
+      ? `<div class="vths">${f.gal.map((g, i) => `<div class="vth${i ? "" : " main"}">${gSrc(g) ? `<img src="${esc(gSrc(g))}" alt="">` : "<i>🖼</i>"}` +
+          (i ? `<button type="button" class="vmain" data-act="vPhMain" data-i="${i}" aria-label="${A.ph_main}">⭐</button>` : `<em>⭐ ${A.ph_main_s}</em>`) +
+          `<button type="button" class="vrm" data-act="vPhRm" data-i="${i}" aria-label="${A.ph_rm}">✕</button></div>`).join("")}</div><span class="hint">${A.ph_hint2}</span>`
+      : `<span class="hint">${A.ph_hint}</span>`;
   }
-  ACT.vPick = () => $("#file").click();
-  ACT.vPhotoRm = () => { const f = S.vform; if (!f) return; f.photo = null; if (f.photoUrl) f.removePhoto = true; upPaint(); vDirty(); };
+  const VPH_MAX = 5;
+  const gSrc = (g) => g.data || g.url || null;
+  ACT.vPick = () => {
+    const f = S.vform;
+    if (!f) return;
+    if (f.gal.length >= VPH_MAX) { toast(A.ph_full); return; }
+    const i = $("#file");
+    i.multiple = true;
+    i.click();
+  };
+  ACT.vPhRm = (el) => { const f = S.vform; if (!f) return; f.gal.splice(Number(el.dataset.i), 1); upPaint(); vDirty(); };
+  ACT.vPhMain = (el) => {
+    const f = S.vform;
+    if (!f) return;
+    const [g] = f.gal.splice(Number(el.dataset.i), 1);
+    if (g) f.gal.unshift(g);
+    upPaint();
+    vDirty();
+  };
   ACT.vOne = (el) => {
     const f = S.vform;
     if (!f) return;
@@ -1860,7 +1936,7 @@
     try {
       const j = await api("adm_vacancy_save", {
         ...d, id: f.id || undefined, address: d.address || null, salary: d.salary || null, schedule: d.schedule || null,
-        description: d.description || null, photo: f.photo || undefined, remove_photo: f.removePhoto || undefined,
+        description: d.description || null, gallery: f.gal.map((g) => (g.data ? { data: g.data } : { old: g.old })),
       });
       S.busy = false;
       toast(j.created ? A.t_published : A.t_saved);
@@ -1872,7 +1948,7 @@
       const FIELD = {
         bad_title: "vfTitle", bad_company: "vfCo", bad_category: "vfCat", bad_city: "vfCity", bad_address: "vfAddr", bad_salary: "vfPay",
         bad_schedule: "vfSch", bad_description: "vfDesc", bad_duties: "vf_duties", bad_offers: "vf_offers", bad_requirements: "vf_requirements",
-        photo_big: "vPhoto", photo_type: "vPhoto", photo_bad: "vPhoto",
+        photo_big: "vPhoto", photo_type: "vPhoto", photo_bad: "vPhoto", too_many_photos: "vPhoto", photo_stale: "vPhoto", too_big: "vPhoto",
       };
       if (FIELD[e.code]) { setErr(FIELD[e.code], aErrText(e)); scrollToErr(FIELD[e.code]); haptic("err"); } else aErrToast(e);
     }
@@ -1887,10 +1963,10 @@
     const d = vDraft();
     const v = {
       ...d, category: d.category || "other", city: d.city || "—", title: d.title || A.pv_title, company: d.company || "—",
-      photo: f.photo || (f.removePhoto ? null : f.photoUrl), is_repeat: false,
+      photo: f.gal.length ? gSrc(f.gal[0]) : null, photos: f.gal.map(gSrc).filter(Boolean), is_repeat: false,
     };
     openLayer(`<div class="body"><div class="pad"><div class="pvh">${A.pv_h}</div><div class="pvcard"><div class="card">${cardHTML(v)}</div></div>
-      <div class="pvh">${A.pv_more}</div></div>${phHTML(v, false)}${detailBody(v)}</div>
+      <div class="pvh">${A.pv_more}</div></div>${galHTML(v)}${detailBody(v)}</div>
       <div class="dacts"><button class="btn2" data-act="layerClose">${A.pv_close}</button></div>`);
     fitDesc();
   };
