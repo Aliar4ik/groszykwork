@@ -542,3 +542,6 @@ svg.in-l{display:block}
 .banic{font-size:64px;line-height:1}
 .center .banr{color:var(--ink);font-weight:700;overflow-wrap:anywhere}
 .center .btn2{max-width:280px;margin-top:8px}
+/* Кабінет фірми (@GroszykBizBot) */
+.vi .bnote{color:#FFB4A8;margin-top:3px;white-space:normal}
+.bset{width:100%;margin-top:16px}

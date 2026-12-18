@@ -343,6 +343,9 @@
   };
   // Яку сторінку відкрити одразу: ?p=… з кнопки в повідомленні бота (напр., «📋 Відгуки в застосунку»)
   const START_PAGE = (() => { try { return new URLSearchParams(location.search).get("p") || (tg && tg.initDataUnsafe && tg.initDataUnsafe.start_param) || ""; } catch { return ""; } })();
+  // Кабінет фірми: застосунок відкрито з @GroszykBizBot (його кнопки ведуть на ?m=biz)
+  const BIZ = (() => { try { return new URLSearchParams(location.search).get("m") === "biz"; } catch { return false; } })();
+  const FL = () => (BIZ && L === "pl" ? "pl" : "uk"); // мова форми вакансії: адмін — українська, фірма — своя
   const PAGE_TAB = { invite: "profile", edit: "profile", "adm-vacancies": "adm-vac", "adm-responses": "adm-resp", "adm-questions": "adm-q", profile: "profile", my: "my", "nn-off": "profile" };
   let startUsed = false;
 
@@ -536,6 +539,7 @@
 
   async function boot() {
     if (!tg || !tg.initData) { setLang(langFrom(navigator.language)); introHide(); viewNoTg(); return; }
+    if (BIZ) return bizBoot();
     if (!introOn) viewLoading();
     try {
       const j = await api("me");
@@ -1695,13 +1699,15 @@
     about_v: "про", reply_ph: "Відповідь…", send: "Надіслати", reply_empty: "Напиши відповідь 🙂",
     delivered: "✓ надіслано в чат бота", not_delivered: "⚠️ не доставлено",
     t_answered: "✅ Відповідь надіслано людині", t_not_delivered: "Відповідь збережено, але людині не доставлено", t_already: "На це питання вже відповіли",
+    in_review: "🏢 ⏳ фірма чекає перевірки", rejected_f: "🏢 ❌ відхилено",
+    e_in_review: "Ця вакансія від фірми ще не перевірена — натисни «✅ Схвалити» в чаті з ботом",
     e_forbidden: "Це лише для адміністратора", e_bad_vacancy: "Вакансію не знайдено — онови список", e_not_found: "Не знайдено — онови список",
     e_bad_answer: "Відповідь задовга (до 1000 знаків)", e_bad_request: "Щось не так із запитом — онови сторінку",
   };
   const CONTRACTS = ["uop", "zlecenie", "b2b", "none"];
   const POLISH = ["none", "basic", "fluent"];
   const SPOKEN_SHORT = { uk: "UA", pl: "PL", en: "EN", ru: "RU", other: "інша" };
-  const aErrText = (e) => { const k = "e_" + ((e && e.code) || "server"); return A[k] || T.uk[k] || T.uk.e_server; };
+  const aErrText = (e) => { const k = "e_" + ((e && e.code) || "server"); return A[k] || T[FL()][k] || T[FL()].e_server; };
   const aErrToast = (e) => { toast(aErrText(e), true); haptic("err"); };
   function ago(iso) {
     const d = new Date(iso);
@@ -1772,7 +1778,7 @@
     const nl = v.new_likes ? ` <em>+${v.new_likes}</em>` : "", nq = v.open_questions ? ` <em>+${v.open_questions}</em>` : "";
     return `<div class="vi${v.is_active ? "" : " off"}" data-act="vEdit" data-id="${v.id}">${vacThumb(v)}
       <div class="t"><b>${esc(v.title)}</b><span>${esc(v.company)} · ${esc(v.city)} · ${v.adults_only ? "18+" : "з 16"} · ${trTag(v.langs)}${v.sex ? " · " + (v.sex === "f" ? "👩" : "👨") : ""}</span>
-      <div class="n">❤ ${v.likes}${nl} · 💬 ${v.questions}${nq} · ${v.is_active ? A.shown : A.hidden}</div></div>
+      <div class="n">❤ ${v.likes}${nl} · 💬 ${v.questions}${nq} · ${v.is_active ? A.shown : A.hidden}${v.review === "pending" ? " · " + A.in_review : v.review === "rejected" && !v.is_active ? " · " + A.rejected_f : ""}</div></div>
       <button class="sw${v.is_active ? " on" : ""}" role="switch" aria-checked="${v.is_active}" aria-label="${A.show_aria}" data-act="vTgl" data-id="${v.id}"></button></div>`;
   }
   function drawAdmVac() {
@@ -1809,8 +1815,8 @@
   ACT.vNew = () => viewVacForm(null);
 
   // ── Нова вакансія / редагування ──
-  function viewVacForm(v) {
-    const e = v || {};
+  function viewVacForm(v, pre) {
+    const e = v || pre || {};
     const other = !!e.city && !CITIES.includes(e.city);
     S.vform = {
       id: e.id || null, category: e.category || "",
@@ -1827,15 +1833,15 @@
       <div class="fld" id="vPhoto"><button type="button" class="upload" id="vUp" data-act="vPick"></button><div class="uprow" id="vUpRow"></div><div class="err"></div></div>
       ${inp("vTitle", "vfTitle", A.f_title, 80, e.title, A.ph_title, true)}
       ${inp("vCo", "vfCo", A.f_co, 80, e.company, A.ph_co, true)}
-      <div class="fld" id="vfCat"><span class="l">${A.f_cat} *</span><div class="chips">${CATS.map((c) => one("category", c, CAT_LABEL.uk[c])).join("")}</div><div class="err"></div></div>
+      <div class="fld" id="vfCat"><span class="l">${A.f_cat} *</span><div class="chips">${CATS.map((c) => one("category", c, CAT_LABEL[FL()][c])).join("")}</div><div class="err"></div></div>
       <div class="fld" id="vfCity"><span class="l">${A.f_city} *</span><div class="chips">${CITIES.map((c) => `<button type="button" class="chip${!other && f.city === c ? " on" : ""}" data-act="vCity" data-v="${esc(c)}">${esc(c)}</button>`).join("")}` +
-      `<button type="button" class="chip${other ? " on" : ""}" data-act="vCityOther">${T.uk.city_other}</button></div>
+      `<button type="button" class="chip${other ? " on" : ""}" data-act="vCityOther">${T[FL()].city_other}</button></div>
         <input class="other" id="vCityI" maxlength="40" placeholder="${A.ph_city}" value="${esc(other ? f.city : "")}"${other ? "" : " hidden"}><div class="err"></div></div>
       ${inp("vAddr", "vfAddr", A.f_addr, 120, e.address, A.ph_addr)}
       <div class="half">${inp("vPay", "vfPay", A.f_pay, 60, e.salary, A.ph_pay)}${inp("vSch", "vfSch", A.f_sch, 80, e.schedule, A.ph_sch)}</div>
       <div class="fld"><span class="l">${A.f_age}</span><div class="chips">${one("adults", true, A.age_18)}${one("adults", false, A.age_16)}</div></div>
       <div class="fld"><span class="l">${A.f_sex}</span><div class="chips">${["all", "f", "m"].map((x) => one("sex", x, A["sex_" + x])).join("")}</div><div class="hint warnh" id="vSexW"${f.sex === "all" ? " hidden" : ""}>${A.sex_warn}</div></div>
-      <div class="fld"><span class="l">${A.f_contract}</span><div class="chips">${CONTRACTS.map((c) => one("contract", c, T.uk["c_" + c])).join("")}</div></div>
+      <div class="fld"><span class="l">${A.f_contract}</span><div class="chips">${CONTRACTS.filter((c) => !BIZ || c !== "none").map((c) => one("contract", c, T[FL()]["c_" + c])).join("")}</div></div>
       <div class="fld"><span class="l">${A.f_polish}</span><div class="chips">${POLISH.map((c) => one("polish", c, A["pl_" + c])).join("")}</div></div>
       <div class="fld"><span class="l">${A.f_housing}</span><div class="chips">${one("housing", true, A.h_yes)}${one("housing", false, A.h_no)}</div><div class="hint">${A.opt_hint}</div></div>
       <div class="fld" id="vfDesc"><label class="l" for="vDesc">${A.f_desc}</label><textarea id="vDesc" maxlength="600" placeholder="${A.ph_desc}">${esc(e.description)}</textarea><div class="err"></div></div>
@@ -1847,7 +1853,7 @@
   }
   async function vfBack() {
     if (S.vform && S.vform.dirty && !(await confirmBox(A.leave_q))) return;
-    showMain("adm-vac");
+    if (BIZ) bizHome(); else showMain("adm-vac");
   }
   function vDirty() { const f = S.vform; if (f && !f.dirty) { f.dirty = true; closingConfirm(true); } }
   function upPaint() {
@@ -1934,11 +1940,20 @@
     btn.disabled = true;
     btn.textContent = A.saving;
     try {
-      const j = await api("adm_vacancy_save", {
+      const j = await api(BIZ ? "biz_vacancy_save" : "adm_vacancy_save", {
         ...d, id: f.id || undefined, address: d.address || null, salary: d.salary || null, schedule: d.schedule || null,
         description: d.description || null, gallery: f.gal.map((g) => (g.data ? { data: g.data } : { old: g.old })),
       });
       S.busy = false;
+      if (BIZ) { // фірма: вакансія пішла на перевірку
+        const list = S.bvacs || [], nv = j.vacancy, i = nv ? list.findIndex((x) => x.id === nv.id) : -1;
+        if (nv) { if (i >= 0) list[i] = nv; else list.unshift(nv); }
+        S.bvacs = list;
+        toast(B.t_sent, false, 4500);
+        haptic("like");
+        bizHome();
+        return;
+      }
       toast(j.created ? A.t_published : A.t_saved);
       if (j.langs && j.langs.length < 3) toastNext(A.t_tr_wait, 4000); // DeepL не відповів — сервер доперекладе сам
       haptic("like");
@@ -1971,6 +1986,204 @@
     fitDesc();
   };
   ACT.layerClose = () => closeLayer();
+
+  // ───────────────────────── 🏢 Кабінет фірми (застосунок, відкритий з @GroszykBizBot) ─────────────────────────
+  // Фірма реєструється, подає вакансії тією самою формою, що й адмін (тексти — її мовою: українська або польська),
+  // бачить статус перевірки й цифри, ховає / показує вакансії. Анкети людей після ❤️ приходять їй у чат з ботом.
+  const BT = {
+    uk: {
+      reg_h: "Реєстрація фірми", reg_sub: "Кілька слів про вас — і можна додавати вакансії. Телефон бачимо лише ми.",
+      set_h: "Дані фірми", set_sub: "Назву фірми бачимо ми; у вакансії людям показується те, що ви напишете в полі «Фірма».",
+      f_firm: "Назва фірми", ph_firm: "Напр.: Автомийка «Блиск»", f_contact: "Ваше ім'я", ph_contact: "Напр.: Оксана",
+      f_phone: "Телефон", f_lang: "Мова кабінету й повідомлень",
+      rules: "Реєструючись, ви погоджуєтесь: публікуємо лише справжню й легальну роботу, без оплати від кандидатів; назва й адреса — справжні. Анкети людей — лише для найму, нікому їх не передавайте.",
+      reg_btn: "Готово, далі", save_btn: "Зберегти",
+      e_bad_firm: "Напишіть назву фірми (2–80 знаків)", e_bad_contact: "Напишіть ваше ім'я (2–60 знаків)", e_bad_phone: "Перевірте номер телефону",
+      home_sub: "Анкети людей, які поставлять ❤️ вашим вакансіям, приходять у чат з ботом.",
+      new: "➕ Нова вакансія", new_s: "+ Нова", s_live: "у людей", s_views: "побачили", s_likes: "❤ отримали",
+      empty_h: "Ще немає вакансій", empty_p: "Додайте першу — ми перевіримо її й опублікуємо (зазвичай за день)",
+      st_pending: "⏳ На перевірці", st_live: "✅ Опубліковано", st_hidden: "🙈 Сховано", st_rej: "❌ Не опубліковано",
+      st_draft: "⏳ зміни на перевірці", st_draft_rej: "❌ зміни не прийнято", why: "Причина: ",
+      nums: "👀 {v} побачили · ❤ {l} · ✋ {t} взяли", show_aria: "Показувати людям", settings: "⚙️ Дані фірми",
+      limit: "Це максимум — {n} вакансій. Якщо треба більше, напишіть нам у чат з ботом.",
+      t_sent: "📤 Надіслано на перевірку! Напишемо в чат, щойно опублікуємо", t_shown: "👁 Вакансію знову видно людям", t_hidden: "🙈 Вакансію сховано — люди її не бачать",
+      t_saved: "✅ Збережено", lang_uk: "Українська", lang_pl: "Polski",
+    },
+    pl: {
+      reg_h: "Rejestracja firmy", reg_sub: "Kilka słów o Was — i można dodawać oferty. Telefon widzimy tylko my.",
+      set_h: "Dane firmy", set_sub: "Nazwę firmy widzimy my; w ofercie ludzie widzą to, co wpiszesz w polu „Firma”.",
+      f_firm: "Nazwa firmy", ph_firm: "Np.: Myjnia Blask", f_contact: "Twoje imię", ph_contact: "Np.: Anna",
+      f_phone: "Telefon", f_lang: "Język panelu i wiadomości",
+      rules: "Rejestrując się, zgadzasz się: publikujemy tylko prawdziwą i legalną pracę, bez opłat od kandydatów; nazwa i adres są prawdziwe. Profile kandydatów służą tylko do zatrudnienia — nie przekazuj ich nikomu.",
+      reg_btn: "Gotowe, dalej", save_btn: "Zapisz",
+      e_bad_firm: "Wpisz nazwę firmy (2–80 znaków)", e_bad_contact: "Wpisz swoje imię (2–60 znaków)", e_bad_phone: "Sprawdź numer telefonu",
+      home_sub: "Profile osób, które dadzą ❤️ Twoim ofertom, przychodzą na czat z botem.",
+      new: "➕ Nowa oferta", new_s: "+ Nowa", s_live: "aktywne", s_views: "zobaczyło", s_likes: "❤ otrzymane",
+      empty_h: "Nie ma jeszcze ofert", empty_p: "Dodaj pierwszą — sprawdzimy ją i opublikujemy (zwykle w ciągu dnia)",
+      st_pending: "⏳ W weryfikacji", st_live: "✅ Opublikowana", st_hidden: "🙈 Ukryta", st_rej: "❌ Nieopublikowana",
+      st_draft: "⏳ zmiany w weryfikacji", st_draft_rej: "❌ zmiany nieprzyjęte", why: "Powód: ",
+      nums: "👀 {v} zobaczyło · ❤ {l} · ✋ {t} wziętych", show_aria: "Pokazuj ludziom", settings: "⚙️ Dane firmy",
+      limit: "To maksimum — {n} ofert. Jeśli potrzebujesz więcej, napisz do nas na czacie z botem.",
+      t_sent: "📤 Wysłano do weryfikacji! Napiszemy na czacie, gdy opublikujemy", t_shown: "👁 Oferta znów jest widoczna", t_hidden: "🙈 Oferta ukryta — ludzie jej nie widzą",
+      t_saved: "✅ Zapisano", lang_uk: "Українська", lang_pl: "Polski",
+    },
+  };
+  // Форма вакансії для фірми: ті самі поля, що в адміна, але звертаємось на «ви» / польською
+  const AF = {
+    uk: {
+      f_new: "Нова вакансія", f_new_sub: "Заповніть — ми перевіримо й опублікуємо, зазвичай за день.",
+      f_edit: "Змінити вакансію", f_edit_sub: "Зміни підуть на перевірку. Доти люди бачать попередню версію.",
+      f_co: "Фірма (видно людям)", f_addr: "Адреса (видно людям)", ph_co: "Напр.: Автомийка «Блиск»", ph_addr: "Напр.: ul. Puławska 10, Warszawa",
+      ph_city: "Напишіть місто", lines_hint: "Кожен пункт — з нового рядка (до 8 пунктів)", opt_hint: "Натисніть ще раз, щоб зняти вибір",
+      ph_hint: "Додайте 1–5 справжніх фото місця роботи — так відгукуються охочіше. Без фото буде картинка за категорією.",
+      ph_hint2: "Перше фото — головне, його видно на картці. Решту людина гортає в «Детальніше». Можна вибрати кілька одразу",
+      e_photo_stale: "Фото вже змінились — відкрийте вакансію ще раз", e_too_big: "Фото разом завеликі — додайте частину, надішліть, потім решту",
+      e_title: "Напишіть посаду — від 2 до 80 знаків", e_co: "Напишіть назву фірми", e_cat: "Оберіть категорію", e_city: "Вкажіть місто",
+      e_photo_read: "Не вдалося відкрити фото — оберіть інше", e_bad_sex: "Оберіть, кого шукаєте",
+      f_sex: "Кого шукаєте", sex_warn: "⚠️ У Польщі обирати людей за статтю можна, лише якщо цього справді вимагає сама робота. Інакше людина може піти до суду.",
+      publish: "📤 Надіслати на перевірку", save: "📤 Надіслати на перевірку", saving: "Надсилаю…", preview: "👁 Як побачать люди",
+      leave_q: "Вийти без надсилання? Зміни пропадуть.", e_limit: "Більше вакансій додати не можна", e_no_firm: "Спершу зареєструйте фірму",
+      e_bad_vacancy: "Вакансію не знайдено — відкрийте кабінет ще раз",
+    },
+    pl: {
+      f_new: "Nowa oferta", f_new_sub: "Wypełnij — sprawdzimy i opublikujemy, zwykle w ciągu dnia.",
+      f_edit: "Zmień ofertę", f_edit_sub: "Zmiany trafią do weryfikacji. Do tego czasu ludzie widzą poprzednią wersję.",
+      ph_add: "📷 Dodaj zdjęcia", ph_change: "📷 Zmień zdjęcie", ph_rm: "Usuń zdjęcie", ph_full: "📷 Już 5 zdjęć — to maksimum",
+      ph_main: "Ustaw jako główne", ph_main_s: "Główne", ph_max: "Maksymalnie 5 zdjęć — dodano {n}",
+      ph_hint2: "Pierwsze zdjęcie jest główne, widać je na karcie. Resztę ludzie przeglądają w „Szczegóły”. Możesz wybrać kilka naraz",
+      ph_hint: "Dodaj 1–5 prawdziwych zdjęć miejsca pracy — wtedy ludzie chętniej się zgłaszają. Bez zdjęć będzie obrazek kategorii.",
+      e_too_many_photos: "Maksymalnie 5 zdjęć", e_photo_stale: "Zdjęcia już się zmieniły — otwórz ofertę jeszcze raz", e_too_big: "Zdjęcia razem są za duże — dodaj część, wyślij, potem resztę",
+      f_title: "Stanowisko", f_co: "Firma (widoczna dla ludzi)", f_cat: "Kategoria", f_city: "Miasto", f_addr: "Adres (widoczny dla ludzi)", f_pay: "Wynagrodzenie", f_sch: "Grafik",
+      f_contract: "Umowa", f_polish: "Język polski", f_housing: "Zakwaterowanie", f_desc: "O pracy",
+      f_duties: "Obowiązki", f_offers: "Oferujemy", f_requirements: "Wymagania", lines_hint: "Każdy punkt w nowej linii (do 8 punktów)",
+      ph_title: "Np.: Myjący samochody, bez doświadczenia", ph_co: "Np.: Myjnia Blask", ph_city: "Wpisz miasto", ph_addr: "Np.: ul. Puławska 10, Warszawa",
+      ph_pay: "28–32 zł/h", ph_sch: "2/2, 8:00–20:00", ph_desc: "Krótko: jaka to praca i dla kogo",
+      ph_duties: "Mycie samochodów\nObsługa klientów", ph_offers: "Szkolenie na start\nWypłata co tydzień", ph_requirements: "Od 18 lat\nSumienność",
+      f_age: "Od jakiego wieku", age_18: "Tylko 18+", age_16: "Od 16 lat", f_sex: "Kogo szukasz", sex_all: "Wszystkich", sex_f: "👩 Tylko kobiety", sex_m: "👨 Tylko mężczyzn",
+      sex_warn: "⚠️ W Polsce wybór kandydatów według płci jest dozwolony tylko wtedy, gdy naprawdę wymaga tego sama praca. Inaczej grozi to sprawą w sądzie.", e_bad_sex: "Wybierz, kogo szukasz",
+      pl_none: "Niewymagany", pl_basic: "Podstawowy", pl_fluent: "Biegły", h_yes: "🏠 Jest", h_no: "Brak", opt_hint: "Naciśnij jeszcze raz, aby odznaczyć",
+      preview: "👁 Jak zobaczą ludzie", publish: "📤 Wyślij do weryfikacji", save: "📤 Wyślij do weryfikacji", saving: "Wysyłam…",
+      leave_q: "Wyjść bez wysyłania? Zmiany przepadną.",
+      pv_h: "Tak ludzie widzą kartę", pv_more: "A tak — po „Szczegóły”", pv_close: "Zamknij podgląd", pv_title: "Stanowisko",
+      e_title: "Wpisz stanowisko — od 2 do 80 znaków", e_co: "Wpisz nazwę firmy", e_cat: "Wybierz kategorię", e_city: "Podaj miasto",
+      e_desc: "Za długo — do 600 znaków", e_lines: "Do 8 punktów, każdy do 120 znaków", e_photo_read: "Nie udało się otworzyć zdjęcia — wybierz inne",
+      e_limit: "Nie można dodać więcej ofert", e_no_firm: "Najpierw zarejestruj firmę", e_bad_vacancy: "Nie znaleziono oferty — otwórz panel jeszcze raz",
+    },
+  };
+  let B = BT.uk;
+  function bizTexts() { B = BT[L === "pl" ? "pl" : "uk"]; Object.assign(A, AF[L === "pl" ? "pl" : "uk"]); }
+  const bLive = (v) => v.approved || v.review === "pending"; // рахуються в ліміт
+  async function bizBoot() {
+    if (!introOn) viewLoading();
+    try {
+      const j = await api("biz_me");
+      S.firm = j.firm;
+      S.bvacs = j.vacancies || [];
+      setLang(j.lang === "pl" ? "pl" : "uk");
+      bizTexts();
+      if (S.firm) bizHome(); else viewBizReg(false);
+      if (introOn) { await introPlayed; introHide(); }
+    } catch (e) {
+      introHide();
+      viewError(e);
+    }
+  }
+  function bState(v) {
+    if (!v.approved) return v.review === "rejected" ? B.st_rej : B.st_pending;
+    let s = v.is_active ? B.st_live : B.st_hidden;
+    if (v.draft && v.review === "pending") s += " · " + B.st_draft;
+    if (v.draft && v.review === "rejected") s += " · " + B.st_draft_rej;
+    return s;
+  }
+  function bItem(v) {
+    const note = v.review === "rejected" && v.note ? `<div class="n bnote">${B.why}${esc(v.note)}</div>` : "";
+    const sw = v.approved ? `<button class="sw${v.is_active ? " on" : ""}" role="switch" aria-checked="${v.is_active}" aria-label="${B.show_aria}" data-act="bTgl" data-id="${v.id}"></button>` : "";
+    const nums = B.nums.replace("{v}", v.views || 0).replace("{l}", v.likes || 0).replace("{t}", v.taken || 0);
+    return `<div class="vi${!v.approved || v.is_active ? "" : " off"}" data-act="bEdit" data-id="${v.id}">${vacThumb(v)}
+      <div class="t"><b>${esc(v.title)}</b><span>${esc(bState(v))}</span><div class="n">${v.approved ? nums : esc(v.city)}</div>${note}</div>${sw}</div>`;
+  }
+  function bizHome() {
+    if (S.vform) { S.vform = null; closingConfirm(false); }
+    const f = S.firm, vs = S.bvacs || [], sum = (k) => vs.reduce((a, v) => a + (Number(v[k]) || 0), 0);
+    screen(`<div class="scr"><div class="body"><div class="pad">
+      <div class="ahead"><div class="h2">🏢 ${esc(f.name)}</div><button class="pill" data-act="bNew">${B.new_s}</button></div>
+      <p class="sub">${B.home_sub}</p>
+      <div class="stats"><div class="stat"><b>${vs.filter((v) => v.approved && v.is_active).length}</b><span>${B.s_live}</span></div>
+        <div class="stat"><b>${sum("views")}</b><span>${B.s_views}</span></div><div class="stat"><b>${sum("likes")}</b><span>${B.s_likes}</span></div></div>` +
+      (vs.length ? vs.map(bItem).join("")
+        : `<div class="empty inl">${coinSvg("")}<h3>${B.empty_h}</h3><p>${B.empty_p}</p><button class="btn" data-act="bNew">${B.new}</button></div>`) +
+      `<button class="btn2 bset" data-act="bProfile">${B.settings}</button></div></div></div>`);
+  }
+  const bVac = (id) => (S.bvacs || []).find((x) => x.id === Number(id));
+  ACT.bNew = () => {
+    const f = S.firm;
+    if (!f) return;
+    if ((S.bvacs || []).filter(bLive).length >= f.limit) { toast(B.limit.replace("{n}", f.limit), true, 5000); return; }
+    viewVacForm(null, { company: f.name });
+  };
+  ACT.bEdit = (el) => { const v = bVac(el.dataset.id); if (v) viewVacForm(v); };
+  ACT.bTgl = async (el) => {
+    const v = bVac(el.dataset.id);
+    if (!v || el.dataset.busy) return;
+    el.dataset.busy = "1";
+    const to = !v.is_active;
+    el.classList.toggle("on", to);
+    try {
+      await api("biz_vacancy_toggle", { id: v.id, active: to });
+      v.is_active = to;
+      toast(to ? B.t_shown : B.t_hidden);
+    } catch (e) {
+      aErrToast(e);
+    }
+    const row = $(`.vi[data-id="${v.id}"]`);
+    if (row) row.outerHTML = bItem(v);
+  };
+  ACT.bProfile = () => viewBizReg(true);
+  function viewBizReg(edit, keep) {
+    const f = keep || S.firm || {};
+    S.blang = S.blang || f.lang || L;
+    const inp = (id, label, max, val, ph, type = "text") =>
+      `<div class="fld" id="f_${id}"><label class="l" for="${id}">${label} *</label><input id="${id}" type="${type}" maxlength="${max}" value="${esc(val || "")}" placeholder="${esc(ph)}"><div class="err"></div></div>`;
+    screen(`<div class="scr"><div class="body"><div class="pad">
+      <div class="h2">${edit ? B.set_h : "🏢 " + B.reg_h}</div><p class="sub">${edit ? B.set_sub : B.reg_sub}</p>
+      ${inp("bName", B.f_firm, 80, f.name, B.ph_firm)}${inp("bContact", B.f_contact, 60, f.contact, B.ph_contact)}${inp("bPhone", B.f_phone, 30, f.phone, "+48 600 000 000", "tel")}
+      <div class="fld"><span class="l">${B.f_lang}</span><div class="chips">` +
+      ["uk", "pl"].map((l) => `<button type="button" class="chip${S.blang === l ? " on" : ""}" data-act="bLang" data-v="${l}">${B["lang_" + l]}</button>`).join("") + `</div></div>
+      ${edit ? "" : `<p class="hint">${B.rules}</p>`}
+    </div></div><div class="foot"><button class="btn" data-act="bReg" data-edit="${edit ? 1 : ""}">${edit ? B.save_btn : B.reg_btn}</button></div></div>`, edit ? bizHome : null);
+  }
+  const bVals = () => ({ name: one1($("#bName").value), contact: one1($("#bContact").value), phone: one1($("#bPhone").value) });
+  ACT.bLang = (el) => { // мова кабінету змінюється одразу, введене зберігається
+    S.blang = el.dataset.v;
+    const keep = bVals(), edit = !!$("[data-act=bReg]").dataset.edit;
+    setLang(S.blang);
+    bizTexts();
+    viewBizReg(edit, keep);
+  };
+  ACT.bReg = async (btn) => {
+    if (S.busy) return;
+    const d = bVals(), edit = !!btn.dataset.edit, errs = [];
+    if (d.name.length < 2 || d.name.length > 80) errs.push(["f_bName", B.e_bad_firm]);
+    if (d.contact.length < 2 || d.contact.length > 60) errs.push(["f_bContact", B.e_bad_contact]);
+    if (!/^\+?[\d\s()-]{6,30}$/.test(d.phone) || d.phone.replace(/\D/g, "").length < 6) errs.push(["f_bPhone", B.e_bad_phone]);
+    if (errs.length) { errs.forEach(([id, m]) => setErr(id, m)); scrollToErr(errs[0][0]); haptic("err"); return; }
+    S.busy = true;
+    btn.disabled = true;
+    try {
+      const j = await api("biz_profile", { ...d, lang: S.blang || L });
+      S.firm = j.firm;
+      S.busy = false;
+      haptic("like");
+      if (edit) toast(B.t_saved);
+      bizHome();
+      return;
+    } catch (e) {
+      const F = { bad_firm: ["f_bName", B.e_bad_firm], bad_contact: ["f_bContact", B.e_bad_contact], bad_phone: ["f_bPhone", B.e_bad_phone] };
+      if (F[e.code]) { setErr(...F[e.code]); scrollToErr(F[e.code][0]); haptic("err"); } else aErrToast(e);
+    }
+    S.busy = false;
+    btn.disabled = false;
+  };
 
   // ── Відгуки ──
   async function renderAdmResp() {
