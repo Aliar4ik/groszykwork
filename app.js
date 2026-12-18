@@ -1663,6 +1663,7 @@
     shown: "показується", hidden: "сховано", show_aria: "Показувати людям",
     vac_empty_h: "Ще немає вакансій", vac_empty_p: "Додай першу — люди одразу побачать її, коли гортатимуть",
     t_shown: "👁 Вакансію знову видно людям", t_hidden: "🙈 Вакансію сховано — люди її не бачать",
+    del: "🗑 Видалити назавжди", del_q: "Видалити «{t}» назавжди?\n\nЗникне разом з нею: ❤️ — {l}, питань — {q}, фото. Повернути не можна.", t_deleted: "🗑 Вакансію видалено",
     f_new: "Нова вакансія", f_new_sub: "Заповни й опублікуй — люди одразу побачать", f_edit: "Редагувати вакансію", f_edit_sub: "Зміни, що треба, і збережи",
     ph_add: "📷 Додати фото", ph_change: "📷 Змінити фото", ph_rm: "Прибрати фото", ph_full: "📷 Уже 5 фото — це максимум",
     ph_main: "Зробити головним", ph_main_s: "Головне", ph_max: "Максимум 5 фото — додано {n}",
@@ -1847,6 +1848,7 @@
       <div class="fld" id="vfDesc"><label class="l" for="vDesc">${A.f_desc}</label><textarea id="vDesc" maxlength="600" placeholder="${A.ph_desc}">${esc(e.description)}</textarea><div class="err"></div></div>
       ${["duties", "offers", "requirements"].map((k) => `<div class="fld" id="vf_${k}"><label class="l" for="v_${k}">${A["f_" + k]}</label>` +
         `<textarea id="v_${k}" placeholder="${esc(A["ph_" + k])}">${esc((e[k] || []).join("\n"))}</textarea><div class="hint">${A.lines_hint}</div><div class="err"></div></div>`).join("")}
+      ${v && !BIZ ? `<button type="button" class="btn2 bdel" data-act="vDel">${A.del}</button>` : ""}
     </div></div>
     <div class="foot two-btn"><button class="btn2" data-act="vPrev">${A.preview}</button><button class="btn" id="vSave" data-act="vSave">${v ? A.save : A.publish}</button></div></div>`, vfBack);
     upPaint();
@@ -1971,6 +1973,30 @@
     btn.disabled = false;
     btn.textContent = f.id ? A.save : A.publish;
   };
+  // «🗑 Видалити назавжди» (лише адмін): перепитуємо один раз
+  ACT.vDel = async (btn) => {
+    const f = S.vform, v = f && vacById(f.id);
+    if (!f || !f.id || S.busy) return;
+    const q = A.del_q.replace("{t}", v ? v.title : "#" + f.id).replace("{l}", v ? v.likes : 0).replace("{q}", v ? v.questions : 0);
+    if (!(await confirmBox(q))) return;
+    S.busy = true;
+    btn.disabled = true;
+    try {
+      await api("adm_vacancy_delete", { id: f.id });
+      S.vacs = (S.vacs || []).filter((x) => x.id !== f.id);
+      S.vform = null;
+      closingConfirm(false);
+      S.busy = false;
+      toast(A.t_deleted);
+      haptic("tap");
+      showMain("adm-vac");
+      return;
+    } catch (e) {
+      aErrToast(e);
+    }
+    S.busy = false;
+    btn.disabled = false;
+  };
   // «👁 Зразок» — картка й деталі так, як побачать люди
   ACT.vPrev = () => {
     const f = S.vform;
@@ -1999,12 +2025,25 @@
       rules: "Реєструючись, ви погоджуєтесь: публікуємо лише справжню й легальну роботу, без оплати від кандидатів; назва й адреса — справжні. Анкети людей — лише для найму, нікому їх не передавайте.",
       reg_btn: "Готово, далі", save_btn: "Зберегти",
       e_bad_firm: "Напишіть назву фірми (2–80 знаків)", e_bad_contact: "Напишіть ваше ім'я (2–60 знаків)", e_bad_phone: "Перевірте номер телефону",
-      home_sub: "Анкети людей, які поставлять ❤️ вашим вакансіям, приходять у чат з ботом.",
-      new: "➕ Нова вакансія", new_s: "+ Нова", s_live: "у людей", s_views: "побачили", s_likes: "❤ отримали",
+      home_sub: "Хто поставить ❤️ вашій вакансії й дозволить показати анкету, з'явиться тут (натисніть на ❤) і в чаті з ботом.",
+      new: "➕ Нова вакансія", new_s: "+ Нова",
+      s_live: ["вакансія зараз видна людям", "вакансії зараз видно людям", "вакансій зараз видно людям"],
+      s_views: ["людина побачила", "людини побачили", "людей побачили"],
+      s_likes: ["людина поставила ❤", "людини поставили ❤", "людей поставили ❤"],
+      pp_h: "Хто поставив ❤", pp_sub: "Ці люди дозволили показати вам свою анкету. Натисніть на людину, щоб відкрити.",
+      pp_hidden: ["Ще {n} людина поставила ❤, але поки не дозволила показати анкету", "Ще {n} людини поставили ❤, але поки не дозволили показати анкету", "Ще {n} людей поставили ❤, але поки не дозволили показати анкету"],
+      pp_none_h: "Поки нікого", pp_none_p: "Щойно хтось поставить ❤ і дозволить показати анкету, він з'явиться тут",
+      st_new: "🆕 Нова людина", st_taken: "✋ Ви взяли", st_work: "✅ Вийшов на роботу", st_no: "❌ Не підійшов",
+      lives: "Живе", langs: "Мови", wants: "Шукає", write_lang: "Мова спілкування", minor: "⚠️ Ще немає 18 років",
+      p_hint: "Телефон і нік з'являться, коли натиснете «✋ Беру».", nophone: "Телефону немає", nonick: "Ніка в Telegram немає",
+      b_take: "✋ Беру", b_no: "❌ Не підійшов", b_work: "✅ Вийшов на роботу", b_call: "📞", b_write: "✉️ Написати",
+      taken_at: "✋ Ви взяли анкету {d}", work_at: "✅ Перший день: {d}", no_at: "❌ Не підійшов ({d})",
+      ask_day: "Коли перший робочий день?", ask_no: "Чому не склалось?", r_noans: "Не відповідає", r_fit: "Не підходить", r_self: "Сам відмовився",
+      d_today: "Сьогодні", d_tomorrow: "Завтра", d_yesterday: "Вчора", t_taken: "✋ Записали. Тепер видно телефон і нік",
       empty_h: "Ще немає вакансій", empty_p: "Додайте першу — ми перевіримо її й опублікуємо (зазвичай за день)",
       st_pending: "⏳ На перевірці", st_live: "✅ Опубліковано", st_hidden: "🙈 Сховано", st_rej: "❌ Не опубліковано",
       st_draft: "⏳ зміни на перевірці", st_draft_rej: "❌ зміни не прийнято", why: "Причина: ",
-      nums: "👀 {v} побачили · ❤ {l} · ✋ {t} взяли", show_aria: "Показувати людям", settings: "⚙️ Дані фірми",
+      nums: "👀 {v} побачили · ❤ {l} поставили · ✋ {t} ви взяли", show_aria: "Показувати людям", settings: "⚙️ Дані фірми",
       limit: "Це максимум — {n} вакансій. Якщо треба більше, напишіть нам у чат з ботом.",
       t_sent: "📤 Надіслано на перевірку! Напишемо в чат, щойно опублікуємо", t_shown: "👁 Вакансію знову видно людям", t_hidden: "🙈 Вакансію сховано — люди її не бачать",
       t_saved: "✅ Збережено", lang_uk: "Українська", lang_pl: "Polski",
@@ -2017,12 +2056,25 @@
       rules: "Rejestrując się, zgadzasz się: publikujemy tylko prawdziwą i legalną pracę, bez opłat od kandydatów; nazwa i adres są prawdziwe. Profile kandydatów służą tylko do zatrudnienia — nie przekazuj ich nikomu.",
       reg_btn: "Gotowe, dalej", save_btn: "Zapisz",
       e_bad_firm: "Wpisz nazwę firmy (2–80 znaków)", e_bad_contact: "Wpisz swoje imię (2–60 znaków)", e_bad_phone: "Sprawdź numer telefonu",
-      home_sub: "Profile osób, które dadzą ❤️ Twoim ofertom, przychodzą na czat z botem.",
-      new: "➕ Nowa oferta", new_s: "+ Nowa", s_live: "aktywne", s_views: "zobaczyło", s_likes: "❤ otrzymane",
+      home_sub: "Kto da ❤️ Twojej ofercie i zgodzi się pokazać profil, pojawi się tutaj (kliknij ❤) i na czacie z botem.",
+      new: "➕ Nowa oferta", new_s: "+ Nowa",
+      s_live: ["oferta widoczna teraz", "oferty widoczne teraz", "ofert widocznych teraz"],
+      s_views: ["osoba zobaczyła", "osoby zobaczyły", "osób zobaczyło"],
+      s_likes: ["osoba dała ❤", "osoby dały ❤", "osób dało ❤"],
+      pp_h: "Kto dał ❤", pp_sub: "Te osoby zgodziły się pokazać Ci swój profil. Kliknij osobę, aby otworzyć.",
+      pp_hidden: ["Jeszcze {n} osoba dała ❤, ale na razie nie zgodziła się pokazać profilu", "Jeszcze {n} osoby dały ❤, ale na razie nie zgodziły się pokazać profilu", "Jeszcze {n} osób dało ❤, ale na razie nie zgodziło się pokazać profilu"],
+      pp_none_h: "Na razie nikogo", pp_none_p: "Gdy ktoś da ❤ i zgodzi się pokazać profil, pojawi się tutaj",
+      st_new: "🆕 Nowa osoba", st_taken: "✋ Wzięte", st_work: "✅ Zaczął pracę", st_no: "❌ Nie pasuje",
+      lives: "Mieszka", langs: "Języki", wants: "Szuka", write_lang: "Język kontaktu", minor: "⚠️ Osoba nie ma jeszcze 18 lat",
+      p_hint: "Telefon i nick zobaczysz po kliknięciu „✋ Biorę”.", nophone: "Brak telefonu", nonick: "Brak nicku w Telegramie",
+      b_take: "✋ Biorę", b_no: "❌ Nie pasuje", b_work: "✅ Zaczął pracę", b_call: "📞", b_write: "✉️ Napisz",
+      taken_at: "✋ Profil wzięty {d}", work_at: "✅ Pierwszy dzień: {d}", no_at: "❌ Nie pasuje ({d})",
+      ask_day: "Kiedy pierwszy dzień pracy?", ask_no: "Dlaczego się nie udało?", r_noans: "Nie odpowiada", r_fit: "Nie pasuje", r_self: "Osoba zrezygnowała",
+      d_today: "Dziś", d_tomorrow: "Jutro", d_yesterday: "Wczoraj", t_taken: "✋ Zapisane. Teraz widać telefon i nick",
       empty_h: "Nie ma jeszcze ofert", empty_p: "Dodaj pierwszą — sprawdzimy ją i opublikujemy (zwykle w ciągu dnia)",
       st_pending: "⏳ W weryfikacji", st_live: "✅ Opublikowana", st_hidden: "🙈 Ukryta", st_rej: "❌ Nieopublikowana",
       st_draft: "⏳ zmiany w weryfikacji", st_draft_rej: "❌ zmiany nieprzyjęte", why: "Powód: ",
-      nums: "👀 {v} zobaczyło · ❤ {l} · ✋ {t} wziętych", show_aria: "Pokazuj ludziom", settings: "⚙️ Dane firmy",
+      nums: "👀 {v} zobaczyło · ❤ {l} dało · ✋ {t} wziętych", show_aria: "Pokazuj ludziom", settings: "⚙️ Dane firmy",
       limit: "To maksimum — {n} ofert. Jeśli potrzebujesz więcej, napisz do nas na czacie z botem.",
       t_sent: "📤 Wysłano do weryfikacji! Napiszemy na czacie, gdy opublikujemy", t_shown: "👁 Oferta znów jest widoczna", t_hidden: "🙈 Oferta ukryta — ludzie jej nie widzą",
       t_saved: "✅ Zapisano", lang_uk: "Українська", lang_pl: "Polski",
@@ -2044,6 +2096,7 @@
       publish: "📤 Надіслати на перевірку", save: "📤 Надіслати на перевірку", saving: "Надсилаю…", preview: "👁 Як побачать люди",
       leave_q: "Вийти без надсилання? Зміни пропадуть.", e_limit: "Більше вакансій додати не можна", e_no_firm: "Спершу зареєструйте фірму",
       e_bad_vacancy: "Вакансію не знайдено — відкрийте кабінет ще раз",
+      e_gone: "Цю анкету вже веде GroszykWork", e_off: "Людина зараз недоступна",
     },
     pl: {
       f_new: "Nowa oferta", f_new_sub: "Wypełnij — sprawdzimy i opublikujemy, zwykle w ciągu dnia.",
@@ -2068,6 +2121,7 @@
       e_title: "Wpisz stanowisko — od 2 do 80 znaków", e_co: "Wpisz nazwę firmy", e_cat: "Wybierz kategorię", e_city: "Podaj miasto",
       e_desc: "Za długo — do 600 znaków", e_lines: "Do 8 punktów, każdy do 120 znaków", e_photo_read: "Nie udało się otworzyć zdjęcia — wybierz inne",
       e_limit: "Nie można dodać więcej ofert", e_no_firm: "Najpierw zarejestruj firmę", e_bad_vacancy: "Nie znaleziono oferty — otwórz panel jeszcze raz",
+      e_gone: "Tym profilem zajmuje się już GroszykWork", e_off: "Osoba jest teraz niedostępna",
     },
   };
   let B = BT.uk;
@@ -2105,16 +2159,126 @@
   function bizHome() {
     if (S.vform) { S.vform = null; closingConfirm(false); }
     const f = S.firm, vs = S.bvacs || [], sum = (k) => vs.reduce((a, v) => a + (Number(v[k]) || 0), 0);
+    const live = vs.filter((v) => v.approved && v.is_active).length, views = sum("views"), likes = sum("likes");
+    // ❤ відкриває список, лише коли в ньому хтось є (люди, які дозволили показати анкету)
+    const likeTile = sum("shared")
+      ? `<button class="stat go" data-act="bPeople"><b>${likes}</b><span>${plForm(likes, B.s_likes)} ›</span></button>`
+      : `<div class="stat"><b>${likes}</b><span>${plForm(likes, B.s_likes)}</span></div>`;
     screen(`<div class="scr"><div class="body"><div class="pad">
       <div class="ahead"><div class="h2">🏢 ${esc(f.name)}</div><button class="pill" data-act="bNew">${B.new_s}</button></div>
       <p class="sub">${B.home_sub}</p>
-      <div class="stats"><div class="stat"><b>${vs.filter((v) => v.approved && v.is_active).length}</b><span>${B.s_live}</span></div>
-        <div class="stat"><b>${sum("views")}</b><span>${B.s_views}</span></div><div class="stat"><b>${sum("likes")}</b><span>${B.s_likes}</span></div></div>` +
+      <div class="stats"><div class="stat"><b>${live}</b><span>${plForm(live, B.s_live)}</span></div>
+        <div class="stat"><b>${views}</b><span>${plForm(views, B.s_views)}</span></div>${likeTile}</div>` +
       (vs.length ? vs.map(bItem).join("")
         : `<div class="empty inl">${coinSvg("")}<h3>${B.empty_h}</h3><p>${B.empty_p}</p><button class="btn" data-act="bNew">${B.new}</button></div>`) +
       `<button class="btn2 bset" data-act="bProfile">${B.settings}</button></div></div></div>`);
   }
   const bVac = (id) => (S.bvacs || []).find((x) => x.id === Number(id));
+  // Число + слово в потрібній формі: [1, 2–4, 5+] (українська й польська)
+  function plForm(n, forms) {
+    const a = Math.abs(Number(n) || 0) % 100, b = a % 10, few = b >= 2 && b <= 4 && (a < 12 || a > 14);
+    return forms[(L === "pl" ? Number(n) === 1 : b === 1 && a !== 11) ? 0 : few ? 1 : 2];
+  }
+
+  // ── ❤ Хто поставив (кабінет фірми): люди, які дозволили показати анкету ──
+  const bDate = (iso) => { const d = new Date(/^\d{4}-\d{2}-\d{2}$/.test(iso) ? iso + "T12:00:00" : iso); return isFinite(d) ? d.toLocaleDateString(L === "pl" ? "pl-PL" : "uk-UA", { day: "numeric", month: "long" }) : ""; };
+  function bpItem(p, i) {
+    return `<div class="cand bp" data-act="bPerson" data-i="${i}"><div class="ctop"><div class="ava">${avaInner(p.photo)}</div>
+      <div><b>${esc(p.name)}${p.age ? ", " + esc(p.age) : ""}</b><span>${esc(B["st_" + p.status] || "")}</span><span>❤ ${esc(p.vacancy)}</span></div></div></div>`;
+  }
+  function drawBizPeople() {
+    const ps = S.bpeople || [], h = S.bhidden || 0;
+    screen(`<div class="scr"><div class="body"><div class="pad"><div class="h2">${B.pp_h}</div>` +
+      (ps.length ? `<p class="sub">${B.pp_sub}</p>` + ps.map(bpItem).join("") : `<div class="empty inl">${coinSvg("")}<h3>${B.pp_none_h}</h3><p>${B.pp_none_p}</p></div>`) +
+      (h ? `<p class="hint">${esc(plForm(h, B.pp_hidden).replace("{n}", h))}</p>` : "") + `</div></div></div>`, bizHome);
+  }
+  async function viewBizPeople() {
+    screen(`<div class="scr"><div class="body"><div class="pad"><div class="h2">${B.pp_h}</div><div class="ldr">${waitCoin()}</div></div></div></div>`, bizHome);
+    try {
+      const j = await api("biz_people");
+      S.bpeople = j.people || [];
+      S.bhidden = j.hidden || 0;
+      drawBizPeople();
+    } catch (e) {
+      screen(`<div class="scr"><div class="body"><div class="pad"><div class="h2">${B.pp_h}</div><div class="empty inl">${coinSvg("")}<h3>${t("err_h")}</h3><p>${esc(aErrText(e))}</p>` +
+        `<button class="btn" data-act="bPeople">${t("retry")}</button></div></div></div></div>`, bizHome);
+    }
+  }
+  function drawBizPerson(p) {
+    const tel = p.phone ? String(p.phone).replace(/[^\d+]/g, "") : "";
+    const nick = p.username && /^[A-Za-z0-9_]{3,32}$/.test(p.username) ? p.username : "";
+    const st = p.started_on ? B.work_at.replace("{d}", bDate(p.started_on)) : p.no_at ? B.no_at.replace("{d}", bDate(p.no_at)) : p.taken_at ? B.taken_at.replace("{d}", bDate(p.taken_at)) : "";
+    const langs = (p.languages || []).map((k) => (SPOKEN_LABEL[L] || SPOKEN_LABEL.uk)[k] || k).join(", ");
+    const cats = (p.categories || []).map((k) => (CAT_LABEL[L] || CAT_LABEL.uk)[k] || k).join(", ");
+    const contact = p.taken_at
+      ? `<div class="cbtns">${tel ? `<a class="mini" href="tel:${esc(tel)}">${B.b_call} ${esc(p.phone)}</a>` : `<span class="mini ghost off">${B.nophone}</span>`}` +
+        (nick ? `<button class="mini ghost" data-act="write" data-u="${esc(nick)}">${B.b_write} @${esc(nick)}</button>` : `<span class="mini ghost off">${B.nonick}</span>`) + `</div>`
+      : `<p class="hint">${B.p_hint}</p>`;
+    let btns = "";
+    if (!p.started_on) {
+      const no = p.no_at ? "" : `<button class="btn2" data-act="bNo">${B.b_no}</button>`;
+      btns = no + (p.taken_at ? `<button class="btn" data-act="bWork">${B.b_work}</button>` : `<button class="btn" data-act="bTake">${B.b_take}</button>`);
+    }
+    screen(`<div class="scr"><div class="body">${p.photo ? `<img class="big" src="${esc(p.photo)}" alt="">` : ""}<div class="pad">
+      <div class="h2">${esc(p.name)}${p.age ? ", " + esc(p.age) : ""}</div>
+      ${Number(p.age) < 18 ? `<div class="hint warnh">${B.minor}</div>` : ""}
+      <p class="sub">❤ ${esc(p.vacancy)}</p>
+      <p class="sub">📍 ${B.lives}: ${esc(p.city)}<br>🗣 ${B.langs}: ${esc(langs)}<br>🔎 ${B.wants}: ${esc(cats)}<br>🌐 ${B.write_lang}: ${esc((SPOKEN_LABEL[L] || SPOKEN_LABEL.uk)[p.write_lang] || String(p.write_lang || "").toUpperCase())}</p>
+      ${p.about ? `<div class="about me">📝 ${esc(p.about)}</div>` : ""}
+      ${st ? `<p class="bst"><b>${esc(st)}</b></p>` : ""}${contact}
+    </div></div>${btns ? `<div class="foot${p.no_at ? "" : " two-btn"}">${btns}</div>` : ""}</div>`, drawBizPeople);
+  }
+  ACT.bPeople = () => viewBizPeople();
+  ACT.bPerson = async (el) => {
+    const p = (S.bpeople || [])[Number(el.dataset.i)];
+    if (!p || S.busy) return;
+    S.busy = true;
+    try {
+      const j = await api("biz_person", { cid: p.cid, vid: p.vid });
+      S.bp = j.person;
+      S.busy = false;
+      drawBizPerson(S.bp);
+      return;
+    } catch (e) {
+      aErrToast(e);
+    }
+    S.busy = false;
+  };
+  async function bAct(act, extra) {
+    const p = S.bp;
+    if (!p || S.busy) return;
+    S.busy = true;
+    try {
+      const j = await api("biz_person_act", { cid: p.cid, vid: p.vid, act, ...extra });
+      S.bp = j.person;
+      const it = (S.bpeople || []).find((x) => x.cid === p.cid && x.vid === p.vid);
+      if (it) it.status = j.person.status;
+      toast(act === "take" ? B.t_taken : B.t_saved);
+      haptic(act === "no" ? "tap" : "like");
+      S.busy = false;
+      drawBizPerson(S.bp);
+      return;
+    } catch (e) {
+      aErrToast(e);
+      if (e.code === "gone" || e.code === "off") { S.busy = false; viewBizPeople(); return; }
+    }
+    S.busy = false;
+  }
+  ACT.bTake = () => bAct("take");
+  ACT.bWork = () => {
+    const key = (d) => `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`;
+    const days = [1, 0, -1, -2, -3, -4, -5, -6].map((n) => {
+      const d = new Date();
+      d.setDate(d.getDate() + n);
+      const word = n === 1 ? B.d_tomorrow : n === 0 ? B.d_today : n === -1 ? B.d_yesterday : d.toLocaleDateString(L === "pl" ? "pl-PL" : "uk-UA", { weekday: "long" });
+      return `<button class="opt${n === 0 ? " on" : ""}" data-act="bWorkGo" data-d="${key(d)}">${esc(word)}, ${esc(bDate(key(d)))}</button>`;
+    });
+    openSheet(`<h3>${B.ask_day}</h3><div class="opts">${days.join("")}</div>`);
+  };
+  ACT.bWorkGo = (el) => { closeSheet(); bAct("work", { day: el.dataset.d }); };
+  ACT.bNo = () => openSheet(`<h3>${B.ask_no}</h3><div class="opts">` +
+    ["noans", "fit", "self"].map((r) => `<button class="opt" data-act="bNoGo" data-r="${r}">${B["r_" + r]}</button>`).join("") + `</div>`);
+  ACT.bNoGo = (el) => { closeSheet(); bAct("no", { reason: el.dataset.r }); };
   ACT.bNew = () => {
     const f = S.firm;
     if (!f) return;

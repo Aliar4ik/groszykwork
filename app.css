@@ -545,3 +545,9 @@ svg.in-l{display:block}
 /* Кабінет фірми (@GroszykBizBot) */
 .vi .bnote{color:#FFB4A8;margin-top:3px;white-space:normal}
 .bset{width:100%;margin-top:16px}
+/* Кабінет фірми: ❤ відкриває список; анкета людини; «🗑» в адмінці */
+.stat.go{border-color:rgba(232,166,0,.6);cursor:pointer}
+.stat.go span{color:var(--ink)}
+.cand.bp{cursor:pointer}
+.bst{margin:12px 0 6px}
+.bdel{width:100%;margin-top:22px;color:#FF9C9C;border-color:rgba(255,122,122,.45)}
