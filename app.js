@@ -2040,7 +2040,7 @@
       taken_at: "✋ Ви взяли анкету {d}", work_at: "✅ Перший день: {d}", no_at: "❌ Не підійшов ({d})",
       ask_day: "Коли перший робочий день?", ask_no: "Чому не склалось?", r_noans: "Не відповідає", r_fit: "Не підходить", r_self: "Сам відмовився",
       d_today: "Сьогодні", d_tomorrow: "Завтра", d_yesterday: "Вчора", t_taken: "✋ Записали. Тепер видно телефон і нік",
-      empty_h: "Ще немає вакансій", empty_p: "Додайте першу — ми перевіримо її й опублікуємо (зазвичай за день)",
+      empty_h: "Ще немає вакансій", empty_p: "Додайте першу — ми перевіримо її й опублікуємо (зазвичай протягом 6 годин)",
       st_pending: "⏳ На перевірці", st_live: "✅ Опубліковано", st_hidden: "🙈 Сховано", st_rej: "❌ Не опубліковано",
       st_draft: "⏳ зміни на перевірці", st_draft_rej: "❌ зміни не прийнято", why: "Причина: ",
       nums: "👀 {v} побачили · ❤ {l} поставили · ✋ {t} ви взяли", show_aria: "Показувати людям", settings: "⚙️ Дані фірми",
@@ -2071,7 +2071,7 @@
       taken_at: "✋ Profil wzięty {d}", work_at: "✅ Pierwszy dzień: {d}", no_at: "❌ Nie pasuje ({d})",
       ask_day: "Kiedy pierwszy dzień pracy?", ask_no: "Dlaczego się nie udało?", r_noans: "Nie odpowiada", r_fit: "Nie pasuje", r_self: "Osoba zrezygnowała",
       d_today: "Dziś", d_tomorrow: "Jutro", d_yesterday: "Wczoraj", t_taken: "✋ Zapisane. Teraz widać telefon i nick",
-      empty_h: "Nie ma jeszcze ofert", empty_p: "Dodaj pierwszą — sprawdzimy ją i opublikujemy (zwykle w ciągu dnia)",
+      empty_h: "Nie ma jeszcze ofert", empty_p: "Dodaj pierwszą — sprawdzimy ją i opublikujemy (zwykle w ciągu 6 godzin)",
       st_pending: "⏳ W weryfikacji", st_live: "✅ Opublikowana", st_hidden: "🙈 Ukryta", st_rej: "❌ Nieopublikowana",
       st_draft: "⏳ zmiany w weryfikacji", st_draft_rej: "❌ zmiany nieprzyjęte", why: "Powód: ",
       nums: "👀 {v} zobaczyło · ❤ {l} dało · ✋ {t} wziętych", show_aria: "Pokazuj ludziom", settings: "⚙️ Dane firmy",
@@ -2083,7 +2083,7 @@
   // Форма вакансії для фірми: ті самі поля, що в адміна, але звертаємось на «ви» / польською
   const AF = {
     uk: {
-      f_new: "Нова вакансія", f_new_sub: "Заповніть — ми перевіримо й опублікуємо, зазвичай за день.",
+      f_new: "Нова вакансія", f_new_sub: "Заповніть — ми перевіримо й опублікуємо, зазвичай протягом 6 годин.",
       f_edit: "Змінити вакансію", f_edit_sub: "Зміни підуть на перевірку. Доти люди бачать попередню версію.",
       f_co: "Фірма (видно людям)", f_addr: "Адреса (видно людям)", ph_co: "Напр.: Автомийка «Блиск»", ph_addr: "Напр.: ul. Puławska 10, Warszawa",
       ph_city: "Напишіть місто", lines_hint: "Кожен пункт — з нового рядка (до 8 пунктів)", opt_hint: "Натисніть ще раз, щоб зняти вибір",
@@ -2099,7 +2099,7 @@
       e_gone: "Цю анкету вже веде GroszykWork", e_off: "Людина зараз недоступна",
     },
     pl: {
-      f_new: "Nowa oferta", f_new_sub: "Wypełnij — sprawdzimy i opublikujemy, zwykle w ciągu dnia.",
+      f_new: "Nowa oferta", f_new_sub: "Wypełnij — sprawdzimy i opublikujemy, zwykle w ciągu 6 godzin.",
       f_edit: "Zmień ofertę", f_edit_sub: "Zmiany trafią do weryfikacji. Do tego czasu ludzie widzą poprzednią wersję.",
       ph_add: "📷 Dodaj zdjęcia", ph_change: "📷 Zmień zdjęcie", ph_rm: "Usuń zdjęcie", ph_full: "📷 Już 5 zdjęć — to maksimum",
       ph_main: "Ustaw jako główne", ph_main_s: "Główne", ph_max: "Maksymalnie 5 zdjęć — dodano {n}",
