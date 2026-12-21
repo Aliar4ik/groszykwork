@@ -37,8 +37,8 @@
     uk: {
       loading: "Завантаження…", intro_wait: "Шукаємо для тебе роботу", load_job: "Вантажимо вакансію…", nogram_h: "Відкрий через Telegram", nogram_p: "Це міні-застосунок бота @GroszykWorkBot. Відкрий бота й натисни «Відкрити».", nogram_b: "Перейти до бота",
       err_h: "Не вдалося завантажити", retry: "Спробувати ще",
-      hero_h: "Робота в Польщі без резюме", hero_p: "Гортай вакансії, як анкети. Сподобалась — тисни ❤, і ми з тобою зв'яжемось.",
-      s1b: "Анкета за хвилину", s1s: "Ім'я, вік, місто й фото. Резюме не треба",
+      hero_h: "Знайди роботу в Польщі", hero_p: "Гортай вакансії, як анкети. Сподобалась — тисни ❤, і ми з тобою зв'яжемось.",
+      s1b: "Анкета за 1–2 хвилини", s1s: "Ім'я, вік, місто, фото й кілька слів про себе",
       s2b: "Гортай вакансії", s2s: "Вправо — хочу, вліво — далі. Є питання — пиши одразу",
       s3b: "Ми зв'яжемось", s3s: "Твою анкету побачать, лише коли ти лайкнеш вакансію",
       start: "Погоджуюсь, почати", consent: "Натискаючи, ти погоджуєшся на обробку даних. Анкету можна вимкнути в налаштуваннях.",
@@ -114,8 +114,8 @@
     pl: {
       loading: "Ładowanie…", intro_wait: "Szukamy dla Ciebie pracy", load_job: "Ładujemy ofertę…", nogram_h: "Otwórz przez Telegram", nogram_p: "To mini-aplikacja bota @GroszykWorkBot. Otwórz bota i naciśnij „Otwórz”.", nogram_b: "Przejdź do bota",
       err_h: "Nie udało się załadować", retry: "Spróbuj ponownie",
-      hero_h: "Praca w Polsce bez CV", hero_p: "Przeglądaj oferty jak profile. Podoba się — kliknij ❤, a my się z Tobą skontaktujemy.",
-      s1b: "Profil w minutę", s1s: "Imię, wiek, miasto i zdjęcie. CV nie jest potrzebne",
+      hero_h: "Znajdź pracę w Polsce", hero_p: "Przeglądaj oferty jak profile. Podoba się — kliknij ❤, a my się z Tobą skontaktujemy.",
+      s1b: "Profil w 1–2 minuty", s1s: "Imię, wiek, miasto, zdjęcie i kilka słów o sobie",
       s2b: "Przeglądaj oferty", s2s: "W prawo — chcę, w lewo — dalej. Masz pytanie — pisz od razu",
       s3b: "Skontaktujemy się", s3s: "Twój profil zobaczą dopiero, gdy polubisz ofertę",
       start: "Zgadzam się, zaczynamy", consent: "Klikając, zgadzasz się na przetwarzanie danych. Profil możesz wyłączyć w ustawieniach.",
@@ -191,8 +191,8 @@
     en: {
       loading: "Loading…", intro_wait: "Finding you a job", load_job: "Loading the job…", nogram_h: "Open via Telegram", nogram_p: "This is the mini app of @GroszykWorkBot. Open the bot and tap “Open”.", nogram_b: "Go to the bot",
       err_h: "Couldn't load", retry: "Try again",
-      hero_h: "Jobs in Poland, no CV needed", hero_p: "Swipe jobs like profiles. Like one — tap ❤ and we'll get in touch.",
-      s1b: "Profile in a minute", s1s: "Name, age, city and a photo. No CV needed",
+      hero_h: "Find a job in Poland", hero_p: "Swipe jobs like profiles. Like one — tap ❤ and we'll get in touch.",
+      s1b: "Profile in 1–2 minutes", s1s: "Name, age, city, a photo and a few words about you",
       s2b: "Swipe through jobs", s2s: "Right — I want it, left — next. Got a question — ask right away",
       s3b: "We'll get in touch", s3s: "Your profile is only seen when you like a job",
       start: "I agree, let's start", consent: "By tapping, you agree to the processing of your data. You can turn your profile off in settings.",
@@ -268,8 +268,8 @@
     ru: {
       loading: "Загрузка…", intro_wait: "Ищем для тебя работу", load_job: "Загружаем вакансию…", nogram_h: "Открой через Telegram", nogram_p: "Это мини-приложение бота @GroszykWorkBot. Открой бота и нажми «Открыть».", nogram_b: "Перейти к боту",
       err_h: "Не удалось загрузить", retry: "Попробовать ещё",
-      hero_h: "Работа в Польше без резюме", hero_p: "Листай вакансии, как анкеты. Понравилась — жми ❤, и мы с тобой свяжемся.",
-      s1b: "Анкета за минуту", s1s: "Имя, возраст, город и фото. Резюме не нужно",
+      hero_h: "Найди работу в Польше", hero_p: "Листай вакансии, как анкеты. Понравилась — жми ❤, и мы с тобой свяжемся.",
+      s1b: "Анкета за 1–2 минуты", s1s: "Имя, возраст, город, фото и пару слов о себе",
       s2b: "Листай вакансии", s2s: "Вправо — хочу, влево — дальше. Есть вопрос — пиши сразу",
       s3b: "Мы свяжемся", s3s: "Твою анкету увидят, только когда ты лайкнешь вакансию",
       start: "Соглашаюсь, начать", consent: "Нажимая, ты соглашаешься на обработку данных. Анкету можно выключить в настройках.",
@@ -437,6 +437,26 @@
     if (!j.ok) throw new ApiError(j.error || "server");
     return j;
   }
+  // ── Де людина зупинилась (для адмінки): лише назви полів, яких бракує, самі відповіді не надсилаємо ──
+  let stLast = "", stTimer = 0;
+  function sendStage(stage, miss, tried) {
+    const key = JSON.stringify([stage, miss, !!tried]);
+    if (key === stLast || !tg || !tg.initData) return;
+    stLast = key;
+    fetch(API, { method: "POST", keepalive: true, body: JSON.stringify({ initData: tg.initData, action: BIZ ? "biz_stage" : "stage", stage, miss, tried: tried ? true : undefined }) })
+      .catch(() => { stLast = ""; }); // не дійшло — надішлемо з наступною зміною
+  }
+  function stageNow() {
+    clearTimeout(stTimer);
+    if (S.busy) return;
+    if (!BIZ) { if (S.form && !S.form.edit && $("#iName")) sendStage("form", formMiss(formErrs())); return; }
+    if (S.vform && !S.vform.id && $("#vTitle")) sendStage("vac", vMiss(vCheck(vDraft())));
+    else if (!S.firm && $("#bName")) sendStage("reg", bMiss(bErrs(bVals())));
+  }
+  const stageSoon = () => { clearTimeout(stTimer); stTimer = setTimeout(stageNow, 1200); };
+  for (const ev of ["input", "click"]) app.addEventListener(ev, stageSoon);
+  document.addEventListener("visibilitychange", () => { if (document.hidden) stageNow(); }); // згорнули чи закрили
+
   const errText = (e) => { const k = "e_" + ((e && e.code) || "server"); return T[L][k] ? t(k) : t("e_server"); };
 
   // ───────────────────────── Підказки, вібрація, «Назад» ─────────────────────────
@@ -627,6 +647,7 @@
         <div class="step"><i>📞</i><div><b>${t("s3b")}</b><span>${t("s3s")}</span></div></div>
       </div></div>
       <div class="foot"><button class="btn" data-act="start">${t("start")}</button><div class="small">${t("consent")}</div></div></div>`);
+    sendStage("welcome", []);
   }
   ACT.wlang = (el) => {
     setLang(el.dataset.l);
@@ -723,7 +744,26 @@
     const ask = edit && c.fix ? { photo: ["fPhoto"], about: ["fAbout"], phone: ["fPhone"], name: ["fName", "fAge"] }[c.fix.kind] || [] : [];
     ask.forEach((id) => { const el = document.getElementById(id); if (el) el.classList.add("ask"); });
     if (ask[0] && ask[0] !== "fPhoto") scrollToErr(ask[0]);
+    stageNow();
   }
+  // Чого бракує в анкеті: [поле, помилка]. Сервер перевіряє те саме ще раз
+  function formErrs() {
+    const f = S.form, errs = [];
+    const name = one1($("#iName").value), ageS = $("#iAge").value.trim(), age = Number(ageS), city = one1(f.other ? $("#iCity").value : f.city), about = $("#iAbout").value.trim();
+    if (!f.photo && !f.photoUrl && !(S.cand && S.cand.registered)) errs.push(["fPhoto", "need_photo"]);
+    if (name.length < 2 || name.length > 40 || name.startsWith("/")) errs.push(["fName", "bad_name"]);
+    if (!/^\d{1,2}$/.test(ageS) || age > 80) errs.push(["fAge", "bad_age"]);
+    else if (age < 16) errs.push(["fAge", "too_young"]);
+    if (!f.sex) errs.push(["fSex", "bad_sex"]);
+    if (!f.langs.size) errs.push(["fLangs", "bad_languages"]);
+    if (!f.cats.size) errs.push(["fCats", "bad_categories"]);
+    if (city.length < 2 || city.length > 40) errs.push(["fCity", "bad_city"]);
+    if (about.length > 300) errs.push(["fAbout", "bad_about"]);
+    else if (about.length < 20) errs.push(["fAbout", "need_about"]);
+    return errs;
+  }
+  const FKEY = { fPhoto: "photo", fName: "name", fAge: "age", fSex: "sex", fLangs: "langs", fCats: "cats", fCity: "city", fAbout: "about" };
+  const formMiss = (errs) => errs.map(([id, code]) => (code === "too_young" ? "young" : FKEY[id]));
   function setErr(id, msg) {
     const f = document.getElementById(id);
     if (!f) return;
@@ -798,6 +838,7 @@
       S.form.photo = await shrink(file);
       $("#fAva").innerHTML = avaInner(S.form.photo) + "<em>+</em>";
       clearErr("fPhoto");
+      stageSoon();
     } catch {
       setErr("fPhoto", t("e_photo_read"));
     }
@@ -838,24 +879,11 @@
   ACT.saveProfile = async (btn) => {
     const f = S.form;
     if (!f || S.busy) return;
-    const name = $("#iName").value.trim().replace(/\s+/g, " ");
-    const ageS = $("#iAge").value.trim();
-    const age = Number(ageS);
-    const city = (f.other ? $("#iCity").value : f.city).trim().replace(/\s+/g, " ");
-    // Перевіряємо одразу тут, щоб не чекати сервер (сервер перевіряє те саме ще раз)
-    const errs = [];
-    if (!f.photo && !f.photoUrl && !(S.cand && S.cand.registered)) errs.push(["fPhoto", "need_photo"]);
-    if (name.length < 2 || name.length > 40 || name.startsWith("/")) errs.push(["fName", "bad_name"]);
-    if (!/^\d{1,2}$/.test(ageS) || age > 80) errs.push(["fAge", "bad_age"]);
-    else if (age < 16) errs.push(["fAge", "too_young"]);
-    if (!f.sex) errs.push(["fSex", "bad_sex"]);
-    if (!f.langs.size) errs.push(["fLangs", "bad_languages"]);
-    if (!f.cats.size) errs.push(["fCats", "bad_categories"]);
-    if (city.length < 2 || city.length > 40) errs.push(["fCity", "bad_city"]);
-    const about = $("#iAbout").value.trim();
-    if (about.length > 300) errs.push(["fAbout", "bad_about"]);
-    else if (about.length < 20) errs.push(["fAbout", "need_about"]);
+    const name = one1($("#iName").value), age = Number($("#iAge").value.trim()), about = $("#iAbout").value.trim();
+    const city = one1(f.other ? $("#iCity").value : f.city);
+    const errs = formErrs(); // одразу тут, щоб не чекати сервер
     if (errs.length) {
+      if (!f.edit) sendStage("save", formMiss(errs));
       errs.forEach(([id, code]) => setErr(id, t("e_" + code)));
       scrollToErr(errs[0][0]);
       haptic("err");
@@ -883,6 +911,7 @@
     } catch (e) {
       const FIELD = { bad_name: "fName", too_young: "fAge", bad_age: "fAge", bad_sex: "fSex", bad_languages: "fLangs", bad_categories: "fCats", bad_city: "fCity", need_photo: "fPhoto", photo_big: "fPhoto", photo_type: "fPhoto", photo_bad: "fPhoto", bad_about: "fAbout", need_about: "fAbout" };
       if (e.code === "need_consent") { S.busy = false; viewWelcome(); return; }
+      if (!f.edit) sendStage("save", FIELD[e.code] ? formMiss([[FIELD[e.code], e.code]]) : []);
       if (FIELD[e.code]) { setErr(FIELD[e.code], errText(e)); scrollToErr(FIELD[e.code]); haptic("err"); } else errToast(e);
     }
     S.busy = false;
@@ -1988,12 +2017,15 @@
     for (const k of ["duties", "offers", "requirements"]) if (d[k].length > 8 || d[k].some((x) => x.length > 120)) errs.push(["vf_" + k, A.e_lines]);
     return errs;
   }
+  const VKEY = { vfTitle: "title", vfCo: "company", vfCat: "category", vfCity: "vcity" };
+  const vMiss = (errs) => [...new Set(errs.map(([id]) => VKEY[id] || "text"))];
   ACT.vSave = async (btn) => {
     const f = S.vform;
     if (!f || S.busy) return;
     const d = vDraft();
     const errs = vCheck(d);
     if (errs.length) {
+      if (BIZ && !f.id) sendStage("vac", vMiss(errs), true);
       errs.forEach(([id, m]) => setErr(id, m));
       scrollToErr(errs[0][0]);
       haptic("err");
@@ -2427,7 +2459,17 @@
       ["uk", "pl"].map((l) => `<button type="button" class="chip${S.blang === l ? " on" : ""}" data-act="bLang" data-v="${l}">${B["lang_" + l]}</button>`).join("") + `</div></div>
       ${edit ? "" : `<p class="hint">${B.rules}</p>`}
     </div></div><div class="foot"><button class="btn" data-act="bReg" data-edit="${edit ? 1 : ""}">${edit ? B.save_btn : B.reg_btn}</button></div></div>`, edit ? bizHome : null);
+    stageNow();
   }
+  function bErrs(d) {
+    const errs = [];
+    if (d.name.length < 2 || d.name.length > 80) errs.push(["f_bName", B.e_bad_firm]);
+    if (d.contact.length < 2 || d.contact.length > 60) errs.push(["f_bContact", B.e_bad_contact]);
+    if (!/^\+?[\d\s()-]{6,30}$/.test(d.phone) || d.phone.replace(/\D/g, "").length < 6) errs.push(["f_bPhone", B.e_bad_phone]);
+    return errs;
+  }
+  const BKEY = { f_bName: "firm", f_bContact: "contact", f_bPhone: "phone" };
+  const bMiss = (errs) => errs.map(([id]) => BKEY[id]);
   const bVals = () => ({ name: one1($("#bName").value), contact: one1($("#bContact").value), phone: one1($("#bPhone").value) });
   ACT.bLang = (el) => { // мова кабінету змінюється одразу, введене зберігається
     S.blang = el.dataset.v;
@@ -2438,10 +2480,8 @@
   };
   ACT.bReg = async (btn) => {
     if (S.busy) return;
-    const d = bVals(), edit = !!btn.dataset.edit, errs = [];
-    if (d.name.length < 2 || d.name.length > 80) errs.push(["f_bName", B.e_bad_firm]);
-    if (d.contact.length < 2 || d.contact.length > 60) errs.push(["f_bContact", B.e_bad_contact]);
-    if (!/^\+?[\d\s()-]{6,30}$/.test(d.phone) || d.phone.replace(/\D/g, "").length < 6) errs.push(["f_bPhone", B.e_bad_phone]);
+    const d = bVals(), edit = !!btn.dataset.edit, errs = bErrs(d);
+    if (errs.length && !edit) sendStage("reg", bMiss(errs), true);
     if (errs.length) { errs.forEach(([id, m]) => setErr(id, m)); scrollToErr(errs[0][0]); haptic("err"); return; }
     S.busy = true;
     btn.disabled = true;
