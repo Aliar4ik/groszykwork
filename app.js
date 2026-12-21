@@ -70,7 +70,9 @@
       e_too_many_today: "На сьогодні досить питань — спробуй завтра", e_bad_vacancy: "Цієї вакансії вже немає",
       pr_active: "Анкета активна", pr_paused: "Анкета вимкнена", pr_langs: "Мови", pr_cats: "Шукаю", pr_phone: "Телефон", pr_settings: "Налаштування",
       bc_b: "Розсилки", bc_s: "Новини й термінові вакансії", on_b: "Анкета увімкнена", on_s: "Вимкнеш — вакансії й розсилки не приходять", lang_b: "Мова", edit: "Редагувати анкету",
-      about_l: "Про себе", about_opt: "(за бажанням)", about_ph: "Наприклад: маю водійські права, є досвід на складі, швидко вчуся", e_bad_about: "Задовго — до 300 знаків",
+      about_l: "Про себе", about_hint: "2–3 речі про тебе: досвід, що вмієш, коли можеш працювати. Це перше, що читає роботодавець", about_ph: "Наприклад: маю водійські права, є досвід на складі, швидко вчуся", e_bad_about: "Задовго — до 300 знаків", e_need_about: "Напиши кілька слів про себе — хоча б 20 знаків",
+      cv_l: "CV", cv_opt: "(якщо є)", cv_add: "📎 Додати CV", cv_hint: "PDF, Word або фото, до 4 МБ. Роботодавець побачить його, коли візьме твою анкету", cv_rm: "Прибрати", cv_ch: "Замінити", cv_ok: "📎 CV додано", cv_off: "CV прибрано", cv_wait: "Надсилаю CV…", cv_later: "Збережеться разом з анкетою", cv_fail: "Анкету збережено, а CV — ні. {e}. Додай його ще раз у Профілі",
+      e_cv_big: "CV завелике — до 4 МБ", e_cv_type: "Підійде PDF, Word (.doc, .docx) або фото", e_cv_bad: "Не вдалося відкрити файл — обери інший", e_too_big: "Файл завеликий — обери менший", e_not_registered: "Спершу заповни анкету",
       pr_about: "Про себе", about_add: "✍️ Додати",
       sex_l: "Стать", sex_f: "👩 Жіноча", sex_m: "👨 Чоловіча", sex_x: "Не вказувати", sex_hint: "Деякі фірми шукають лише дівчат або лише хлопців. Покажемо те, що тобі підходить", e_bad_sex: "Обери один варіант",
       sxq_h: "Одне коротке питання", sxq_f: "👩 Я дівчина", sxq_m: "👨 Я хлопець", sxq_ok: "✅ Готово! Показуємо роботу для тебе",
@@ -94,7 +96,7 @@
       ivt_r1: "Друг має бути тут уперше, заповнити анкету й добре погортати вакансії. Тоді ⚡ увімкнеться вам обом", ivt_r2: "Дні пріоритету додаються, найбільше — 28 днів наперед", ivt_pend: "⏳ Уже тут, ще гортають: {n}",
       ivt_send: "✈️ Надіслати другу", ivt_copy: "🔗 Скопіювати посилання", ivt_copied: "🔗 Скопійовано! Встав у чат із другом", ivt_copy_no: "Скопіюй посилання вручну — воно над кнопками",
       ivt_text: "Шукаю роботу в GroszykWork: гортаєш вакансії, як анкети, і ставиш ❤️. Заходь за моїм посиланням — нам обом дадуть ⚡ Пріоритет на 7 днів",
-      shr_h: "Відгук полетів!", shr_p: "Показати твою анкету роботодавцю? Тоді тобі відповідять швидше. Він побачить ім'я, вік, фото, мови й «Про себе», а телефон і нік — коли візьме анкету в роботу. Дозвіл діє й для наступних ❤️, вимкнути можна в профілі.",
+      shr_h: "Відгук полетів!", shr_p: "Показати твою анкету роботодавцю? Тоді тобі відповідять швидше. Він побачить ім'я, вік, фото, мови, «Про себе» й рейтинг від роботодавців, а телефон, нік і CV — коли візьме анкету в роботу. Дозвіл діє й для наступних ❤️, вимкнути можна в профілі.",
       shr_yes: "👔 Так, показати", shr_no: "Ні, дякую", shr_ok: "✅ Роботодавець уже бачить твою анкету", shr_wait: "✅ Записали! Передамо анкету роботодавцю", shr_b: "Показувати роботодавцям", shr_s: "Після ❤️ анкета одразу йде роботодавцю",
       ivta_h: "Відгук полетів!", ivta_p: "Ми скоро з тобою зв'яжемось. Хочеш, щоб твої відгуки переглядали раніше за інших? Поклич друга: вам обом ⚡ Пріоритет на 7 днів", ivta_no: "Гортати далі",
       rw_fr_h: "Подарунок твій!", rw_fr_p: "⚡ Пріоритет увімкнено на 7 днів: твої відгуки переглядають раніше за інших. Твій друг отримав стільки ж",
@@ -145,7 +147,9 @@
       e_too_many_today: "Na dziś wystarczy pytań — spróbuj jutro", e_bad_vacancy: "Tej oferty już nie ma",
       pr_active: "Profil aktywny", pr_paused: "Profil wyłączony", pr_langs: "Języki", pr_cats: "Szukam", pr_phone: "Telefon", pr_settings: "Ustawienia",
       bc_b: "Wiadomości", bc_s: "Nowości i pilne oferty", on_b: "Profil włączony", on_s: "Wyłączysz — nie dostaniesz ofert ani wiadomości", lang_b: "Język", edit: "Edytuj profil",
-      about_l: "O sobie", about_opt: "(opcjonalnie)", about_ph: "Np.: mam prawo jazdy, doświadczenie w magazynie, szybko się uczę", e_bad_about: "Za długo — do 300 znaków",
+      about_l: "O sobie", about_hint: "2–3 rzeczy o Tobie: doświadczenie, co umiesz, kiedy możesz pracować. To pierwsze, co czyta pracodawca", about_ph: "Np.: mam prawo jazdy, doświadczenie w magazynie, szybko się uczę", e_bad_about: "Za długo — do 300 znaków", e_need_about: "Napisz kilka słów o sobie — co najmniej 20 znaków",
+      cv_l: "CV", cv_opt: "(jeśli masz)", cv_add: "📎 Dodaj CV", cv_hint: "PDF, Word lub zdjęcie, do 4 MB. Pracodawca zobaczy je, gdy zajmie się Twoim profilem", cv_rm: "Usuń", cv_ch: "Zmień", cv_ok: "📎 CV dodane", cv_off: "CV usunięte", cv_wait: "Wysyłam CV…", cv_later: "Zapisze się razem z profilem", cv_fail: "Profil zapisany, ale CV nie. {e}. Dodaj je jeszcze raz w Profilu",
+      e_cv_big: "CV jest za duże — do 4 MB", e_cv_type: "Pasuje PDF, Word (.doc, .docx) lub zdjęcie", e_cv_bad: "Nie udało się otworzyć pliku — wybierz inny", e_too_big: "Plik jest za duży — wybierz mniejszy", e_not_registered: "Najpierw wypełnij profil",
       pr_about: "O sobie", about_add: "✍️ Dodaj",
       sex_l: "Płeć", sex_f: "👩 Kobieta", sex_m: "👨 Mężczyzna", sex_x: "Nie podaję", sex_hint: "Niektóre firmy szukają tylko kobiet albo tylko mężczyzn. Pokażemy to, co Ci pasuje", e_bad_sex: "Wybierz jedną opcję",
       sxq_h: "Jedno krótkie pytanie", sxq_f: "👩 Jestem kobietą", sxq_m: "👨 Jestem mężczyzną", sxq_ok: "✅ Gotowe! Pokazujemy pracę dla Ciebie",
@@ -169,7 +173,7 @@
       ivt_r1: "Zaproszona osoba musi być tu pierwszy raz, wypełnić profil i przejrzeć sporo ofert. Wtedy ⚡ włączy się Wam obojgu", ivt_r2: "Dni priorytetu się sumują, maksymalnie 28 dni do przodu", ivt_pend: "⏳ Już tu są, jeszcze przeglądają: {n}",
       ivt_send: "✈️ Wyślij znajomym", ivt_copy: "🔗 Skopiuj link", ivt_copied: "🔗 Skopiowano! Wklej na czacie ze znajomym", ivt_copy_no: "Skopiuj link ręcznie — jest nad przyciskami",
       ivt_text: "Szukam pracy w GroszykWork: przeglądasz oferty jak profile i dajesz ❤️. Wejdź z mojego linku — oboje dostaniemy ⚡ Priorytet na 7 dni",
-      shr_h: "Zgłoszenie wysłane!", shr_p: "Pokazać Twój profil pracodawcy? Szybciej dostaniesz odpowiedź. Zobaczy imię, wiek, zdjęcie, języki i „O sobie”, a telefon i nick dopiero, gdy zajmie się profilem. Zgoda obejmie też kolejne ❤️, wyłączysz ją w profilu.",
+      shr_h: "Zgłoszenie wysłane!", shr_p: "Pokazać Twój profil pracodawcy? Szybciej dostaniesz odpowiedź. Zobaczy imię, wiek, zdjęcie, języki, „O sobie” i ocenę od pracodawców, a telefon, nick i CV dopiero, gdy zajmie się profilem. Zgoda obejmie też kolejne ❤️, wyłączysz ją w profilu.",
       shr_yes: "👔 Tak, pokaż", shr_no: "Nie, dziękuję", shr_ok: "✅ Pracodawca widzi już Twój profil", shr_wait: "✅ Zapisane! Przekażemy profil pracodawcy", shr_b: "Pokazuj pracodawcom", shr_s: "Po ❤️ profil od razu trafia do pracodawcy",
       ivta_h: "Zgłoszenie wysłane!", ivta_p: "Wkrótce się z Tobą skontaktujemy. Chcesz, żeby Twoje zgłoszenia oglądano wcześniej niż inne? Zaproś znajomych: oboje dostaniecie ⚡ Priorytet na 7 dni", ivta_no: "Przeglądaj dalej",
       rw_fr_h: "Prezent jest Twój!", rw_fr_p: "⚡ Priorytet włączony na 7 dni: Twoje zgłoszenia oglądamy wcześniej niż inne. Osoba, która Cię zaprosiła, dostała tyle samo",
@@ -220,7 +224,9 @@
       e_too_many_today: "That's enough questions for today — try tomorrow", e_bad_vacancy: "This job is no longer available",
       pr_active: "Profile active", pr_paused: "Profile off", pr_langs: "Languages", pr_cats: "Looking for", pr_phone: "Phone", pr_settings: "Settings",
       bc_b: "Messages", bc_s: "News and urgent jobs", on_b: "Profile on", on_s: "Turn it off — no jobs or messages", lang_b: "Language", edit: "Edit profile",
-      about_l: "About me", about_opt: "(optional)", about_ph: "E.g.: I have a driving licence, warehouse experience, I learn fast", e_bad_about: "Too long — up to 300 characters",
+      about_l: "About me", about_hint: "2–3 things about you: experience, skills, when you can work. It's the first thing an employer reads", about_ph: "E.g.: I have a driving licence, warehouse experience, I learn fast", e_bad_about: "Too long — up to 300 characters", e_need_about: "Write a few words about yourself — at least 20 characters",
+      cv_l: "CV", cv_opt: "(if you have one)", cv_add: "📎 Add a CV", cv_hint: "PDF, Word or a photo, up to 4 MB. The employer sees it once they take your profile on", cv_rm: "Remove", cv_ch: "Replace", cv_ok: "📎 CV added", cv_off: "CV removed", cv_wait: "Sending the CV…", cv_later: "Will be saved with your profile", cv_fail: "Your profile is saved, but the CV isn't. {e}. Add it again in Profile",
+      e_cv_big: "The CV is too big — up to 4 MB", e_cv_type: "PDF, Word (.doc, .docx) or a photo will do", e_cv_bad: "Couldn't open the file — choose another one", e_too_big: "The file is too big — choose a smaller one", e_not_registered: "Fill in your profile first",
       pr_about: "About me", about_add: "✍️ Add",
       sex_l: "Gender", sex_f: "👩 Female", sex_m: "👨 Male", sex_x: "Prefer not to say", sex_hint: "Some companies look only for women or only for men. We'll show you what fits you", e_bad_sex: "Choose one option",
       sxq_h: "One quick question", sxq_f: "👩 I'm a woman", sxq_m: "👨 I'm a man", sxq_ok: "✅ Done! Showing jobs for you",
@@ -244,7 +250,7 @@
       ivt_r1: "Your friend has to be new here, fill in a profile and swipe through plenty of jobs. Then ⚡ turns on for you both", ivt_r2: "Priority days add up, 28 days ahead at most", ivt_pend: "⏳ Joined, still swiping: {n}",
       ivt_send: "✈️ Send to a friend", ivt_copy: "🔗 Copy link", ivt_copied: "🔗 Copied! Paste it in a chat with your friend", ivt_copy_no: "Copy the link by hand — it's above the buttons",
       ivt_text: "I'm job hunting on GroszykWork: you swipe jobs like profiles and tap ❤️. Join with my link and we both get 7 days of ⚡ Priority",
-      shr_h: "Application sent!", shr_p: "Show your profile to the employer? You'll get an answer faster. They'll see your name, age, photo, languages and “About me”; your phone and nick only once they take your profile on. This also covers your next ❤️; turn it off in your profile.",
+      shr_h: "Application sent!", shr_p: "Show your profile to the employer? You'll get an answer faster. They'll see your name, age, photo, languages, “About me” and your rating from employers; your phone, nick and CV only once they take your profile on. This also covers your next ❤️; turn it off in your profile.",
       shr_yes: "👔 Yes, show it", shr_no: "No, thanks", shr_ok: "✅ The employer can already see your profile", shr_wait: "✅ Saved! We'll pass your profile to the employer", shr_b: "Show to employers", shr_s: "After ❤️ your profile goes straight to the employer",
       ivta_h: "Application sent!", ivta_p: "We'll get in touch soon. Want your applications seen before others? Invite a friend: you both get 7 days of ⚡ Priority", ivta_no: "Keep swiping",
       rw_fr_h: "The gift is yours!", rw_fr_p: "⚡ Priority is on for 7 days: your applications are seen before others. Your friend got the same",
@@ -295,7 +301,9 @@
       e_too_many_today: "На сегодня хватит вопросов — попробуй завтра", e_bad_vacancy: "Этой вакансии уже нет",
       pr_active: "Анкета активна", pr_paused: "Анкета выключена", pr_langs: "Языки", pr_cats: "Ищу", pr_phone: "Телефон", pr_settings: "Настройки",
       bc_b: "Рассылки", bc_s: "Новости и срочные вакансии", on_b: "Анкета включена", on_s: "Выключишь — вакансии и рассылки не приходят", lang_b: "Язык", edit: "Редактировать анкету",
-      about_l: "О себе", about_opt: "(по желанию)", about_ph: "Например: есть водительские права, есть опыт на складе, быстро учусь", e_bad_about: "Слишком длинно — до 300 знаков",
+      about_l: "О себе", about_hint: "2–3 вещи о тебе: опыт, что умеешь, когда можешь работать. Это первое, что читает работодатель", about_ph: "Например: есть водительские права, есть опыт на складе, быстро учусь", e_bad_about: "Слишком длинно — до 300 знаков", e_need_about: "Напиши пару слов о себе — хотя бы 20 знаков",
+      cv_l: "CV", cv_opt: "(если есть)", cv_add: "📎 Добавить CV", cv_hint: "PDF, Word или фото, до 4 МБ. Работодатель увидит его, когда возьмёт твою анкету", cv_rm: "Убрать", cv_ch: "Заменить", cv_ok: "📎 CV добавлено", cv_off: "CV убрано", cv_wait: "Отправляю CV…", cv_later: "Сохранится вместе с анкетой", cv_fail: "Анкета сохранена, а CV — нет. {e}. Добавь его ещё раз в Профиле",
+      e_cv_big: "CV слишком большое — до 4 МБ", e_cv_type: "Подойдёт PDF, Word (.doc, .docx) или фото", e_cv_bad: "Не удалось открыть файл — выбери другой", e_too_big: "Файл слишком большой — выбери поменьше", e_not_registered: "Сначала заполни анкету",
       pr_about: "О себе", about_add: "✍️ Добавить",
       sex_l: "Пол", sex_f: "👩 Женский", sex_m: "👨 Мужской", sex_x: "Не указывать", sex_hint: "Некоторые фирмы ищут только девушек или только парней. Покажем то, что тебе подходит", e_bad_sex: "Выбери один вариант",
       sxq_h: "Один короткий вопрос", sxq_f: "👩 Я девушка", sxq_m: "👨 Я парень", sxq_ok: "✅ Готово! Показываем работу для тебя",
@@ -319,7 +327,7 @@
       ivt_r1: "Друг должен быть здесь впервые, заполнить анкету и хорошо полистать вакансии. Тогда ⚡ включится вам обоим", ivt_r2: "Дни приоритета складываются, максимум — 28 дней вперёд", ivt_pend: "⏳ Уже здесь, ещё листают: {n}",
       ivt_send: "✈️ Отправить другу", ivt_copy: "🔗 Скопировать ссылку", ivt_copied: "🔗 Скопировано! Вставь в чат с другом", ivt_copy_no: "Скопируй ссылку вручную — она над кнопками",
       ivt_text: "Ищу работу в GroszykWork: листаешь вакансии, как анкеты, и ставишь ❤️. Заходи по моей ссылке — нам обоим дадут ⚡ Приоритет на 7 дней",
-      shr_h: "Отклик улетел!", shr_p: "Показать твою анкету работодателю? Тогда тебе ответят быстрее. Он увидит имя, возраст, фото, языки и «О себе», а телефон и ник — когда возьмёт анкету в работу. Разрешение действует и для следующих ❤️, выключить можно в профиле.",
+      shr_h: "Отклик улетел!", shr_p: "Показать твою анкету работодателю? Тогда тебе ответят быстрее. Он увидит имя, возраст, фото, языки, «О себе» и рейтинг от работодателей, а телефон, ник и CV — когда возьмёт анкету в работу. Разрешение действует и для следующих ❤️, выключить можно в профиле.",
       shr_yes: "👔 Да, показать", shr_no: "Нет, спасибо", shr_ok: "✅ Работодатель уже видит твою анкету", shr_wait: "✅ Записали! Передадим анкету работодателю", shr_b: "Показывать работодателям", shr_s: "После ❤️ анкета сразу идёт работодателю",
       ivta_h: "Отклик улетел!", ivta_p: "Мы скоро с тобой свяжемся. Хочешь, чтобы твои отклики смотрели раньше других? Позови друга: вам обоим ⚡ Приоритет на 7 дней", ivta_no: "Листать дальше",
       rw_fr_h: "Подарок твой!", rw_fr_p: "⚡ Приоритет включён на 7 дней: твои отклики смотрят раньше других. Твой друг получил столько же",
@@ -634,13 +642,61 @@
     if (p) return `<div class="tel"><div>📱 ${esc(p)}<br><span>${t("phone_tg")}</span></div><button type="button" class="mini ghost" data-act="phoneRm">${t("phone_rm")}</button></div>`;
     return `<button type="button" class="btn2" data-act="phone">${t("phone_share")}</button><div class="hint">${t("phone_hint")}</div>`;
   }
+  // 📎 CV: у кого анкета вже є — файл іде на сервер одразу; новенький — чекає, доки збережеться анкета
+  function cvBox() {
+    const mine = S.cand && S.cand.registered ? S.cand.cv : null, wait = S.form && S.form.cv, name = wait ? wait.name : mine;
+    if (!name) return `<button type="button" class="btn2" data-act="cvPick">${t("cv_add")}</button><div class="hint">${t("cv_hint")}</div>`;
+    return `<div class="tel cvf"><div><b>📎 ${esc(name)}</b>${wait ? `<span>${t("cv_later")}</span>` : ""}</div><button type="button" class="mini ghost" data-act="cvPick">${t("cv_ch")}</button>` +
+      `<button type="button" class="mini ghost" data-act="cvRm">${t("cv_rm")}</button></div>`;
+  }
+  const cvPaint = () => document.querySelectorAll(".cvb").forEach((b) => { b.innerHTML = cvBox(); });
+  const cvErr = (e) => { if (S.form && $("#fCv")) setErr("fCv", errText(e)); else errToast(e); haptic("err"); };
+  ACT.cvPick = () => { if (!S.busy) $("#cvFile").click(); };
+  $("#cvFile").addEventListener("change", async (e) => {
+    const file = (e.target.files || [])[0];
+    e.target.value = "";
+    if (!file || S.busy) return;
+    clearErr("fCv");
+    const pic = /^image\//.test(file.type) || /\.(jpe?g|png|heic|webp)$/i.test(file.name);
+    if (!pic && !/\.(pdf|docx?)$/i.test(file.name) && file.type !== "application/pdf") { cvErr({ code: "cv_type" }); return; }
+    if (!pic && file.size > 4 * 1024 * 1024) { cvErr({ code: "cv_big" }); return; }
+    let cv;
+    try {
+      const data = pic ? await shrink(file) : await new Promise((ok, no) => { const r = new FileReader(); r.onload = () => ok(String(r.result)); r.onerror = no; r.readAsDataURL(file); });
+      cv = { data, name: file.name || (pic ? "CV.jpg" : "CV.pdf") };
+    } catch {
+      cvErr({ code: "cv_bad" });
+      return;
+    }
+    if (!(S.cand && S.cand.registered)) { if (S.form) { S.form.cv = cv; cvPaint(); } return; }
+    S.busy = true;
+    toast(t("cv_wait"), false, 20000);
+    try {
+      S.cand.cv = (await api("cv_save", cv)).cv;
+      toast(t("cv_ok"));
+      haptic("like");
+    } catch (err) {
+      toast(errText(err), true);
+      if (S.form && $("#fCv")) setErr("fCv", errText(err));
+    }
+    S.busy = false;
+    cvPaint();
+  });
+  ACT.cvRm = async () => {
+    if (S.form && S.form.cv) { S.form.cv = null; cvPaint(); return; }
+    if (S.busy) return;
+    S.busy = true;
+    try { await api("cv_clear"); S.cand.cv = null; toast(t("cv_off")); } catch (e) { errToast(e); }
+    S.busy = false;
+    cvPaint();
+  };
   function viewForm(edit) {
     const c = S.cand || {};
     const other = !!c.city && !CITIES.includes(c.city);
     S.form = {
       edit, photo: null, photoUrl: c.photo || null,
       langs: new Set(c.languages || []), cats: new Set(c.categories || []),
-      city: c.city || "", other, phone: c.phone || null, sex: c.sex || "",
+      city: c.city || "", other, phone: c.phone || null, sex: c.sex || "", cv: null,
     };
     const f = S.form;
     const back = () => { S.form = null; if (edit) showMain("profile"); else viewWelcome(); };
@@ -658,8 +714,9 @@
       <div class="fld" id="fCats"><span class="l">${t("cats_l")}</span><div class="chips">${CATS.map((x) => chip(catLabel(x), f.cats.has(x), "tglCat", x)).join("")}</div><div class="err"></div></div>
       <div class="fld" id="fCity"><span class="l">${t("city_l")}</span><div class="chips">${CITIES.map((x) => chip(x, !other && f.city === x, "pickCity", x)).join("")}${chip(t("city_other"), other, "cityOther", "")}</div>
         <input class="other" id="iCity" maxlength="40" placeholder="${t("city_ph")}" value="${esc(other ? f.city : "")}"${other ? "" : " hidden"}><div class="err"></div></div>
-      <div class="fld" id="fAbout"><label class="l" for="iAbout">${t("about_l")} <i class="opt0">${t("about_opt")}</i></label>
+      <div class="fld" id="fAbout"><label class="l" for="iAbout">${t("about_l")}</label><p class="hint abh">${t("about_hint")}</p>
         <textarea id="iAbout" maxlength="300" placeholder="${esc(t("about_ph"))}">${esc(c.about || "")}</textarea><div class="cnt2" id="aboutN">${(c.about || "").length}/300</div><div class="err"></div></div>
+      <div class="fld" id="fCv"><span class="l">${t("cv_l")} <i class="opt0">${t("cv_opt")}</i></span><div class="cvb">${cvBox()}</div><div class="err"></div></div>
       <div class="fld"><span class="l">${t("phone_l")}</span><div id="fPhone">${phoneBox()}</div></div>
     </div></div>
     <div class="foot"><button class="btn" id="bSave" data-act="saveProfile">${t(edit ? "save" : "save_first")}</button></div></div>`, back);
@@ -797,6 +854,7 @@
     if (city.length < 2 || city.length > 40) errs.push(["fCity", "bad_city"]);
     const about = $("#iAbout").value.trim();
     if (about.length > 300) errs.push(["fAbout", "bad_about"]);
+    else if (about.length < 20) errs.push(["fAbout", "need_about"]);
     if (errs.length) {
       errs.forEach(([id, code]) => setErr(id, t("e_" + code)));
       scrollToErr(errs[0][0]);
@@ -809,19 +867,21 @@
     try {
       const j = await api("save_profile", {
         name, age, sex: f.sex, languages: [...f.langs], categories: [...f.cats], city, lang: L, about,
-        consent: S.consent ? true : undefined, photo: f.photo || undefined,
+        consent: S.consent ? true : undefined, photo: f.photo || undefined, v: 24,
       });
       const asked = !!(S.cand && S.cand.fix);
       S.cand = j.candidate;
+      let cvBad = "";
+      if (f.cv) { try { S.cand.cv = (await api("cv_save", f.cv)).cv; } catch (e) { cvBad = errText(e); } } // анкету вже збережено
       S.form = null;
       S.jobsStale = true;
       S.busy = false;
-      toast(t(asked && !S.cand.fix ? "fix_ok" : "saved"));
-      haptic("like");
+      if (cvBad) toast(t("cv_fail", { e: cvBad }), true, 7000); else toast(t(asked && !S.cand.fix ? "fix_ok" : "saved"));
+      haptic(cvBad ? "err" : "like");
       showMain(f.edit ? "profile" : "jobs");
       return;
     } catch (e) {
-      const FIELD = { bad_name: "fName", too_young: "fAge", bad_age: "fAge", bad_sex: "fSex", bad_languages: "fLangs", bad_categories: "fCats", bad_city: "fCity", need_photo: "fPhoto", photo_big: "fPhoto", photo_type: "fPhoto", photo_bad: "fPhoto", bad_about: "fAbout" };
+      const FIELD = { bad_name: "fName", too_young: "fAge", bad_age: "fAge", bad_sex: "fSex", bad_languages: "fLangs", bad_categories: "fCats", bad_city: "fCity", need_photo: "fPhoto", photo_big: "fPhoto", photo_type: "fPhoto", photo_bad: "fPhoto", bad_about: "fAbout", need_about: "fAbout" };
       if (e.code === "need_consent") { S.busy = false; viewWelcome(); return; }
       if (FIELD[e.code]) { setErr(FIELD[e.code], errText(e)); scrollToErr(FIELD[e.code]); haptic("err"); } else errToast(e);
     }
@@ -1361,6 +1421,7 @@
         <div class="li"><span>${t("pr_phone")}</span>${c.phone ? `<b>${esc(c.phone)}</b>` : `<button class="link" data-act="phone">${t("phone_share")}</button>`}</div>
         ${c.about ? `<div class="li col"><span>${t("pr_about")}</span><p>${esc(c.about)}</p></div>`
           : `<div class="li"><span>${t("pr_about")}</span><button class="link" data-act="edit">${t("about_add")}</button></div>`}
+        <div class="li col"><span>${t("cv_l")}</span><div class="cvb">${cvBox()}</div></div>
         ${S.isAdmin ? `<button class="li go" data-act="myOpen"><span>${t("my_admin")}</span><b>›</b></button>` : ""}
       </div>
       <div class="h4">${t("pr_settings")}</div>
@@ -2038,6 +2099,13 @@
       p_hint: "Телефон і нік з'являться, коли натиснете «✋ Беру».", nophone: "Телефону немає", nonick: "Ніка в Telegram немає",
       b_take: "✋ Беру", b_no: "❌ Не підійшов", b_work: "✅ Вийшов на роботу", b_call: "📞", b_write: "✉️ Написати",
       taken_at: "✋ Ви взяли анкету {d}", work_at: "✅ Перший день: {d}", no_at: "❌ Не підійшов ({d})",
+      rt_new: "⭐ Ще без оцінок", rt_n: ["оцінка", "оцінки", "оцінок"], b_rate: "⭐ Оцінити людину", b_rerate: "⭐ Змінити оцінку", b_unrate: "↩️ Зняти оцінку",
+      k_good: "👍 Гарно працює", k_weak: "👎 Погано працює", k_noint: "🚷 Не прийшов на співбесіду", k_noshow: "🕐 Не вийшов на стажування чи роботу", k_left: "🏃 Пішов без попередження", k_bad: "❗ Серйозне порушення",
+      ask_rate: "Як усе пройшло?", ask_rate_p: "Оцінка змінює рейтинг людини, його бачать інші роботодавці. Людина отримає повідомлення.",
+      rate_sure: "Людина одразу отримає повідомлення, а її рейтинг знизиться. Усе правильно?", b_yes: "✅ Так, надіслати", b_cancel: "Скасувати",
+      bad_p: "Напишіть, що сталося: коли й що саме. Це прочитає лише GroszykWork, інші роботодавці цього не побачать.", bad_ph: "Напр.: 20 грудня пішов зі зміни й забрав…", b_send: "Надіслати",
+      my_rate: "Ваша оцінка: {k}", my_check: "Ваша оцінка: {k} (перевіряє GroszykWork)", t_rated: "⭐ Записали, рейтинг оновлено", t_bad: "✅ Дякуємо, передали. Перевіримо й самі напишемо людині", t_unrated: "↩️ Оцінку знято",
+      b_cv: "📎 Відкрити CV", cv_soon: "📎 Є CV, відкриється після «✋ Беру»",
       ask_day: "Коли перший робочий день?", ask_no: "Чому не склалось?", r_noans: "Не відповідає", r_fit: "Не підходить", r_self: "Сам відмовився",
       d_today: "Сьогодні", d_tomorrow: "Завтра", d_yesterday: "Вчора", t_taken: "✋ Записали. Тепер видно телефон і нік",
       empty_h: "Ще немає вакансій", empty_p: "Додайте першу — ми перевіримо її й опублікуємо (зазвичай протягом 6 годин)",
@@ -2069,6 +2137,13 @@
       p_hint: "Telefon i nick zobaczysz po kliknięciu „✋ Biorę”.", nophone: "Brak telefonu", nonick: "Brak nicku w Telegramie",
       b_take: "✋ Biorę", b_no: "❌ Nie pasuje", b_work: "✅ Zaczął pracę", b_call: "📞", b_write: "✉️ Napisz",
       taken_at: "✋ Profil wzięty {d}", work_at: "✅ Pierwszy dzień: {d}", no_at: "❌ Nie pasuje ({d})",
+      rt_new: "⭐ Jeszcze bez opinii", rt_n: ["opinia", "opinie", "opinii"], b_rate: "⭐ Oceń osobę", b_rerate: "⭐ Zmień opinię", b_unrate: "↩️ Usuń opinię",
+      k_good: "👍 Dobrze pracuje", k_weak: "👎 Słabo pracuje", k_noint: "🚷 Nie przyszedł na rozmowę", k_noshow: "🕐 Nie przyszedł na staż lub do pracy", k_left: "🏃 Odszedł bez uprzedzenia", k_bad: "❗ Poważne naruszenie",
+      ask_rate: "Jak poszło?", ask_rate_p: "Twoja opinia zmienia ocenę osoby, widzą ją inni pracodawcy. Osoba dostanie wiadomość.",
+      rate_sure: "Osoba od razu dostanie wiadomość, a jej ocena spadnie. Wszystko się zgadza?", b_yes: "✅ Tak, wyślij", b_cancel: "Anuluj",
+      bad_p: "Napisz, co się stało: kiedy i co dokładnie. Przeczyta to tylko GroszykWork, inni pracodawcy tego nie zobaczą.", bad_ph: "Np.: 20 grudnia wyszedł ze zmiany i zabrał…", b_send: "Wyślij",
+      my_rate: "Twoja opinia: {k}", my_check: "Twoja opinia: {k} (sprawdza GroszykWork)", t_rated: "⭐ Zapisane, ocena zaktualizowana", t_bad: "✅ Dziękujemy, przekazane. Sprawdzimy i sami napiszemy do tej osoby", t_unrated: "↩️ Opinia usunięta",
+      b_cv: "📎 Otwórz CV", cv_soon: "📎 Jest CV, otworzysz je po „✋ Biorę”",
       ask_day: "Kiedy pierwszy dzień pracy?", ask_no: "Dlaczego się nie udało?", r_noans: "Nie odpowiada", r_fit: "Nie pasuje", r_self: "Osoba zrezygnowała",
       d_today: "Dziś", d_tomorrow: "Jutro", d_yesterday: "Wczoraj", t_taken: "✋ Zapisane. Teraz widać telefon i nick",
       empty_h: "Nie ma jeszcze ofert", empty_p: "Dodaj pierwszą — sprawdzimy ją i opublikujemy (zwykle w ciągu 6 godzin)",
@@ -2097,6 +2172,7 @@
       leave_q: "Вийти без надсилання? Зміни пропадуть.", e_limit: "Більше вакансій додати не можна", e_no_firm: "Спершу зареєструйте фірму",
       e_bad_vacancy: "Вакансію не знайдено — відкрийте кабінет ще раз",
       e_gone: "Цю анкету вже веде GroszykWork", e_off: "Людина зараз недоступна",
+      e_locked: "Цю оцінку GroszykWork уже перевірив, змінити її не можна", e_need_note: "Напишіть, що сталося — хоча б 10 знаків",
     },
     pl: {
       f_new: "Nowa oferta", f_new_sub: "Wypełnij — sprawdzimy i opublikujemy, zwykle w ciągu 6 godzin.",
@@ -2122,6 +2198,7 @@
       e_desc: "Za długo — do 600 znaków", e_lines: "Do 8 punktów, każdy do 120 znaków", e_photo_read: "Nie udało się otworzyć zdjęcia — wybierz inne",
       e_limit: "Nie można dodać więcej ofert", e_no_firm: "Najpierw zarejestruj firmę", e_bad_vacancy: "Nie znaleziono oferty — otwórz panel jeszcze raz",
       e_gone: "Tym profilem zajmuje się już GroszykWork", e_off: "Osoba jest teraz niedostępna",
+      e_locked: "GroszykWork już sprawdził tę opinię, nie można jej zmienić", e_need_note: "Napisz, co się stało — co najmniej 10 znaków",
     },
   };
   let B = BT.uk;
@@ -2184,7 +2261,7 @@
   const bDate = (iso) => { const d = new Date(/^\d{4}-\d{2}-\d{2}$/.test(iso) ? iso + "T12:00:00" : iso); return isFinite(d) ? d.toLocaleDateString(L === "pl" ? "pl-PL" : "uk-UA", { day: "numeric", month: "long" }) : ""; };
   function bpItem(p, i) {
     return `<div class="cand bp" data-act="bPerson" data-i="${i}"><div class="ctop"><div class="ava">${avaInner(p.photo)}</div>
-      <div><b>${esc(p.name)}${p.age ? ", " + esc(p.age) : ""}</b><span>${esc(B["st_" + p.status] || "")}</span><span>❤ ${esc(p.vacancy)}</span></div></div></div>`;
+      <div><b>${esc(p.name)}${p.age ? ", " + esc(p.age) : ""}${p.rating ? ` <i class="rts">⭐ ${esc(p.rating)}</i>` : ""}</b><span>${esc(B["st_" + p.status] || "")}</span><span>❤ ${esc(p.vacancy)}</span></div></div></div>`;
   }
   function drawBizPeople() {
     const ps = S.bpeople || [], h = S.bhidden || 0;
@@ -2204,6 +2281,37 @@
         `<button class="btn" data-act="bPeople">${t("retry")}</button></div></div></div></div>`, bizHome);
     }
   }
+  // ⭐ Рейтинг: число, скільки оцінок і за що
+  function rateBox(r) {
+    if (!r) return `<div class="rtb new">${B.rt_new}</div>`;
+    const why = ["good", "weak", "noint", "noshow", "left"].filter((k) => r.marks && r.marks[k]).map((k) => `<span>${B["k_" + k]}${r.marks[k] > 1 ? " ×" + Number(r.marks[k]) : ""}</span>`).join("");
+    return `<div class="rtb"><b>⭐ ${esc(r.s)}</b> <i>${Number(r.n)} ${plForm(r.n, B.rt_n)}</i>${why}</div>`;
+  }
+  const openUrl = (url) => { try { if (ver("6.1")) { tg.openLink(url); return; } } catch { /* нижче */ } window.open(url, "_blank"); };
+  ACT.bCv = () => { if (S.bp && S.bp.cv) openUrl(S.bp.cv); };
+  ACT.bRate = () => {
+    const my = S.bp && S.bp.my_rate;
+    openSheet(`<h3>${B.ask_rate}</h3><p>${B.ask_rate_p}</p><div class="opts">` +
+      ["good", "weak", "noint", "noshow", "left", "bad"].filter((k) => !my || my.code !== k).map((k) => `<button class="opt" data-act="bRateGo" data-k="${k}">${B["k_" + k]}</button>`).join("") +
+      (my ? `<button class="opt" data-act="bRateGo" data-k="x">${B.b_unrate}</button>` : "") + `</div>`);
+  };
+  ACT.bRateGo = (el) => {
+    const k = el.dataset.k;
+    if (k === "good" || k === "x") { closeSheet(); bAct("rate", { code: k }); return; }
+    closeSheet();
+    if (k === "bad") {
+      openSheet(`<h3>${B.k_bad}</h3><p>${B.bad_p}</p><textarea id="bNote" maxlength="1000" placeholder="${esc(B.bad_ph)}" aria-label="${B.k_bad}"></textarea><div class="err" id="bNoteE"></div><button class="btn" data-act="bRateBad">${B.b_send}</button>`);
+      return;
+    }
+    openSheet(`<h3>${B["k_" + k]}</h3><p>${B.rate_sure}</p><button class="btn" data-act="bRateYes" data-k="${k}">${B.b_yes}</button><button class="btn2 mt8" data-act="sheetClose">${B.b_cancel}</button>`);
+  };
+  ACT.bRateYes = (el) => { closeSheet(); bAct("rate", { code: el.dataset.k }); };
+  ACT.bRateBad = () => {
+    const note = $("#bNote").value.trim();
+    if (note.length < 10) { $("#bNoteE").textContent = A.e_need_note; $("#bNoteE").style.display = "block"; haptic("err"); return; }
+    closeSheet();
+    bAct("rate", { code: "bad", note });
+  };
   function drawBizPerson(p) {
     const tel = p.phone ? String(p.phone).replace(/[^\d+]/g, "") : "";
     const nick = p.username && /^[A-Za-z0-9_]{3,32}$/.test(p.username) ? p.username : "";
@@ -2223,9 +2331,13 @@
       <div class="h2">${esc(p.name)}${p.age ? ", " + esc(p.age) : ""}</div>
       ${Number(p.age) < 18 ? `<div class="hint warnh">${B.minor}</div>` : ""}
       <p class="sub">❤ ${esc(p.vacancy)}</p>
+      ${rateBox(p.rating)}
       <p class="sub">📍 ${B.lives}: ${esc(p.city)}<br>🗣 ${B.langs}: ${esc(langs)}<br>🔎 ${B.wants}: ${esc(cats)}<br>🌐 ${B.write_lang}: ${esc((SPOKEN_LABEL[L] || SPOKEN_LABEL.uk)[p.write_lang] || String(p.write_lang || "").toUpperCase())}</p>
       ${p.about ? `<div class="about me">📝 ${esc(p.about)}</div>` : ""}
       ${st ? `<p class="bst"><b>${esc(st)}</b></p>` : ""}${contact}
+      ${p.cv ? `<button class="btn2 mt8" data-act="bCv">${B.b_cv}</button>` : p.has_cv && !p.taken_at ? `<p class="hint">${B.cv_soon}</p>` : ""}
+      ${p.my_rate ? `<p class="hint">${esc(B[p.my_rate.check ? "my_check" : "my_rate"].replace("{k}", B["k_" + p.my_rate.code] || ""))}</p>` : ""}
+      ${p.taken_at && !(p.my_rate && p.my_rate.locked) ? `<button class="btn2 mt8" data-act="bRate">${p.my_rate ? B.b_rerate : B.b_rate}</button>` : ""}
     </div></div>${btns ? `<div class="foot${p.no_at ? "" : " two-btn"}">${btns}</div>` : ""}</div>`, drawBizPeople);
   }
   ACT.bPeople = () => viewBizPeople();
@@ -2252,9 +2364,9 @@
       const j = await api("biz_person_act", { cid: p.cid, vid: p.vid, act, ...extra });
       S.bp = j.person;
       const it = (S.bpeople || []).find((x) => x.cid === p.cid && x.vid === p.vid);
-      if (it) it.status = j.person.status;
-      toast(act === "take" ? B.t_taken : B.t_saved);
-      haptic(act === "no" ? "tap" : "like");
+      if (it) { it.status = j.person.status; it.rating = j.person.rating ? j.person.rating.s : null; }
+      toast(act === "take" ? B.t_taken : act === "rate" ? (extra.code === "bad" ? B.t_bad : extra.code === "x" ? B.t_unrated : B.t_rated) : B.t_saved);
+      haptic(act === "no" || (act === "rate" && extra.code !== "good") ? "tap" : "like");
       S.busy = false;
       drawBizPerson(S.bp);
       return;
@@ -2379,12 +2491,13 @@
     const by = r.invited_by && r.invited_by.name ? r.invited_by : null;
     return `<div class="cand${done ? " done" : ""}${rej ? " rej" : ""}${r.priority ? " gold" : ""}" id="rc${i}">
       <div class="ctop"><button class="ava" data-act="photoBig" data-i="${i}" aria-label="${A.photo_aria}">${avaInner(r.photo)}</button>
-      <div><b>${esc(r.name)}, ${esc(r.age)}${r.sex === "f" ? " 👩" : r.sex === "m" ? " 👨" : ""}${Number(r.age) < 18 ? `<i class="warn">16–17</i>` : ""}${tags}</b>
+      <div><b>${esc(r.name)}, ${esc(r.age)}${r.sex === "f" ? " 👩" : r.sex === "m" ? " 👨" : ""}${Number(r.age) < 18 ? `<i class="warn">16–17</i>` : ""}${tags}${r.rating ? ` <i class="rts">⭐ ${esc(r.rating.s)}</i>` : ""}</b>
       <span>📍 ${esc(r.city)} · 🗣 ${esc((r.languages || []).map((x) => SPOKEN_SHORT[x] || x).join(", "))}</span>
       <span>${esc(ago(r.created_at))}${tel ? " · 📱 " + esc(r.phone) : ""}</span>${badges(r.priority, lvlOf(r), r.badges, "uk")}</div></div>
       <div class="about">❤ ${esc(r.vacancy_title)} · ${esc(r.vacancy_company)}${r.vacancy_city ? ", " + esc(r.vacancy_city) : ""}</div>
       ${by ? `<div class="byfr">${A.by_fr}: <b>${esc(by.name)}</b>${by.username ? " · @" + esc(by.username) : ""}</div>` : ""}
       ${r.about ? `<div class="about me">📝 ${esc(r.about)}</div>` : ""}
+      ${r.cv ? `<button class="btn2 mt8 mb8" data-act="respCv" data-i="${i}">📎 CV</button>` : ""}
       <div class="cbtns">${tel ? `<a class="mini" href="tel:${esc(tel)}">${A.call}</a>` : `<span class="mini ghost off">${A.no_phone}</span>`}` +
       (nick ? `<button class="mini ghost" data-act="write" data-u="${esc(nick)}">${A.write}</button>` : `<span class="mini ghost off">${A.no_nick}</span>`) +
       (rej
@@ -2400,6 +2513,7 @@
     const ch = $("#rChips");
     if (ch) ch.innerHTML = respChips();
   }
+  ACT.respCv = (el) => { const r = (S.resps || [])[Number(el.dataset.i)]; if (r && r.cv) openUrl(r.cv); };
   ACT.rej = (el) => {
     const i = el.dataset.i;
     openSheet(`<h3>${A.rej_h}</h3><p>${A.rej_sub}</p><div class="opts">` +
