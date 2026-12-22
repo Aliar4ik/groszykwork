@@ -98,6 +98,7 @@
       ivt_text: "Шукаю роботу в GroszykWork: гортаєш вакансії, як анкети, і ставиш ❤️. Заходь за моїм посиланням — нам обом дадуть ⚡ Пріоритет на 7 днів",
       shr_h: "Відгук полетів!", shr_p: "Показати твою анкету роботодавцю? Тоді тобі відповідять швидше. Він побачить ім'я, вік, фото, мови, «Про себе» й рейтинг від роботодавців, а телефон, нік і CV — коли візьме анкету в роботу. Дозвіл діє й для наступних ❤️, вимкнути можна в профілі.",
       shr_yes: "👔 Так, показати", shr_no: "Ні, дякую", shr_ok: "✅ Роботодавець уже бачить твою анкету", shr_wait: "✅ Записали! Передамо анкету роботодавцю", shr_b: "Показувати роботодавцям", shr_s: "Після ❤️ анкета одразу йде роботодавцю",
+      tel_h: "Додай номер — візьмуть швидше", tel_p: "Так фірма зможе тобі подзвонити, і візьмуть швидше. Одна кнопка — номер підставиться сам. Фірма побачить його, коли візьме анкету в роботу.", tel_no: "Пізніше",
       ivta_h: "Відгук полетів!", ivta_p: "Ми скоро з тобою зв'яжемось. Хочеш, щоб твої відгуки переглядали раніше за інших? Поклич друга: вам обом ⚡ Пріоритет на 7 днів", ivta_no: "Гортати далі",
       rw_fr_h: "Подарунок твій!", rw_fr_p: "⚡ Пріоритет увімкнено на 7 днів: твої відгуки переглядають раніше за інших. Твій друг отримав стільки ж",
       rw_in_h: "Друг уже з нами!", rw_in_p: "⚡ Пріоритет діє ще {t}. Саме час поставити ❤️", rw_3_h: "Тепер ти 🔥 «Свій»!", rw_3_p: "Значок уже в твоїй анкеті, і він назавжди. ⚡ Пріоритет діє ще {t}",
@@ -175,6 +176,7 @@
       ivt_text: "Szukam pracy w GroszykWork: przeglądasz oferty jak profile i dajesz ❤️. Wejdź z mojego linku — oboje dostaniemy ⚡ Priorytet na 7 dni",
       shr_h: "Zgłoszenie wysłane!", shr_p: "Pokazać Twój profil pracodawcy? Szybciej dostaniesz odpowiedź. Zobaczy imię, wiek, zdjęcie, języki, „O sobie” i ocenę od pracodawców, a telefon, nick i CV dopiero, gdy zajmie się profilem. Zgoda obejmie też kolejne ❤️, wyłączysz ją w profilu.",
       shr_yes: "👔 Tak, pokaż", shr_no: "Nie, dziękuję", shr_ok: "✅ Pracodawca widzi już Twój profil", shr_wait: "✅ Zapisane! Przekażemy profil pracodawcy", shr_b: "Pokazuj pracodawcom", shr_s: "Po ❤️ profil od razu trafia do pracodawcy",
+      tel_h: "Dodaj numer — szybciej Cię wezmą", tel_p: "Wtedy firma będzie mogła do Ciebie zadzwonić i szybciej Cię weźmie. Jeden przycisk — numer wpisze się sam. Firma zobaczy go, gdy zajmie się Twoim profilem.", tel_no: "Później",
       ivta_h: "Zgłoszenie wysłane!", ivta_p: "Wkrótce się z Tobą skontaktujemy. Chcesz, żeby Twoje zgłoszenia oglądano wcześniej niż inne? Zaproś znajomych: oboje dostaniecie ⚡ Priorytet na 7 dni", ivta_no: "Przeglądaj dalej",
       rw_fr_h: "Prezent jest Twój!", rw_fr_p: "⚡ Priorytet włączony na 7 dni: Twoje zgłoszenia oglądamy wcześniej niż inne. Osoba, która Cię zaprosiła, dostała tyle samo",
       rw_in_h: "Znajomy już jest z nami!", rw_in_p: "⚡ Priorytet działa jeszcze {t}. To dobry moment na ❤️", rw_3_h: "Masz odznakę 🔥 „Swój”!", rw_3_p: "Jest już w Twoim profilu, na zawsze. ⚡ Priorytet działa jeszcze {t}",
@@ -252,6 +254,7 @@
       ivt_text: "I'm job hunting on GroszykWork: you swipe jobs like profiles and tap ❤️. Join with my link and we both get 7 days of ⚡ Priority",
       shr_h: "Application sent!", shr_p: "Show your profile to the employer? You'll get an answer faster. They'll see your name, age, photo, languages, “About me” and your rating from employers; your phone, nick and CV only once they take your profile on. This also covers your next ❤️; turn it off in your profile.",
       shr_yes: "👔 Yes, show it", shr_no: "No, thanks", shr_ok: "✅ The employer can already see your profile", shr_wait: "✅ Saved! We'll pass your profile to the employer", shr_b: "Show to employers", shr_s: "After ❤️ your profile goes straight to the employer",
+      tel_h: "Add your number — get hired faster", tel_p: "Then the employer can call you, and you'll get hired faster. One tap — the number fills in by itself. They'll see it once they take your profile on.", tel_no: "Later",
       ivta_h: "Application sent!", ivta_p: "We'll get in touch soon. Want your applications seen before others? Invite a friend: you both get 7 days of ⚡ Priority", ivta_no: "Keep swiping",
       rw_fr_h: "The gift is yours!", rw_fr_p: "⚡ Priority is on for 7 days: your applications are seen before others. Your friend got the same",
       rw_in_h: "Your friend has joined!", rw_in_p: "⚡ Priority lasts another {t}. Great time to tap ❤️", rw_3_h: "You're a 🔥 “Regular” now!", rw_3_p: "The badge is in your profile for good. ⚡ Priority lasts another {t}",
@@ -329,6 +332,7 @@
       ivt_text: "Ищу работу в GroszykWork: листаешь вакансии, как анкеты, и ставишь ❤️. Заходи по моей ссылке — нам обоим дадут ⚡ Приоритет на 7 дней",
       shr_h: "Отклик улетел!", shr_p: "Показать твою анкету работодателю? Тогда тебе ответят быстрее. Он увидит имя, возраст, фото, языки, «О себе» и рейтинг от работодателей, а телефон, ник и CV — когда возьмёт анкету в работу. Разрешение действует и для следующих ❤️, выключить можно в профиле.",
       shr_yes: "👔 Да, показать", shr_no: "Нет, спасибо", shr_ok: "✅ Работодатель уже видит твою анкету", shr_wait: "✅ Записали! Передадим анкету работодателю", shr_b: "Показывать работодателям", shr_s: "После ❤️ анкета сразу идёт работодателю",
+      tel_h: "Добавь номер — возьмут быстрее", tel_p: "Так фирма сможет тебе позвонить, и возьмут быстрее. Одна кнопка — номер подставится сам. Фирма увидит его, когда возьмёт анкету в работу.", tel_no: "Позже",
       ivta_h: "Отклик улетел!", ivta_p: "Мы скоро с тобой свяжемся. Хочешь, чтобы твои отклики смотрели раньше других? Позови друга: вам обоим ⚡ Приоритет на 7 дней", ivta_no: "Листать дальше",
       rw_fr_h: "Подарок твой!", rw_fr_p: "⚡ Приоритет включён на 7 дней: твои отклики смотрят раньше других. Твой друг получил столько же",
       rw_in_h: "Друг уже с нами!", rw_in_p: "⚡ Приоритет действует ещё {t}. Самое время поставить ❤️", rw_3_h: "Теперь ты 🔥 «Свой»!", rw_3_p: "Значок уже в твоей анкете, и он навсегда. ⚡ Приоритет действует ещё {t}",
@@ -1317,11 +1321,13 @@
     if (r.swipe === "ok" || r.swipe === "already_liked") {
       if (r.reward_until && S.cand) S.cand.priority_until = r.reward_until;
       const shr = !r.reward_until && r.share && shareDue();
-      const ask = !shr && !r.reward_until && liked && r.swipe === "ok" && inviteDue();
-      if (liked && !ask && !shr && !r.reward_until) toast(t(S.cand && S.cand.hidden ? "liked_hid" : "liked"));
+      const tel = !shr && !r.reward_until && r.firm && !r.share && telDue(); // ❤ вакансії фірми, анкету вже дозволено показувати, а номера немає
+      const ask = !shr && !tel && !r.reward_until && liked && r.swipe === "ok" && inviteDue();
+      if (liked && !ask && !shr && !tel && !r.reward_until) toast(t(S.cand && S.cand.hidden ? "liked_hid" : "liked"));
       applyNext(r.next);
       if (r.reward_until) showReward("fr");
       else if (shr) askShare(v.id);
+      else if (tel) askTel();
       else if (ask) askInvite();
       else if (!v.is_repeat && S.card && S.card.is_repeat) setTimeout(() => toast(t("repeats")), liked ? 2300 : 0);
     } else if (r.swipe === "paused") {
@@ -1634,8 +1640,9 @@
     try {
       const j = await api("share", { vacancy_id: Number(el.dataset.id) });
       if (S.cand) S.cand.share = true;
-      closeSheet();
       haptic("like");
+      if (telDue()) { askTel(t(j.shared ? "shr_ok" : "shr_wait")); return; } // одразу просимо номер — у тому ж віконці
+      closeSheet();
       toast(t(j.shared ? "shr_ok" : "shr_wait"), false, 3500);
     } catch (e) {
       delete el.dataset.busy;
@@ -1648,6 +1655,24 @@
     closeSheet();
     toast(t("liked"));
   };
+
+  // Після ❤️ вакансії фірми просимо номер: одна кнопка Telegram, номер підставляється сам (Андрій, 2026-12-22).
+  // Фірма побачить його, коли візьме анкету. «Пізніше» або відмова у вікні Telegram — не питаємо 3 дні
+  function telDue() {
+    if (!S.cand || S.cand.phone || S.cand.hidden || !ver("6.9")) return false;
+    try { return Date.now() - Number(localStorage.getItem("gw_tel_no") || 0) > 3 * 864e5; } catch { return !S.telNo; }
+  }
+  function telLater() {
+    S.telNo = true;
+    try { localStorage.setItem("gw_tel_no", String(Date.now())); } catch { /* без пам'яті — до закриття застосунку */ }
+  }
+  function askTel(ok) {
+    openSheet((ok ? `<div class="telok">${esc(ok)}</div>` : "") +
+      `<div class="nnask"><div class="nnbell">📞</div><h3>${t("tel_h")}</h3><p>${t("tel_p")}</p></div>` +
+      `<button class="btn" data-act="telYes">${t("phone_share")}</button><button class="btn2" style="margin-top:8px" data-act="telNo">${t("tel_no")}</button>`);
+  }
+  ACT.telYes = () => { telLater(); closeSheet(); ACT.phone(); }; // поділився — номер уже є; відмовився — 3 дні не питаємо
+  ACT.telNo = () => { telLater(); closeSheet(); toast(t("liked")); };
 
   // Святкове віконце, коли нагороду видано
   const STAR = `<svg viewBox="0 0 100 100"><path fill="currentColor" d="M50 4C53 36 62 46 86 50 62 54 53 64 50 96 47 64 38 54 14 50 38 46 47 36 50 4Z"/></svg>`;
