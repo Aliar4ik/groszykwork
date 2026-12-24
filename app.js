@@ -2153,6 +2153,7 @@
       pp_hidden: ["Ще {n} людина поставила ❤, але поки не дозволила показати анкету", "Ще {n} людини поставили ❤, але поки не дозволили показати анкету", "Ще {n} людей поставили ❤, але поки не дозволили показати анкету"],
       pp_none_h: "Поки нікого", pp_none_p: "Щойно хтось поставить ❤ і дозволить показати анкету, він з'явиться тут",
       st_new: "🆕 Нова людина", st_taken: "✋ Ви взяли", st_work: "✅ Вийшов на роботу", st_no: "❌ Не підійшов",
+      prio: "⚡ Пріоритет — активна людина в GroszykWork, радимо глянути першою",
       lives: "Живе", langs: "Мови", wants: "Шукає", write_lang: "Мова спілкування", minor: "⚠️ Ще немає 18 років",
       p_hint: "Телефон і нік з'являться, коли натиснете «✋ Беру».", nophone: "Телефону немає", nonick: "Ніка в Telegram немає",
       b_take: "✋ Беру", b_no: "❌ Не підійшов", b_work: "✅ Вийшов на роботу", b_call: "📞", b_write: "✉️ Написати",
@@ -2191,6 +2192,7 @@
       pp_hidden: ["Jeszcze {n} osoba dała ❤, ale na razie nie zgodziła się pokazać profilu", "Jeszcze {n} osoby dały ❤, ale na razie nie zgodziły się pokazać profilu", "Jeszcze {n} osób dało ❤, ale na razie nie zgodziło się pokazać profilu"],
       pp_none_h: "Na razie nikogo", pp_none_p: "Gdy ktoś da ❤ i zgodzi się pokazać profil, pojawi się tutaj",
       st_new: "🆕 Nowa osoba", st_taken: "✋ Wzięte", st_work: "✅ Zaczął pracę", st_no: "❌ Nie pasuje",
+      prio: "⚡ Priorytet — aktywna osoba w GroszykWork, warto obejrzeć najpierw",
       lives: "Mieszka", langs: "Języki", wants: "Szuka", write_lang: "Język kontaktu", minor: "⚠️ Osoba nie ma jeszcze 18 lat",
       p_hint: "Telefon i nick zobaczysz po kliknięciu „✋ Biorę”.", nophone: "Brak telefonu", nonick: "Brak nicku w Telegramie",
       b_take: "✋ Biorę", b_no: "❌ Nie pasuje", b_work: "✅ Zaczął pracę", b_call: "📞", b_write: "✉️ Napisz",
@@ -2319,7 +2321,7 @@
   const bDate = (iso) => { const d = new Date(/^\d{4}-\d{2}-\d{2}$/.test(iso) ? iso + "T12:00:00" : iso); return isFinite(d) ? d.toLocaleDateString(L === "pl" ? "pl-PL" : "uk-UA", { day: "numeric", month: "long" }) : ""; };
   function bpItem(p, i) {
     return `<div class="cand bp" data-act="bPerson" data-i="${i}"><div class="ctop"><div class="ava">${avaInner(p.photo)}</div>
-      <div><b>${esc(p.name)}${p.age ? ", " + esc(p.age) : ""}${p.rating ? ` <i class="rts">⭐ ${esc(p.rating)}</i>` : ""}</b><span>${esc(B["st_" + p.status] || "")}</span><span>❤ ${esc(p.vacancy)}</span></div></div></div>`;
+      <div><b>${p.prio && p.status === "new" ? "⚡ " : ""}${esc(p.name)}${p.age ? ", " + esc(p.age) : ""}${p.rating ? ` <i class="rts">⭐ ${esc(p.rating)}</i>` : ""}</b><span>${esc(B["st_" + p.status] || "")}</span><span>❤ ${esc(p.vacancy)}</span></div></div></div>`;
   }
   function drawBizPeople() {
     const ps = S.bpeople || [], h = S.bhidden || 0;
@@ -2387,6 +2389,7 @@
     }
     screen(`<div class="scr"><div class="body">${p.photo ? `<img class="big" src="${esc(p.photo)}" alt="">` : ""}<div class="pad">
       <div class="h2">${esc(p.name)}${p.age ? ", " + esc(p.age) : ""}</div>
+      ${p.prio ? `<p class="hint prioh">${B.prio}</p>` : ""}
       ${Number(p.age) < 18 ? `<div class="hint warnh">${B.minor}</div>` : ""}
       <p class="sub">❤ ${esc(p.vacancy)}</p>
       ${rateBox(p.rating)}
