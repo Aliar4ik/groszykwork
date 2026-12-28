@@ -6,7 +6,8 @@
   const BOT_URL = "https://t.me/GroszykWorkBot";
   const tg = window.Telegram && window.Telegram.WebApp;
 
-  const CATS = ["warehouse", "production", "construction", "horeca", "cleaning", "shop", "delivery", "care", "other"];
+  const CATS = ["warehouse", "production", "construction", "horeca", "cleaning", "shop", "delivery", "care",
+    "sales", "marketing", "office", "it", "callcenter", "beauty", "hotel", "auto", "events", "other"];
   const SPOKEN = ["uk", "pl", "en", "ru", "other"];
   // Рівні мов (2026-12-28): людина обирає A1-C2 для кожної мови, вакансія просить "від A2 ... від C1"
   const LEVELS = ["A1", "A2", "B1", "B2", "C1", "C2"];
@@ -21,14 +22,18 @@
     warehouse: ["📦", "#FFE27A", "#F59E0B"], production: ["🏭", "#FDBA74", "#EA580C"],
     construction: ["🏗", "#FCD34D", "#B45309"], horeca: ["☕", "#FFB86B", "#FF5E7E"],
     cleaning: ["🧹", "#A7F3D0", "#10B981"], shop: ["🛒", "#7DD3FC", "#6366F1"],
-    delivery: ["🚗", "#D9F99D", "#22C55E"], care: ["🤝", "#F9A8D4", "#DB2777"], other: ["✨", "#C4B5FD", "#7C3AED"],
+    delivery: ["🚗", "#D9F99D", "#22C55E"], care: ["🤝", "#F9A8D4", "#DB2777"],
+    sales: ["💼", "#FEF08A", "#CA8A04"], marketing: ["📱", "#F5D0FE", "#C026D3"], office: ["🖥️", "#E2E8F0", "#64748B"],
+    it: ["💻", "#A5F3FC", "#0891B2"], callcenter: ["📞", "#FECACA", "#DC2626"], beauty: ["💅", "#FBCFE8", "#F43F5E"],
+    hotel: ["🏨", "#BFDBFE", "#2563EB"], auto: ["🔧", "#D6D3D1", "#57534E"], events: ["🎉", "#FDE047", "#F97316"],
+    other: ["✨", "#C4B5FD", "#7C3AED"],
   };
   // Назви — ті самі, що в боті
   const CAT_LABEL = {
-    uk: { warehouse: "📦 Склад", production: "🏭 Виробництво", construction: "🏗 Будівництво", horeca: "☕ Кафе / ресторан", cleaning: "🧹 Прибирання", shop: "🛒 Магазин", delivery: "🚗 Водій / доставка", care: "🤝 Догляд", other: "✨ Інше" },
-    pl: { warehouse: "📦 Magazyn", production: "🏭 Produkcja", construction: "🏗 Budowa", horeca: "☕ Gastronomia", cleaning: "🧹 Sprzątanie", shop: "🛒 Sklep", delivery: "🚗 Kierowca / dostawa", care: "🤝 Opieka", other: "✨ Inne" },
-    en: { warehouse: "📦 Warehouse", production: "🏭 Production", construction: "🏗 Construction", horeca: "☕ Café / restaurant", cleaning: "🧹 Cleaning", shop: "🛒 Shop", delivery: "🚗 Driver / delivery", care: "🤝 Care", other: "✨ Other" },
-    ru: { warehouse: "📦 Склад", production: "🏭 Производство", construction: "🏗 Стройка", horeca: "☕ Кафе / ресторан", cleaning: "🧹 Уборка", shop: "🛒 Магазин", delivery: "🚗 Водитель / доставка", care: "🤝 Уход", other: "✨ Другое" },
+    uk: { warehouse: "📦 Склад", production: "🏭 Виробництво", construction: "🏗 Будівництво", horeca: "☕ Кафе / ресторан", cleaning: "🧹 Прибирання", shop: "🛒 Магазин", delivery: "🚗 Водій / доставка", care: "🤝 Догляд", sales: "💼 Продажі", marketing: "📱 Маркетинг / SMM", office: "🖥️ Офіс / адміністрація", it: "💻 Онлайн / IT", callcenter: "📞 Call-центр", beauty: "💅 Краса", hotel: "🏨 Готель", auto: "🔧 Авто / автомийка", events: "🎉 Івенти / промо", other: "✨ Інше" },
+    pl: { warehouse: "📦 Magazyn", production: "🏭 Produkcja", construction: "🏗 Budowa", horeca: "☕ Gastronomia", cleaning: "🧹 Sprzątanie", shop: "🛒 Sklep", delivery: "🚗 Kierowca / dostawa", care: "🤝 Opieka", sales: "💼 Sprzedaż", marketing: "📱 Marketing / SMM", office: "🖥️ Biuro / administracja", it: "💻 Online / IT", callcenter: "📞 Call center", beauty: "💅 Uroda", hotel: "🏨 Hotel", auto: "🔧 Motoryzacja / myjnia", events: "🎉 Eventy / promocja", other: "✨ Inne" },
+    en: { warehouse: "📦 Warehouse", production: "🏭 Production", construction: "🏗 Construction", horeca: "☕ Café / restaurant", cleaning: "🧹 Cleaning", shop: "🛒 Shop", delivery: "🚗 Driver / delivery", care: "🤝 Care", sales: "💼 Sales", marketing: "📱 Marketing / SMM", office: "🖥️ Office / admin", it: "💻 Online / IT", callcenter: "📞 Call center", beauty: "💅 Beauty", hotel: "🏨 Hotel", auto: "🔧 Cars / car wash", events: "🎉 Events / promo", other: "✨ Other" },
+    ru: { warehouse: "📦 Склад", production: "🏭 Производство", construction: "🏗 Стройка", horeca: "☕ Кафе / ресторан", cleaning: "🧹 Уборка", shop: "🛒 Магазин", delivery: "🚗 Водитель / доставка", care: "🤝 Уход", sales: "💼 Продажи", marketing: "📱 Маркетинг / SMM", office: "🖥️ Офис / администрация", it: "💻 Онлайн / IT", callcenter: "📞 Call-центр", beauty: "💅 Красота", hotel: "🏨 Отель", auto: "🔧 Авто / автомойка", events: "🎉 Ивенты / промо", other: "✨ Другое" },
   };
   const SPOKEN_LABEL = {
     uk: { uk: "🇺🇦 Українська", pl: "🇵🇱 Польська", en: "🇬🇧 Англійська", ru: "Російська", other: "Інша" },
