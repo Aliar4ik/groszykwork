@@ -39,49 +39,49 @@
 
   const T = {
     uk: {
-      loading: "Завантаження…", intro_wait: "Шукаємо для тебе роботу", load_job: "Вантажимо вакансію…", nogram_h: "Відкрий через Telegram", nogram_p: "Це міні-застосунок бота @GroszykWorkBot. Відкрий бота й натисни «Відкрити».", nogram_b: "Перейти до бота",
+      loading: "Завантаження...", intro_wait: "Шукаємо для тебе роботу", load_job: "Вантажимо вакансію...", nogram_h: "Відкрий через Telegram", nogram_p: "Це міні-застосунок бота @GroszykWorkBot. Відкрий бота й натисни \"Відкрити\".", nogram_b: "Перейти до бота",
       err_h: "Не вдалося завантажити", retry: "Спробувати ще",
-      hero_h: "Знайди роботу в Польщі", hero_p: "Гортай вакансії, як анкети. Сподобалась — тисни ❤, і ми з тобою зв'яжемось.",
-      s1b: "Анкета за 1–2 хвилини", s1s: "Ім'я, вік, місто, фото й кілька слів про себе",
-      s2b: "Гортай вакансії", s2s: "Вправо — хочу, вліво — далі. Є питання — пиши одразу",
+      hero_h: "Знайди роботу в Польщі", hero_p: "Гортай вакансії, як анкети. Сподобалась? Тисни ❤, і ми з тобою зв'яжемось.",
+      s1b: "Анкета за 1-2 хвилини", s1s: "Ім'я, вік, місто, фото й кілька слів про себе",
+      s2b: "Гортай вакансії", s2s: "Вправо: хочу, вліво: далі. Є питання? Пиши одразу",
       s3b: "Ми зв'яжемось", s3s: "Твою анкету побачать, лише коли ти лайкнеш вакансію",
       start: "Погоджуюсь, почати", consent: "Натискаючи, ти погоджуєшся на обробку даних. Анкету можна вимкнути в налаштуваннях.",
       form_h: "Твоя анкета", form_sub: "Одна сторінка, і можна гортати вакансії", edit_h: "Редагувати анкету", edit_sub: "Зміни, що треба, і збережи",
       photo_b: "Фото з обличчям", photo_s: "З галереї або камери. Бачить лише роботодавець", photo_ch: "Натисни, щоб змінити фото",
       name: "Ім'я", age: "Вік", langs_l: "Якими мовами говориш", cats_l: "Яку роботу шукаєш", city_l: "Місто", city_other: "Інше ✍️", city_ph: "Напиши своє місто",
       phone_l: "Телефон", phone_share: "📱 Поділитися номером", phone_tg: "✓ з Telegram", phone_hint: "Необов'язково, але так з тобою зв'яжуться швидше", phone_rm: "Прибрати",
-      phone_saved: "📱 Номер збережено", phone_wait: "Номер надіслано боту — зараз з'явиться", phone_old: "Онови Telegram, щоб поділитися номером",
-      save_first: "Зберегти і гортати", save: "Зберегти", saving: "Зберігаю…", saved: "✅ Анкету збережено",
-      e_bad_name: "Напиши ім'я — від 2 до 40 літер", e_too_young: "Вибач, працювати можна з 16 років", e_bad_age: "Вкажи вік числом, від 16 до 80",
+      phone_saved: "📱 Номер збережено", phone_wait: "Номер надіслано боту, зараз з'явиться", phone_old: "Онови Telegram, щоб поділитися номером",
+      save_first: "Зберегти і гортати", save: "Зберегти", saving: "Зберігаю...", saved: "✅ Анкету збережено",
+      e_bad_name: "Напиши ім'я: від 2 до 40 літер", e_too_young: "Вибач, працювати можна з 16 років", e_bad_age: "Вкажи вік числом, від 16 до 80",
       e_need_levels: "Обери рівень для кожної мови", e_bad_other_lang: "Напиши, яка це мова (від 2 до 30 літер)",
       langs_hint: "Обери мови й рівень кожної: фірми дивляться на це першими", lv_of: "{l}: рівень", lv_other: "Інша мова, яка?", lv_other_ph: "Напр.: Німецька",
       lv_legend: "A1-A2: кілька фраз · B1-B2: говорю на роботі · C1-C2: вільно, як рідна", lv_add: "🗣 Додати рівень мов",
       lvq_h: "🗣 Додай рівень мов", lvq_p: "Фірми дивляться на це першими: з рівнем тебе візьмуть швидше", lvq_save: "Зберегти", lvq_later: "Пізніше", lvq_ok: "✅ Рівень мов збережено",
       p_from: "Польська від {l}", en_from: "Англійська від {l}",
       e_bad_languages: "Обери хоча б одну мову", e_bad_categories: "Обери хоча б одну роботу", e_bad_city: "Вкажи місто", e_need_photo: "Додай фото з обличчям",
-      e_need_consent: "Потрібна згода на обробку даних", e_photo_big: "Фото завелике — обери інше", e_photo_type: "Це не схоже на фото — обери інше",
-      e_photo_bad: "Це не схоже на фото — обери інше", e_photo_read: "Не вдалося відкрити фото — обери інше",
-      e_net: "Немає зв'язку — спробуй ще раз", e_auth: "Сесія застаріла — закрий застосунок і відкрий знову", e_server: "Щось пішло не так — спробуй ще раз",
+      e_need_consent: "Потрібна згода на обробку даних", e_photo_big: "Фото завелике: обери інше", e_photo_type: "Це не схоже на фото, обери інше",
+      e_photo_bad: "Це не схоже на фото, обери інше", e_photo_read: "Не вдалося відкрити фото, обери інше",
+      e_net: "Немає зв'язку: спробуй ще раз", e_auth: "Сесія застаріла: закрий застосунок і відкрий знову", e_server: "Щось пішло не так, спробуй ще раз",
       tab_jobs: "Вакансії", tab_profile: "Профіль",
       f_all: "🌍 Усі вакансії", f_city: "📍 Моє місто", f_title: "Що показувати", f_cat: "Або одна категорія (по всіх містах)",
-      rep: "🔁 Ще раз", rep_bar: "🔁 Нових немає — це пропущені раніше",
+      rep: "🔁 Ще раз", rep_bar: "🔁 Нових немає: це пропущені раніше",
       nnq_h: "Нові вакансії поки скінчились 🙌", nnq_p: "Хочеш, Грошик напише тобі, щойно в {city} з'являться нові? А поки можна ще раз глянути пропущені.", nnq_yes: "🔔 Так, повідомити", nnq_no: "Не зараз", nnq_s: "Вимкнути можна будь-коли в Профілі", more: "ℹ️ Детальніше", st_yes: "ХОЧУ", st_no: "ДАЛІ",
-      liked: "❤️ Круто! Ми скоро з тобою зв'яжемось", repeats: "Нових вакансій поки немає — показую пропущені ще раз",
-      empty_h: "Поки що це всі вакансії 🙌", empty_p: "Грошик уже шукає нові — щойно з'являться, вони будуть тут. Зазирни трохи згодом!", empty_f: "{f}: тут поки все — показую всі вакансії",
+      liked: "❤️ Круто! Ми скоро з тобою зв'яжемось", repeats: "Нових вакансій поки немає, показую пропущені ще раз",
+      empty_h: "Поки що це всі вакансії 🙌", empty_p: "Грошик уже шукає нові, щойно з'являться, вони будуть тут. Зазирни трохи згодом!", empty_f: "{f}: тут поки все, показую всі вакансії",
       paused_h: "Анкета вимкнена", paused_p: "Поки вона вимкнена, вакансії й розсилки не приходять", paused_on: "▶️ Увімкнути анкету",
       d_desc: "Про роботу", d_todo: "Що робити", d_offer: "Що пропонують", d_req: "Вимоги", ask: "💬 Задати питання",
       c_uop: "Umowa o pracę", c_zlecenie: "Umowa zlecenie", c_b2b: "B2B", c_none: "Без договору",
       p_none: "Польська не потрібна", h_yes: "🏠 Є житло", h_no: "Без житла",
-      q_h: "Питання про вакансію", q_for: "Про «{t}». Відповідь прийде тобі в чат з ботом",
+      q_h: "Питання про вакансію", q_for: "Про \"{t}\". Відповідь прийде тобі в чат з ботом",
       q1: "Чи є житло?", q2: "Коли можна почати?", q3: "Чи потрібна польська?", q4: "Як платять?",
-      q_ph: "Напиши своє питання…", q_send: "Надіслати", q_sent: "💬 Надіслано! Відповідь прийде в чат з ботом", q_empty: "Напиши питання 🙂",
-      e_bad_question: "Питання — від 2 до 500 символів", e_too_many_open: "У тебе вже 5 питань без відповіді — дочекайся відповіді",
-      e_too_many_today: "На сьогодні досить питань — спробуй завтра", e_bad_vacancy: "Цієї вакансії вже немає",
+      q_ph: "Напиши своє питання...", q_send: "Надіслати", q_sent: "💬 Надіслано! Відповідь прийде в чат з ботом", q_empty: "Напиши питання 🙂",
+      e_bad_question: "Питання: від 2 до 500 символів", e_too_many_open: "У тебе вже 5 питань без відповіді, дочекайся відповіді",
+      e_too_many_today: "На сьогодні досить питань, спробуй завтра", e_bad_vacancy: "Цієї вакансії вже немає",
       pr_active: "Анкета активна", pr_paused: "Анкета вимкнена", pr_langs: "Мови", pr_cats: "Шукаю", pr_phone: "Телефон", pr_settings: "Налаштування",
-      bc_b: "Розсилки", bc_s: "Новини й термінові вакансії", on_b: "Анкета увімкнена", on_s: "Вимкнеш — вакансії й розсилки не приходять", lang_b: "Мова", edit: "Редагувати анкету",
-      about_l: "Про себе", about_hint: "2–3 речі про тебе: досвід, що вмієш, коли можеш працювати. Це перше, що читає роботодавець", about_ph: "Наприклад: маю водійські права, є досвід на складі, швидко вчуся", e_bad_about: "Задовго — до 300 знаків", e_need_about: "Напиши кілька слів про себе — хоча б 20 знаків",
-      cv_l: "CV", cv_opt: "(якщо є)", cv_add: "📎 Додати CV", cv_hint: "PDF, Word або фото, до 4 МБ. Роботодавець побачить його, коли візьме твою анкету", cv_rm: "Прибрати", cv_ch: "Замінити", cv_ok: "📎 CV додано", cv_off: "CV прибрано", cv_wait: "Надсилаю CV…", cv_later: "Збережеться разом з анкетою", cv_fail: "Анкету збережено, а CV — ні. {e}. Додай його ще раз у Профілі",
-      e_cv_big: "CV завелике — до 4 МБ", e_cv_type: "Підійде PDF, Word (.doc, .docx) або фото", e_cv_bad: "Не вдалося відкрити файл — обери інший", e_too_big: "Файл завеликий — обери менший", e_not_registered: "Спершу заповни анкету",
+      bc_b: "Розсилки", bc_s: "Новини й термінові вакансії", on_b: "Анкета увімкнена", on_s: "Вимкнеш: вакансії й розсилки не приходять", lang_b: "Мова", edit: "Редагувати анкету",
+      about_l: "Про себе", about_hint: "2-3 речі про тебе: досвід, що вмієш, коли можеш працювати. Це перше, що читає роботодавець", about_ph: "Наприклад: маю водійські права, є досвід на складі, швидко вчуся", e_bad_about: "Задовго: до 300 знаків", e_need_about: "Напиши кілька слів про себе, хоча б 20 знаків",
+      cv_l: "CV", cv_opt: "(якщо є)", cv_add: "📎 Додати CV", cv_hint: "PDF, Word або фото, до 4 МБ. Роботодавець побачить його, коли візьме твою анкету", cv_rm: "Прибрати", cv_ch: "Замінити", cv_ok: "📎 CV додано", cv_off: "CV прибрано", cv_wait: "Надсилаю CV...", cv_later: "Збережеться разом з анкетою", cv_fail: "Анкету збережено, а CV ні. {e}. Додай його ще раз у Профілі",
+      e_cv_big: "CV завелике: до 4 МБ", e_cv_type: "Підійде PDF, Word (.doc, .docx) або фото", e_cv_bad: "Не вдалося відкрити файл, обери інший", e_too_big: "Файл завеликий: обери менший", e_not_registered: "Спершу заповни анкету",
       pr_about: "Про себе", about_add: "✍️ Додати",
       sex_l: "Стать", sex_f: "👩 Жіноча", sex_m: "👨 Чоловіча", sex_x: "Не вказувати", sex_hint: "Деякі фірми шукають лише дівчат або лише хлопців. Покажемо те, що тобі підходить", e_bad_sex: "Обери один варіант",
       sxq_h: "Одне коротке питання", sxq_f: "👩 Я дівчина", sxq_m: "👨 Я хлопець", sxq_ok: "✅ Готово! Показуємо роботу для тебе",
@@ -89,82 +89,82 @@
       pv_btn: "👁 Як мене бачить роботодавець", pv_h: "Так тебе бачить роботодавець", pv_sub: "Цю анкету отримує роботодавець, коли ти натискаєш ❤ на його вакансії",
       pv_age: "{n} р.", pv_langs: "Мови", pv_cats: "Шукає", pv_city: "Місто", pv_phone: "Телефон", pv_nophone: "не вказано", pv_nonick: "без @ніка", pv_close: "Закрити",
       nn_btn: "🔔 Повідомити, коли з'являться нові", nn_on: "🔔 Напишемо, щойно в {city} з'являться нові вакансії", nn_done: "✅ Готово! Напишемо, щойно в {city} з'являться нові вакансії",
-      nn_b: "Нові вакансії в моєму місті", nn_s: "Повідомлення, коли в {city} з'являться нові", nn_offd: "🔕 Вимкнено — про нові вакансії більше не писатимемо. Передумаєш — увімкни перемикач нижче", nn_was_off: "🔕 Ці повідомлення вже вимкнені",
-      tab_my: "Відгуки", my_h: "Мої відгуки", my_sub: "Вакансії, які тобі сподобались, і що з ними зараз", my_empty_h: "Тут поки порожньо", my_empty_p: "Натисни ❤ на вакансії — і вона з'явиться тут", my_go: "Гортати вакансії",
+      nn_b: "Нові вакансії в моєму місті", nn_s: "Повідомлення, коли в {city} з'являться нові", nn_offd: "🔕 Вимкнено: про нові вакансії більше не писатимемо. Передумаєш: увімкни перемикач нижче", nn_was_off: "🔕 Ці повідомлення вже вимкнені",
+      tab_my: "Відгуки", my_h: "Мої відгуки", my_sub: "Вакансії, які тобі сподобались, і що з ними зараз", my_empty_h: "Тут поки порожньо", my_empty_p: "Натисни ❤ на вакансії, і вона з'явиться тут", my_go: "Гортати вакансії",
       s_waiting: "⏳ Розглядаємо", s_contacted: "📞 Ми з тобою зв'язались", s_rejected: "❌ Цього разу не підійшло", s_invited: "💌 Тебе запрошують знову", s_closed: "🔒 Вакансію вже закрито",
       r_polish: "потрібна польська мова", r_experience: "потрібен досвід", r_filled: "на цю вакансію вже знайшли людину", r_schedule: "не підійшов графік або вік",
-      relike: "🔁 Відгукнутися ще раз", relike_hint: "Онови анкету (фото, «про себе», мови) — і зможеш відгукнутися ще раз", relike_used: "Другу спробу вже використано", relike_done: "🔁 Готово! Ми знову розглянемо тебе на цю вакансію",
-      e_profile_unchanged: "Спершу онови анкету: фото, «про себе», мови чи роботу", e_relike_used: "Другу спробу вже використано", e_not_rejected: "Цей відгук ще розглядають", e_paused: "Спершу увімкни анкету в профілі",
+      relike: "🔁 Відгукнутися ще раз", relike_hint: "Онови анкету (фото, \"про себе\", мови), і зможеш відгукнутися ще раз", relike_used: "Другу спробу вже використано", relike_done: "🔁 Готово! Ми знову розглянемо тебе на цю вакансію",
+      e_profile_unchanged: "Спершу онови анкету: фото, \"про себе\", мови чи роботу", e_relike_used: "Другу спробу вже використано", e_not_rejected: "Цей відгук ще розглядають", e_paused: "Спершу увімкни анкету в профілі",
       my_admin: "❤️ Мої відгуки",
-      ivt_card_h: "Приведи друга — обох помітять раніше", ivt_card_p: "⚡ Пріоритет на 7 днів тобі й другу: ваші відгуки переглядають раніше за інших", ivt_btn: "🎁 Запросити друга",
+      ivt_card_h: "Приведи друга: обох помітять раніше", ivt_card_p: "⚡ Пріоритет на 7 днів тобі й другу: ваші відгуки переглядають раніше за інших", ivt_btn: "🎁 Запросити друга",
       ivt_card2_h: "Хочеш довше? +7 днів за друга", ivt_have: "Запрошено: {n}", ivt_again: "🎁 Запросити ще",
       ivt_h: "Клич своїх 🤝", ivt_sub: "Разом шукати роботу веселіше. І помітять вас раніше",
-      ivt_l1: "1 друг", ivt_l1s: "⚡ Пріоритет на 7 днів вам обом. І ще +7 за кожного наступного", ivt_l3: "3 друзі", ivt_l3s: "Значок «Свій» в анкеті назавжди", ivt_l5: "5 друзів", ivt_l5s: "«Легенда»: корона й золота рамка анкети назавжди",
+      ivt_l1: "1 друг", ivt_l1s: "⚡ Пріоритет на 7 днів вам обом. І ще +7 за кожного наступного", ivt_l3: "3 друзі", ivt_l3s: "Значок \"Свій\" в анкеті назавжди", ivt_l5: "5 друзів", ivt_l5s: "\"Легенда\": корона й золота рамка анкети назавжди",
       ivt_more: "Гроші за друзів", ivt_more_s: "Акції від фірм та умови", ivt_rules: "Умови",
       of_taxi: "Друг піде водієм таксі? По 100 zł вам обом", of_taxi_s: "Після 2 тижнів його роботи, коли фірма їх підтвердить",
-      ivt_r1: "Друг має бути тут уперше, заповнити анкету й добре погортати вакансії. Тоді ⚡ увімкнеться вам обом", ivt_r2: "Дні пріоритету додаються, найбільше — 28 днів наперед", ivt_pend: "⏳ Уже тут, ще гортають: {n}",
-      ivt_send: "✈️ Надіслати другу", ivt_copy: "🔗 Скопіювати посилання", ivt_copied: "🔗 Скопійовано! Встав у чат із другом", ivt_copy_no: "Скопіюй посилання вручну — воно над кнопками",
-      ivt_text: "Шукаю роботу в GroszykWork: гортаєш вакансії, як анкети, і ставиш ❤️. Заходь за моїм посиланням — нам обом дадуть ⚡ Пріоритет на 7 днів",
-      shr_h: "Відгук полетів!", shr_p: "Показати твою анкету роботодавцю? Тоді тобі відповідять швидше. Він побачить ім'я, вік, фото, мови, «Про себе» й рейтинг від роботодавців, а телефон, нік і CV — коли візьме анкету в роботу. Дозвіл діє й для наступних ❤️, вимкнути можна в профілі.",
+      ivt_r1: "Друг має бути тут уперше, заповнити анкету й добре погортати вакансії. Тоді ⚡ увімкнеться вам обом", ivt_r2: "Дні пріоритету додаються, найбільше: 28 днів наперед", ivt_pend: "⏳ Уже тут, ще гортають: {n}",
+      ivt_send: "✈️ Надіслати другу", ivt_copy: "🔗 Скопіювати посилання", ivt_copied: "🔗 Скопійовано! Встав у чат із другом", ivt_copy_no: "Скопіюй посилання вручну, воно над кнопками",
+      ivt_text: "Шукаю роботу в GroszykWork: гортаєш вакансії, як анкети, і ставиш ❤️. Заходь за моїм посиланням, нам обом дадуть ⚡ Пріоритет на 7 днів",
+      shr_h: "Відгук полетів!", shr_p: "Показати твою анкету роботодавцю? Тоді тобі відповідять швидше. Він побачить ім'я, вік, фото, мови, \"Про себе\" й рейтинг від роботодавців, а телефон, нік і CV, коли візьме анкету в роботу. Дозвіл діє й для наступних ❤️, вимкнути можна в профілі.",
       shr_yes: "👔 Так, показати", shr_no: "Ні, дякую", shr_ok: "✅ Роботодавець уже бачить твою анкету", shr_wait: "✅ Записали! Передамо анкету роботодавцю", shr_b: "Показувати роботодавцям", shr_s: "Після ❤️ анкета одразу йде роботодавцю",
-      tel_h: "Додай номер — візьмуть швидше", tel_p: "Так фірма зможе тобі подзвонити, і візьмуть швидше. Одна кнопка — номер підставиться сам. Фірма побачить його, коли візьме анкету в роботу.", tel_no: "Пізніше", tel_po: "Так ми зможемо тобі подзвонити, і роботу знайдеш швидше. Одна кнопка — номер підставиться сам.",
+      tel_h: "Додай номер: візьмуть швидше", tel_p: "Так фірма зможе тобі подзвонити, і візьмуть швидше. Одна кнопка: номер підставиться сам. Фірма побачить його, коли візьме анкету в роботу.", tel_no: "Пізніше", tel_po: "Так ми зможемо тобі подзвонити, і роботу знайдеш швидше. Одна кнопка: номер підставиться сам.",
       ivta_h: "Відгук полетів!", ivta_p: "Ми скоро з тобою зв'яжемось. Хочеш, щоб твої відгуки переглядали раніше за інших? Поклич друга: вам обом ⚡ Пріоритет на 7 днів", ivta_no: "Гортати далі",
       rw_fr_h: "Подарунок твій!", rw_fr_p: "⚡ Пріоритет увімкнено на 7 днів: твої відгуки переглядають раніше за інших. Твій друг отримав стільки ж",
-      rw_in_h: "Друг уже з нами!", rw_in_p: "⚡ Пріоритет діє ще {t}. Саме час поставити ❤️", rw_3_h: "Тепер ти 🔥 «Свій»!", rw_3_p: "Значок уже в твоїй анкеті, і він назавжди. ⚡ Пріоритет діє ще {t}",
-      rw_5_h: "Ти — 👑 «Легенда»!", rw_5_p: "Корона й золота рамка вже в твоїй анкеті, назавжди. ⚡ Пріоритет діє ще {t}", rw_ok: "🔥 Гортати вакансії",
+      rw_in_h: "Друг уже з нами!", rw_in_p: "⚡ Пріоритет діє ще {t}. Саме час поставити ❤️", rw_3_h: "Тепер ти 🔥 \"Свій\"!", rw_3_p: "Значок уже в твоїй анкеті, і він назавжди. ⚡ Пріоритет діє ще {t}",
+      rw_5_h: "Ти тепер 👑 \"Легенда\"!", rw_5_p: "Корона й золота рамка вже в твоїй анкеті, назавжди. ⚡ Пріоритет діє ще {t}", rw_ok: "🔥 Гортати вакансії",
       prio_h: "Ти в пріоритеті", prio_p: "Твої відгуки зараз переглядають раніше за інших", prio_left: "залишилось", prio_dh: "{d} дн {h} год", prio_hm: "{h} год {m} хв",
       hid_h: "Анкета на перевірці", hid_ok: "Перевіряємо. Усі твої ❤️ збережено, робити нічого не треба.", hid_st: "На перевірці",
       fix_h: "Онови, будь ласка, анкету", fix_b: "✏️ Виправити", fix_ok: "Дякуємо! Передали на перевірку 🙌", liked_hid: "❤️ Збережено! Надішлемо, щойно перевіримо анкету",
-      fx_photo: "Зміни фото на таке, де добре видно обличчя.", fx_about: "Допиши кілька слів «Про себе»: досвід, коли можеш працювати.", fx_phone: "Додай номер телефону, щоб ми могли швидко тобі подзвонити.",
-      fx_name: "Перевір ім'я та вік: вони мають бути справжніми.", fx_any: "Перевір, чи все правильно: фото, ім'я, вік, «Про себе».",
+      fx_photo: "Зміни фото на таке, де добре видно обличчя.", fx_about: "Допиши кілька слів \"Про себе\": досвід, коли можеш працювати.", fx_phone: "Додай номер телефону, щоб ми могли швидко тобі подзвонити.",
+      fx_name: "Перевір ім'я та вік: вони мають бути справжніми.", fx_any: "Перевір, чи все правильно: фото, ім'я, вік, \"Про себе\".",
       ban_h: "Доступ закрито", ban_t: "До {d} вакансії недоступні.", ban_f: "Вакансії більше недоступні.", ban_r: "Причина: {r}", ban_x: "Закрити",
       bn_spam: "спам", bn_rude: "грубе спілкування", bn_fake: "несправжня анкета",
       b_prio: "⚡ Пріоритет", b_3: "🔥 Свій", b_5: "👑 Легенда", e_not_registered: "Спершу заповни анкету",
     },
     pl: {
-      loading: "Ładowanie…", intro_wait: "Szukamy dla Ciebie pracy", load_job: "Ładujemy ofertę…", nogram_h: "Otwórz przez Telegram", nogram_p: "To mini-aplikacja bota @GroszykWorkBot. Otwórz bota i naciśnij „Otwórz”.", nogram_b: "Przejdź do bota",
+      loading: "Ładowanie...", intro_wait: "Szukamy dla Ciebie pracy", load_job: "Ładujemy ofertę...", nogram_h: "Otwórz przez Telegram", nogram_p: "To mini-aplikacja bota @GroszykWorkBot. Otwórz bota i naciśnij \"Otwórz\".", nogram_b: "Przejdź do bota",
       err_h: "Nie udało się załadować", retry: "Spróbuj ponownie",
-      hero_h: "Znajdź pracę w Polsce", hero_p: "Przeglądaj oferty jak profile. Podoba się — kliknij ❤, a my się z Tobą skontaktujemy.",
-      s1b: "Profil w 1–2 minuty", s1s: "Imię, wiek, miasto, zdjęcie i kilka słów o sobie",
-      s2b: "Przeglądaj oferty", s2s: "W prawo — chcę, w lewo — dalej. Masz pytanie — pisz od razu",
+      hero_h: "Znajdź pracę w Polsce", hero_p: "Przeglądaj oferty jak profile. Podoba się? Kliknij ❤, a my się z Tobą skontaktujemy.",
+      s1b: "Profil w 1-2 minuty", s1s: "Imię, wiek, miasto, zdjęcie i kilka słów o sobie",
+      s2b: "Przeglądaj oferty", s2s: "W prawo: chcę, w lewo: dalej. Masz pytanie? Pisz od razu",
       s3b: "Skontaktujemy się", s3s: "Twój profil zobaczą dopiero, gdy polubisz ofertę",
       start: "Zgadzam się, zaczynamy", consent: "Klikając, zgadzasz się na przetwarzanie danych. Profil możesz wyłączyć w ustawieniach.",
       form_h: "Twój profil", form_sub: "Jedna strona i możesz przeglądać oferty", edit_h: "Edytuj profil", edit_sub: "Zmień, co trzeba, i zapisz",
       photo_b: "Zdjęcie z twarzą", photo_s: "Z galerii lub aparatu. Widzi je tylko pracodawca", photo_ch: "Kliknij, aby zmienić zdjęcie",
       name: "Imię", age: "Wiek", langs_l: "Jakimi językami mówisz", cats_l: "Jakiej pracy szukasz", city_l: "Miasto", city_other: "Inne ✍️", city_ph: "Wpisz swoje miasto",
       phone_l: "Telefon", phone_share: "📱 Udostępnij numer", phone_tg: "✓ z Telegrama", phone_hint: "Nieobowiązkowe, ale tak szybciej się z Tobą skontaktujemy", phone_rm: "Usuń",
-      phone_saved: "📱 Numer zapisany", phone_wait: "Numer wysłany do bota — zaraz się pojawi", phone_old: "Zaktualizuj Telegram, aby udostępnić numer",
-      save_first: "Zapisz i przeglądaj", save: "Zapisz", saving: "Zapisuję…", saved: "✅ Profil zapisany",
-      e_bad_name: "Wpisz imię — od 2 do 40 liter", e_too_young: "Przepraszamy, pracować można od 16 lat", e_bad_age: "Podaj wiek liczbą, od 16 do 80",
+      phone_saved: "📱 Numer zapisany", phone_wait: "Numer wysłany do bota, zaraz się pojawi", phone_old: "Zaktualizuj Telegram, aby udostępnić numer",
+      save_first: "Zapisz i przeglądaj", save: "Zapisz", saving: "Zapisuję...", saved: "✅ Profil zapisany",
+      e_bad_name: "Wpisz imię: od 2 do 40 liter", e_too_young: "Przepraszamy, pracować można od 16 lat", e_bad_age: "Podaj wiek liczbą, od 16 do 80",
       e_need_levels: "Wybierz poziom dla każdego języka", e_bad_other_lang: "Napisz, jaki to język (od 2 do 30 liter)",
       langs_hint: "Wybierz języki i poziom każdego: firmy patrzą na to najpierw", lv_of: "{l}: poziom", lv_other: "Inny język, jaki?", lv_other_ph: "Np.: Niemiecki",
       lv_legend: "A1-A2: kilka zdań · B1-B2: mówię w pracy · C1-C2: swobodnie, jak ojczysty", lv_add: "🗣 Dodaj poziom języków",
       lvq_h: "🗣 Dodaj poziom języków", lvq_p: "Firmy patrzą na to najpierw: z poziomem szybciej Cię zatrudnią", lvq_save: "Zapisz", lvq_later: "Później", lvq_ok: "✅ Poziom języków zapisany",
       p_from: "Polski od {l}", en_from: "Angielski od {l}",
       e_bad_languages: "Wybierz co najmniej jeden język", e_bad_categories: "Wybierz co najmniej jedną pracę", e_bad_city: "Podaj miasto", e_need_photo: "Dodaj zdjęcie z twarzą",
-      e_need_consent: "Potrzebna jest zgoda na przetwarzanie danych", e_photo_big: "Zdjęcie jest za duże — wybierz inne", e_photo_type: "To nie wygląda na zdjęcie — wybierz inne",
-      e_photo_bad: "To nie wygląda na zdjęcie — wybierz inne", e_photo_read: "Nie udało się otworzyć zdjęcia — wybierz inne",
-      e_net: "Brak połączenia — spróbuj ponownie", e_auth: "Sesja wygasła — zamknij aplikację i otwórz ponownie", e_server: "Coś poszło nie tak — spróbuj ponownie",
+      e_need_consent: "Potrzebna jest zgoda na przetwarzanie danych", e_photo_big: "Zdjęcie jest za duże, wybierz inne", e_photo_type: "To nie wygląda na zdjęcie, wybierz inne",
+      e_photo_bad: "To nie wygląda na zdjęcie, wybierz inne", e_photo_read: "Nie udało się otworzyć zdjęcia, wybierz inne",
+      e_net: "Brak połączenia: spróbuj ponownie", e_auth: "Sesja wygasła: zamknij aplikację i otwórz ponownie", e_server: "Coś poszło nie tak, spróbuj ponownie",
       tab_jobs: "Oferty", tab_profile: "Profil",
       f_all: "🌍 Wszystkie oferty", f_city: "📍 Moje miasto", f_title: "Co pokazywać", f_cat: "Albo jedna kategoria (we wszystkich miastach)",
-      rep: "🔁 Jeszcze raz", rep_bar: "🔁 Brak nowych — to pominięte wcześniej",
+      rep: "🔁 Jeszcze raz", rep_bar: "🔁 Brak nowych: to pominięte wcześniej",
       nnq_h: "Nowe oferty na razie się skończyły 🙌", nnq_p: "Chcesz, żeby Groszyk napisał, gdy w {city} pojawią się nowe? A na razie możesz jeszcze raz zobaczyć pominięte.", nnq_yes: "🔔 Tak, powiadom", nnq_no: "Nie teraz", nnq_s: "Wyłączysz to w każdej chwili w Profilu", more: "ℹ️ Szczegóły", st_yes: "CHCĘ", st_no: "DALEJ",
-      liked: "❤️ Super! Wkrótce się z Tobą skontaktujemy", repeats: "Na razie brak nowych ofert — pokazuję pominięte jeszcze raz",
-      empty_h: "Na razie to wszystkie oferty 🙌", empty_p: "Groszyk już szuka nowych — gdy się pojawią, znajdziesz je tutaj. Zajrzyj trochę później!", empty_f: "{f}: na razie to wszystko — pokazuję wszystkie oferty",
+      liked: "❤️ Super! Wkrótce się z Tobą skontaktujemy", repeats: "Na razie brak nowych ofert, pokazuję pominięte jeszcze raz",
+      empty_h: "Na razie to wszystkie oferty 🙌", empty_p: "Groszyk już szuka nowych, gdy się pojawią, znajdziesz je tutaj. Zajrzyj trochę później!", empty_f: "{f}: na razie to wszystko, pokazuję wszystkie oferty",
       paused_h: "Profil wyłączony", paused_p: "Gdy jest wyłączony, nie dostajesz ofert ani wiadomości", paused_on: "▶️ Włącz profil",
       d_desc: "O pracy", d_todo: "Co robić", d_offer: "Co oferują", d_req: "Wymagania", ask: "💬 Zadaj pytanie",
       c_uop: "Umowa o pracę", c_zlecenie: "Umowa zlecenie", c_b2b: "B2B", c_none: "Bez umowy",
       p_none: "Polski niepotrzebny", h_yes: "🏠 Jest zakwaterowanie", h_no: "Bez zakwaterowania",
-      q_h: "Pytanie o ofertę", q_for: "O „{t}”. Odpowiedź przyjdzie na czat z botem",
+      q_h: "Pytanie o ofertę", q_for: "O \"{t}\". Odpowiedź przyjdzie na czat z botem",
       q1: "Czy jest zakwaterowanie?", q2: "Kiedy można zacząć?", q3: "Czy potrzebny jest polski?", q4: "Jak płacą?",
-      q_ph: "Napisz swoje pytanie…", q_send: "Wyślij", q_sent: "💬 Wysłano! Odpowiedź przyjdzie na czat z botem", q_empty: "Napisz pytanie 🙂",
-      e_bad_question: "Pytanie — od 2 do 500 znaków", e_too_many_open: "Masz już 5 pytań bez odpowiedzi — poczekaj na odpowiedź",
-      e_too_many_today: "Na dziś wystarczy pytań — spróbuj jutro", e_bad_vacancy: "Tej oferty już nie ma",
+      q_ph: "Napisz swoje pytanie...", q_send: "Wyślij", q_sent: "💬 Wysłano! Odpowiedź przyjdzie na czat z botem", q_empty: "Napisz pytanie 🙂",
+      e_bad_question: "Pytanie: od 2 do 500 znaków", e_too_many_open: "Masz już 5 pytań bez odpowiedzi, poczekaj na odpowiedź",
+      e_too_many_today: "Na dziś wystarczy pytań, spróbuj jutro", e_bad_vacancy: "Tej oferty już nie ma",
       pr_active: "Profil aktywny", pr_paused: "Profil wyłączony", pr_langs: "Języki", pr_cats: "Szukam", pr_phone: "Telefon", pr_settings: "Ustawienia",
-      bc_b: "Wiadomości", bc_s: "Nowości i pilne oferty", on_b: "Profil włączony", on_s: "Wyłączysz — nie dostaniesz ofert ani wiadomości", lang_b: "Język", edit: "Edytuj profil",
-      about_l: "O sobie", about_hint: "2–3 rzeczy o Tobie: doświadczenie, co umiesz, kiedy możesz pracować. To pierwsze, co czyta pracodawca", about_ph: "Np.: mam prawo jazdy, doświadczenie w magazynie, szybko się uczę", e_bad_about: "Za długo — do 300 znaków", e_need_about: "Napisz kilka słów o sobie — co najmniej 20 znaków",
-      cv_l: "CV", cv_opt: "(jeśli masz)", cv_add: "📎 Dodaj CV", cv_hint: "PDF, Word lub zdjęcie, do 4 MB. Pracodawca zobaczy je, gdy zajmie się Twoim profilem", cv_rm: "Usuń", cv_ch: "Zmień", cv_ok: "📎 CV dodane", cv_off: "CV usunięte", cv_wait: "Wysyłam CV…", cv_later: "Zapisze się razem z profilem", cv_fail: "Profil zapisany, ale CV nie. {e}. Dodaj je jeszcze raz w Profilu",
-      e_cv_big: "CV jest za duże — do 4 MB", e_cv_type: "Pasuje PDF, Word (.doc, .docx) lub zdjęcie", e_cv_bad: "Nie udało się otworzyć pliku — wybierz inny", e_too_big: "Plik jest za duży — wybierz mniejszy", e_not_registered: "Najpierw wypełnij profil",
+      bc_b: "Wiadomości", bc_s: "Nowości i pilne oferty", on_b: "Profil włączony", on_s: "Wyłączysz: nie dostaniesz ofert ani wiadomości", lang_b: "Język", edit: "Edytuj profil",
+      about_l: "O sobie", about_hint: "2-3 rzeczy o Tobie: doświadczenie, co umiesz, kiedy możesz pracować. To pierwsze, co czyta pracodawca", about_ph: "Np.: mam prawo jazdy, doświadczenie w magazynie, szybko się uczę", e_bad_about: "Za długo: do 300 znaków", e_need_about: "Napisz kilka słów o sobie, co najmniej 20 znaków",
+      cv_l: "CV", cv_opt: "(jeśli masz)", cv_add: "📎 Dodaj CV", cv_hint: "PDF, Word lub zdjęcie, do 4 MB. Pracodawca zobaczy je, gdy zajmie się Twoim profilem", cv_rm: "Usuń", cv_ch: "Zmień", cv_ok: "📎 CV dodane", cv_off: "CV usunięte", cv_wait: "Wysyłam CV...", cv_later: "Zapisze się razem z profilem", cv_fail: "Profil zapisany, ale CV nie. {e}. Dodaj je jeszcze raz w Profilu",
+      e_cv_big: "CV jest za duże, do 4 MB", e_cv_type: "Pasuje PDF, Word (.doc, .docx) lub zdjęcie", e_cv_bad: "Nie udało się otworzyć pliku, wybierz inny", e_too_big: "Plik jest za duży, wybierz mniejszy", e_not_registered: "Najpierw wypełnij profil",
       pr_about: "O sobie", about_add: "✍️ Dodaj",
       sex_l: "Płeć", sex_f: "👩 Kobieta", sex_m: "👨 Mężczyzna", sex_x: "Nie podaję", sex_hint: "Niektóre firmy szukają tylko kobiet albo tylko mężczyzn. Pokażemy to, co Ci pasuje", e_bad_sex: "Wybierz jedną opcję",
       sxq_h: "Jedno krótkie pytanie", sxq_f: "👩 Jestem kobietą", sxq_m: "👨 Jestem mężczyzną", sxq_ok: "✅ Gotowe! Pokazujemy pracę dla Ciebie",
@@ -172,82 +172,82 @@
       pv_btn: "👁 Jak widzi mnie pracodawca", pv_h: "Tak widzi Cię pracodawca", pv_sub: "Ten profil dostaje pracodawca, gdy naciśniesz ❤ przy jego ofercie",
       pv_age: "{n} l.", pv_langs: "Języki", pv_cats: "Szuka", pv_city: "Miasto", pv_phone: "Telefon", pv_nophone: "nie podano", pv_nonick: "bez @nicku", pv_close: "Zamknij",
       nn_btn: "🔔 Powiadom o nowych ofertach", nn_on: "🔔 Napiszemy, gdy w {city} pojawią się nowe oferty", nn_done: "✅ Gotowe! Napiszemy, gdy w {city} pojawią się nowe oferty",
-      nn_b: "Nowe oferty w moim mieście", nn_s: "Powiadomienie, gdy w {city} pojawią się nowe", nn_offd: "🔕 Wyłączone — nie będziemy już pisać o nowych ofertach. Zmienisz zdanie — włącz przełącznik poniżej", nn_was_off: "🔕 Te powiadomienia są już wyłączone",
-      tab_my: "Zgłoszenia", my_h: "Moje zgłoszenia", my_sub: "Oferty, które Ci się spodobały, i co się z nimi dzieje", my_empty_h: "Na razie pusto", my_empty_p: "Naciśnij ❤ przy ofercie — pojawi się tutaj", my_go: "Przeglądaj oferty",
+      nn_b: "Nowe oferty w moim mieście", nn_s: "Powiadomienie, gdy w {city} pojawią się nowe", nn_offd: "🔕 Wyłączone: nie będziemy już pisać o nowych ofertach. Zmienisz zdanie: włącz przełącznik poniżej", nn_was_off: "🔕 Te powiadomienia są już wyłączone",
+      tab_my: "Zgłoszenia", my_h: "Moje zgłoszenia", my_sub: "Oferty, które Ci się spodobały, i co się z nimi dzieje", my_empty_h: "Na razie pusto", my_empty_p: "Naciśnij ❤ przy ofercie, pojawi się tutaj", my_go: "Przeglądaj oferty",
       s_waiting: "⏳ Rozpatrujemy", s_contacted: "📞 Skontaktowaliśmy się z Tobą", s_rejected: "❌ Tym razem się nie udało", s_invited: "💌 Zapraszamy ponownie", s_closed: "🔒 Oferta jest już zamknięta",
       r_polish: "potrzebny jest język polski", r_experience: "potrzebne jest doświadczenie", r_filled: "na tę ofertę już znaleziono osobę", r_schedule: "nie pasuje grafik lub wiek",
-      relike: "🔁 Zgłoś się ponownie", relike_hint: "Zaktualizuj profil (zdjęcie, „O sobie”, języki) — i zgłoś się ponownie", relike_used: "Druga próba już wykorzystana", relike_done: "🔁 Gotowe! Rozpatrzymy Cię ponownie",
-      e_profile_unchanged: "Najpierw zaktualizuj profil: zdjęcie, „O sobie”, języki lub pracę", e_relike_used: "Druga próba już wykorzystana", e_not_rejected: "To zgłoszenie jest jeszcze rozpatrywane", e_paused: "Najpierw włącz profil",
+      relike: "🔁 Zgłoś się ponownie", relike_hint: "Zaktualizuj profil (zdjęcie, \"O sobie\", języki), i zgłoś się ponownie", relike_used: "Druga próba już wykorzystana", relike_done: "🔁 Gotowe! Rozpatrzymy Cię ponownie",
+      e_profile_unchanged: "Najpierw zaktualizuj profil: zdjęcie, \"O sobie\", języki lub pracę", e_relike_used: "Druga próba już wykorzystana", e_not_rejected: "To zgłoszenie jest jeszcze rozpatrywane", e_paused: "Najpierw włącz profil",
       my_admin: "❤️ Moje zgłoszenia",
-      ivt_card_h: "Zaproś znajomych — szybciej Was zauważą", ivt_card_p: "⚡ Priorytet na 7 dni dla Ciebie i zaproszonej osoby: Wasze zgłoszenia oglądamy wcześniej niż inne", ivt_btn: "🎁 Zaproś znajomych",
+      ivt_card_h: "Zaproś znajomych: szybciej Was zauważą", ivt_card_p: "⚡ Priorytet na 7 dni dla Ciebie i zaproszonej osoby: Wasze zgłoszenia oglądamy wcześniej niż inne", ivt_btn: "🎁 Zaproś znajomych",
       ivt_card2_h: "Chcesz dłużej? +7 dni za osobę", ivt_have: "Zaproszone osoby: {n}", ivt_again: "🎁 Zaproś kolejną osobę",
       ivt_h: "Zaproś swoich 🤝", ivt_sub: "Razem szuka się pracy weselej. I szybciej Was zauważą",
-      ivt_l1: "1 osoba", ivt_l1s: "⚡ Priorytet na 7 dni dla Was obojga. I +7 za każdą kolejną", ivt_l3: "3 osoby", ivt_l3s: "Odznaka „Swój” w profilu na zawsze", ivt_l5: "5 osób", ivt_l5s: "„Legenda”: korona i złota ramka profilu na zawsze",
+      ivt_l1: "1 osoba", ivt_l1s: "⚡ Priorytet na 7 dni dla Was obojga. I +7 za każdą kolejną", ivt_l3: "3 osoby", ivt_l3s: "Odznaka \"Swój\" w profilu na zawsze", ivt_l5: "5 osób", ivt_l5s: "\"Legenda\": korona i złota ramka profilu na zawsze",
       ivt_more: "Pieniądze za znajomych", ivt_more_s: "Promocje firm i zasady", ivt_rules: "Zasady",
       of_taxi: "Ktoś zostanie kierowcą taxi? Po 100 zł dla Was obojga", of_taxi_s: "Po 2 tygodniach jego pracy, gdy firma je potwierdzi",
       ivt_r1: "Zaproszona osoba musi być tu pierwszy raz, wypełnić profil i przejrzeć sporo ofert. Wtedy ⚡ włączy się Wam obojgu", ivt_r2: "Dni priorytetu się sumują, maksymalnie 28 dni do przodu", ivt_pend: "⏳ Już tu są, jeszcze przeglądają: {n}",
-      ivt_send: "✈️ Wyślij znajomym", ivt_copy: "🔗 Skopiuj link", ivt_copied: "🔗 Skopiowano! Wklej na czacie ze znajomym", ivt_copy_no: "Skopiuj link ręcznie — jest nad przyciskami",
-      ivt_text: "Szukam pracy w GroszykWork: przeglądasz oferty jak profile i dajesz ❤️. Wejdź z mojego linku — oboje dostaniemy ⚡ Priorytet na 7 dni",
-      shr_h: "Zgłoszenie wysłane!", shr_p: "Pokazać Twój profil pracodawcy? Szybciej dostaniesz odpowiedź. Zobaczy imię, wiek, zdjęcie, języki, „O sobie” i ocenę od pracodawców, a telefon, nick i CV dopiero, gdy zajmie się profilem. Zgoda obejmie też kolejne ❤️, wyłączysz ją w profilu.",
+      ivt_send: "✈️ Wyślij znajomym", ivt_copy: "🔗 Skopiuj link", ivt_copied: "🔗 Skopiowano! Wklej na czacie ze znajomym", ivt_copy_no: "Skopiuj link ręcznie, jest nad przyciskami",
+      ivt_text: "Szukam pracy w GroszykWork: przeglądasz oferty jak profile i dajesz ❤️. Wejdź z mojego linku, oboje dostaniemy ⚡ Priorytet na 7 dni",
+      shr_h: "Zgłoszenie wysłane!", shr_p: "Pokazać Twój profil pracodawcy? Szybciej dostaniesz odpowiedź. Zobaczy imię, wiek, zdjęcie, języki, \"O sobie\" i ocenę od pracodawców, a telefon, nick i CV dopiero, gdy zajmie się profilem. Zgoda obejmie też kolejne ❤️, wyłączysz ją w profilu.",
       shr_yes: "👔 Tak, pokaż", shr_no: "Nie, dziękuję", shr_ok: "✅ Pracodawca widzi już Twój profil", shr_wait: "✅ Zapisane! Przekażemy profil pracodawcy", shr_b: "Pokazuj pracodawcom", shr_s: "Po ❤️ profil od razu trafia do pracodawcy",
-      tel_h: "Dodaj numer — szybciej Cię wezmą", tel_p: "Wtedy firma będzie mogła do Ciebie zadzwonić i szybciej Cię weźmie. Jeden przycisk — numer wpisze się sam. Firma zobaczy go, gdy zajmie się Twoim profilem.", tel_no: "Później", tel_po: "Wtedy będziemy mogli do Ciebie zadzwonić i szybciej znajdziesz pracę. Jeden przycisk — numer wpisze się sam.",
+      tel_h: "Dodaj numer: szybciej Cię wezmą", tel_p: "Wtedy firma będzie mogła do Ciebie zadzwonić i szybciej Cię weźmie. Jeden przycisk: numer wpisze się sam. Firma zobaczy go, gdy zajmie się Twoim profilem.", tel_no: "Później", tel_po: "Wtedy będziemy mogli do Ciebie zadzwonić i szybciej znajdziesz pracę. Jeden przycisk: numer wpisze się sam.",
       ivta_h: "Zgłoszenie wysłane!", ivta_p: "Wkrótce się z Tobą skontaktujemy. Chcesz, żeby Twoje zgłoszenia oglądano wcześniej niż inne? Zaproś znajomych: oboje dostaniecie ⚡ Priorytet na 7 dni", ivta_no: "Przeglądaj dalej",
       rw_fr_h: "Prezent jest Twój!", rw_fr_p: "⚡ Priorytet włączony na 7 dni: Twoje zgłoszenia oglądamy wcześniej niż inne. Osoba, która Cię zaprosiła, dostała tyle samo",
-      rw_in_h: "Znajomy już jest z nami!", rw_in_p: "⚡ Priorytet działa jeszcze {t}. To dobry moment na ❤️", rw_3_h: "Masz odznakę 🔥 „Swój”!", rw_3_p: "Jest już w Twoim profilu, na zawsze. ⚡ Priorytet działa jeszcze {t}",
-      rw_5_h: "Masz tytuł 👑 „Legenda”!", rw_5_p: "Korona i złota ramka są już w Twoim profilu, na zawsze. ⚡ Priorytet działa jeszcze {t}", rw_ok: "🔥 Przeglądaj oferty",
+      rw_in_h: "Znajomy już jest z nami!", rw_in_p: "⚡ Priorytet działa jeszcze {t}. To dobry moment na ❤️", rw_3_h: "Masz odznakę 🔥 \"Swój\"!", rw_3_p: "Jest już w Twoim profilu, na zawsze. ⚡ Priorytet działa jeszcze {t}",
+      rw_5_h: "Masz tytuł 👑 \"Legenda\"!", rw_5_p: "Korona i złota ramka są już w Twoim profilu, na zawsze. ⚡ Priorytet działa jeszcze {t}", rw_ok: "🔥 Przeglądaj oferty",
       prio_h: "Masz priorytet", prio_p: "Twoje zgłoszenia oglądamy teraz wcześniej niż inne", prio_left: "zostało", prio_dh: "{d} dni {h} godz.", prio_hm: "{h} godz. {m} min",
       hid_h: "Profil jest sprawdzany", hid_ok: "Sprawdzamy. Wszystkie Twoje ❤️ są zapisane, nic nie musisz robić.", hid_st: "Sprawdzamy profil",
       fix_h: "Zaktualizuj, proszę, profil", fix_b: "✏️ Popraw", fix_ok: "Dziękujemy! Przekazane do sprawdzenia 🙌", liked_hid: "❤️ Zapisane! Wyślemy, gdy tylko sprawdzimy profil",
-      fx_photo: "Zmień zdjęcie na takie, na którym dobrze widać twarz.", fx_about: "Napisz kilka słów w polu „O sobie”: doświadczenie, kiedy możesz pracować.", fx_phone: "Dodaj numer telefonu, żebyśmy mogli szybko zadzwonić.",
-      fx_name: "Sprawdź imię i wiek: muszą być prawdziwe.", fx_any: "Sprawdź, czy wszystko się zgadza: zdjęcie, imię, wiek, „O sobie”.",
+      fx_photo: "Zmień zdjęcie na takie, na którym dobrze widać twarz.", fx_about: "Napisz kilka słów w polu \"O sobie\": doświadczenie, kiedy możesz pracować.", fx_phone: "Dodaj numer telefonu, żebyśmy mogli szybko zadzwonić.",
+      fx_name: "Sprawdź imię i wiek: muszą być prawdziwe.", fx_any: "Sprawdź, czy wszystko się zgadza: zdjęcie, imię, wiek, \"O sobie\".",
       ban_h: "Dostęp zablokowany", ban_t: "Do {d} oferty są niedostępne.", ban_f: "Oferty nie są już dostępne.", ban_r: "Powód: {r}", ban_x: "Zamknij",
       bn_spam: "spam", bn_rude: "obraźliwe wiadomości", bn_fake: "nieprawdziwy profil",
       b_prio: "⚡ Priorytet", b_3: "🔥 Swój", b_5: "👑 Legenda", e_not_registered: "Najpierw wypełnij profil",
     },
     en: {
-      loading: "Loading…", intro_wait: "Finding you a job", load_job: "Loading the job…", nogram_h: "Open via Telegram", nogram_p: "This is the mini app of @GroszykWorkBot. Open the bot and tap “Open”.", nogram_b: "Go to the bot",
+      loading: "Loading...", intro_wait: "Finding you a job", load_job: "Loading the job...", nogram_h: "Open via Telegram", nogram_p: "This is the mini app of @GroszykWorkBot. Open the bot and tap \"Open\".", nogram_b: "Go to the bot",
       err_h: "Couldn't load", retry: "Try again",
-      hero_h: "Find a job in Poland", hero_p: "Swipe jobs like profiles. Like one — tap ❤ and we'll get in touch.",
-      s1b: "Profile in 1–2 minutes", s1s: "Name, age, city, a photo and a few words about you",
-      s2b: "Swipe through jobs", s2s: "Right — I want it, left — next. Got a question — ask right away",
+      hero_h: "Find a job in Poland", hero_p: "Swipe jobs like profiles. Like one? Tap ❤ and we'll get in touch.",
+      s1b: "Profile in 1-2 minutes", s1s: "Name, age, city, a photo and a few words about you",
+      s2b: "Swipe through jobs", s2s: "Right: I want it, left: next. Got a question? Ask right away",
       s3b: "We'll get in touch", s3s: "Your profile is only seen when you like a job",
       start: "I agree, let's start", consent: "By tapping, you agree to the processing of your data. You can turn your profile off in settings.",
       form_h: "Your profile", form_sub: "One page, then you can swipe jobs", edit_h: "Edit profile", edit_sub: "Change what you need and save",
       photo_b: "Photo with your face", photo_s: "From gallery or camera. Only the employer sees it", photo_ch: "Tap to change the photo",
       name: "Name", age: "Age", langs_l: "Languages you speak", cats_l: "What job are you looking for", city_l: "City", city_other: "Other ✍️", city_ph: "Type your city",
       phone_l: "Phone", phone_share: "📱 Share phone number", phone_tg: "✓ from Telegram", phone_hint: "Optional, but we'll reach you faster", phone_rm: "Remove",
-      phone_saved: "📱 Number saved", phone_wait: "Number sent to the bot — it'll appear in a moment", phone_old: "Update Telegram to share your number",
-      save_first: "Save and start swiping", save: "Save", saving: "Saving…", saved: "✅ Profile saved",
-      e_bad_name: "Enter your name — 2 to 40 letters", e_too_young: "Sorry, you need to be at least 16", e_bad_age: "Enter your age as a number, 16 to 80",
+      phone_saved: "📱 Number saved", phone_wait: "Number sent to the bot, it'll appear in a moment", phone_old: "Update Telegram to share your number",
+      save_first: "Save and start swiping", save: "Save", saving: "Saving...", saved: "✅ Profile saved",
+      e_bad_name: "Enter your name: 2 to 40 letters", e_too_young: "Sorry, you need to be at least 16", e_bad_age: "Enter your age as a number, 16 to 80",
       e_need_levels: "Pick a level for each language", e_bad_other_lang: "Write which language it is (2 to 30 letters)",
       langs_hint: "Pick your languages and the level of each: employers look at this first", lv_of: "{l}: level", lv_other: "Other language, which one?", lv_other_ph: "E.g. German",
       lv_legend: "A1-A2: a few phrases · B1-B2: I can talk at work · C1-C2: fluent, like a native", lv_add: "🗣 Add language levels",
       lvq_h: "🗣 Add your language levels", lvq_p: "Employers look at this first: with levels you get hired faster", lvq_save: "Save", lvq_later: "Later", lvq_ok: "✅ Language levels saved",
       p_from: "Polish {l}+", en_from: "English {l}+",
       e_bad_languages: "Pick at least one language", e_bad_categories: "Pick at least one job", e_bad_city: "Enter your city", e_need_photo: "Add a photo with your face",
-      e_need_consent: "Consent to data processing is required", e_photo_big: "The photo is too big — pick another", e_photo_type: "That doesn't look like a photo — pick another",
-      e_photo_bad: "That doesn't look like a photo — pick another", e_photo_read: "Couldn't open the photo — pick another",
-      e_net: "No connection — try again", e_auth: "Session expired — close the app and open it again", e_server: "Something went wrong — try again",
+      e_need_consent: "Consent to data processing is required", e_photo_big: "The photo is too big, pick another", e_photo_type: "That doesn't look like a photo, pick another",
+      e_photo_bad: "That doesn't look like a photo, pick another", e_photo_read: "Couldn't open the photo, pick another",
+      e_net: "No connection: try again", e_auth: "Session expired: close the app and open it again", e_server: "Something went wrong, try again",
       tab_jobs: "Jobs", tab_profile: "Profile",
       f_all: "🌍 All jobs", f_city: "📍 My city", f_title: "What to show", f_cat: "Or one category (all cities)",
-      rep: "🔁 Again", rep_bar: "🔁 No new jobs — these you skipped",
+      rep: "🔁 Again", rep_bar: "🔁 No new jobs: these you skipped",
       nnq_h: "You've seen all the new jobs 🙌", nnq_p: "Want Groszyk to message you when new jobs appear in {city}? Meanwhile, you can look through the ones you skipped.", nnq_yes: "🔔 Yes, notify me", nnq_no: "Not now", nnq_s: "You can turn it off anytime in Profile", more: "ℹ️ Details", st_yes: "WANT", st_no: "NEXT",
-      liked: "❤️ Great! We'll get in touch soon", repeats: "No new jobs for now — showing skipped ones again",
-      empty_h: "That's all the jobs for now 🙌", empty_p: "Groszyk is already looking for new ones — once they appear, you'll find them here. Check back a bit later!", empty_f: "{f}: that's all for now — showing all jobs",
+      liked: "❤️ Great! We'll get in touch soon", repeats: "No new jobs for now, showing skipped ones again",
+      empty_h: "That's all the jobs for now 🙌", empty_p: "Groszyk is already looking for new ones, once they appear, you'll find them here. Check back a bit later!", empty_f: "{f}: that's all for now, showing all jobs",
       paused_h: "Profile is off", paused_p: "While it's off, you get no jobs or messages", paused_on: "▶️ Turn profile on",
       d_desc: "About the job", d_todo: "What you'll do", d_offer: "What they offer", d_req: "Requirements", ask: "💬 Ask a question",
       c_uop: "Employment contract (UoP)", c_zlecenie: "Umowa zlecenie", c_b2b: "B2B", c_none: "No contract",
       p_none: "No Polish needed", h_yes: "🏠 Housing provided", h_no: "No housing",
-      q_h: "Question about the job", q_for: "About “{t}”. The answer will come to your chat with the bot",
+      q_h: "Question about the job", q_for: "About \"{t}\". The answer will come to your chat with the bot",
       q1: "Is housing provided?", q2: "When can I start?", q3: "Is Polish required?", q4: "How do they pay?",
-      q_ph: "Type your question…", q_send: "Send", q_sent: "💬 Sent! The answer will come to your chat with the bot", q_empty: "Type a question 🙂",
-      e_bad_question: "A question is 2 to 500 characters", e_too_many_open: "You already have 5 unanswered questions — wait for an answer",
-      e_too_many_today: "That's enough questions for today — try tomorrow", e_bad_vacancy: "This job is no longer available",
+      q_ph: "Type your question...", q_send: "Send", q_sent: "💬 Sent! The answer will come to your chat with the bot", q_empty: "Type a question 🙂",
+      e_bad_question: "A question is 2 to 500 characters", e_too_many_open: "You already have 5 unanswered questions, wait for an answer",
+      e_too_many_today: "That's enough questions for today, try tomorrow", e_bad_vacancy: "This job is no longer available",
       pr_active: "Profile active", pr_paused: "Profile off", pr_langs: "Languages", pr_cats: "Looking for", pr_phone: "Phone", pr_settings: "Settings",
-      bc_b: "Messages", bc_s: "News and urgent jobs", on_b: "Profile on", on_s: "Turn it off — no jobs or messages", lang_b: "Language", edit: "Edit profile",
-      about_l: "About me", about_hint: "2–3 things about you: experience, skills, when you can work. It's the first thing an employer reads", about_ph: "E.g.: I have a driving licence, warehouse experience, I learn fast", e_bad_about: "Too long — up to 300 characters", e_need_about: "Write a few words about yourself — at least 20 characters",
-      cv_l: "CV", cv_opt: "(if you have one)", cv_add: "📎 Add a CV", cv_hint: "PDF, Word or a photo, up to 4 MB. The employer sees it once they take your profile on", cv_rm: "Remove", cv_ch: "Replace", cv_ok: "📎 CV added", cv_off: "CV removed", cv_wait: "Sending the CV…", cv_later: "Will be saved with your profile", cv_fail: "Your profile is saved, but the CV isn't. {e}. Add it again in Profile",
-      e_cv_big: "The CV is too big — up to 4 MB", e_cv_type: "PDF, Word (.doc, .docx) or a photo will do", e_cv_bad: "Couldn't open the file — choose another one", e_too_big: "The file is too big — choose a smaller one", e_not_registered: "Fill in your profile first",
+      bc_b: "Messages", bc_s: "News and urgent jobs", on_b: "Profile on", on_s: "Turn it off: no jobs or messages", lang_b: "Language", edit: "Edit profile",
+      about_l: "About me", about_hint: "2-3 things about you: experience, skills, when you can work. It's the first thing an employer reads", about_ph: "E.g.: I have a driving licence, warehouse experience, I learn fast", e_bad_about: "Too long: up to 300 characters", e_need_about: "Write a few words about yourself, at least 20 characters",
+      cv_l: "CV", cv_opt: "(if you have one)", cv_add: "📎 Add a CV", cv_hint: "PDF, Word or a photo, up to 4 MB. The employer sees it once they take your profile on", cv_rm: "Remove", cv_ch: "Replace", cv_ok: "📎 CV added", cv_off: "CV removed", cv_wait: "Sending the CV...", cv_later: "Will be saved with your profile", cv_fail: "Your profile is saved, but the CV isn't. {e}. Add it again in Profile",
+      e_cv_big: "The CV is too big, up to 4 MB", e_cv_type: "PDF, Word (.doc, .docx) or a photo will do", e_cv_bad: "Couldn't open the file, choose another one", e_too_big: "The file is too big, choose a smaller one", e_not_registered: "Fill in your profile first",
       pr_about: "About me", about_add: "✍️ Add",
       sex_l: "Gender", sex_f: "👩 Female", sex_m: "👨 Male", sex_x: "Prefer not to say", sex_hint: "Some companies look only for women or only for men. We'll show you what fits you", e_bad_sex: "Choose one option",
       sxq_h: "One quick question", sxq_f: "👩 I'm a woman", sxq_m: "👨 I'm a man", sxq_ok: "✅ Done! Showing jobs for you",
@@ -255,82 +255,82 @@
       pv_btn: "👁 How employers see me", pv_h: "This is how employers see you", pv_sub: "Employers get this profile when you tap ❤ on their job",
       pv_age: "{n} y.o.", pv_langs: "Languages", pv_cats: "Looking for", pv_city: "City", pv_phone: "Phone", pv_nophone: "not given", pv_nonick: "no @username", pv_close: "Close",
       nn_btn: "🔔 Notify me about new jobs", nn_on: "🔔 We'll message you when new jobs appear in {city}", nn_done: "✅ Done! We'll message you when new jobs appear in {city}",
-      nn_b: "New jobs in my city", nn_s: "A message when new jobs appear in {city}", nn_offd: "🔕 Turned off — we won't message you about new jobs. Changed your mind? Use the switch below", nn_was_off: "🔕 These messages are already off",
-      tab_my: "Applied", my_h: "My applications", my_sub: "Jobs you liked and what's happening with them", my_empty_h: "Nothing here yet", my_empty_p: "Tap ❤ on a job — it will appear here", my_go: "Browse jobs",
+      nn_b: "New jobs in my city", nn_s: "A message when new jobs appear in {city}", nn_offd: "🔕 Turned off: we won't message you about new jobs. Changed your mind? Use the switch below", nn_was_off: "🔕 These messages are already off",
+      tab_my: "Applied", my_h: "My applications", my_sub: "Jobs you liked and what's happening with them", my_empty_h: "Nothing here yet", my_empty_p: "Tap ❤ on a job, it will appear here", my_go: "Browse jobs",
       s_waiting: "⏳ Under review", s_contacted: "📞 We've contacted you", s_rejected: "❌ Didn't work out this time", s_invited: "💌 You're invited again", s_closed: "🔒 This job is already closed",
       r_polish: "Polish is required", r_experience: "experience is required", r_filled: "the position has already been filled", r_schedule: "the schedule or age doesn't fit",
-      relike: "🔁 Apply again", relike_hint: "Update your profile (photo, “About me”, languages) and you can apply again", relike_used: "Second try already used", relike_done: "🔁 Done! We'll consider you again",
-      e_profile_unchanged: "First update your profile: photo, “About me”, languages or jobs", e_relike_used: "Second try already used", e_not_rejected: "This application is still under review", e_paused: "First turn your profile on",
+      relike: "🔁 Apply again", relike_hint: "Update your profile (photo, \"About me\", languages) and you can apply again", relike_used: "Second try already used", relike_done: "🔁 Done! We'll consider you again",
+      e_profile_unchanged: "First update your profile: photo, \"About me\", languages or jobs", e_relike_used: "Second try already used", e_not_rejected: "This application is still under review", e_paused: "First turn your profile on",
       my_admin: "❤️ My applications",
-      ivt_card_h: "Bring a friend — get noticed sooner", ivt_card_p: "7 days of ⚡ Priority for you and your friend: your applications are seen before others", ivt_btn: "🎁 Invite a friend",
+      ivt_card_h: "Bring a friend: get noticed sooner", ivt_card_p: "7 days of ⚡ Priority for you and your friend: your applications are seen before others", ivt_btn: "🎁 Invite a friend",
       ivt_card2_h: "Want more? +7 days per friend", ivt_have: "Friends invited: {n}", ivt_again: "🎁 Invite another",
       ivt_h: "Bring your people 🤝", ivt_sub: "Job hunting is more fun together. And you both get noticed sooner",
-      ivt_l1: "1 friend", ivt_l1s: "7 days of ⚡ Priority for both of you. Plus 7 more for each next one", ivt_l3: "3 friends", ivt_l3s: "“Regular” badge in your profile for good", ivt_l5: "5 friends", ivt_l5s: "“Legend”: a crown and a gold profile frame for good",
+      ivt_l1: "1 friend", ivt_l1s: "7 days of ⚡ Priority for both of you. Plus 7 more for each next one", ivt_l3: "3 friends", ivt_l3s: "\"Regular\" badge in your profile for good", ivt_l5: "5 friends", ivt_l5s: "\"Legend\": a crown and a gold profile frame for good",
       ivt_more: "Cash for friends", ivt_more_s: "Company offers and terms", ivt_rules: "Terms",
       of_taxi: "Friend becomes a taxi driver? 100 zł for each of you", of_taxi_s: "After they work 2 weeks and the company confirms it",
       ivt_r1: "Your friend has to be new here, fill in a profile and swipe through plenty of jobs. Then ⚡ turns on for you both", ivt_r2: "Priority days add up, 28 days ahead at most", ivt_pend: "⏳ Joined, still swiping: {n}",
-      ivt_send: "✈️ Send to a friend", ivt_copy: "🔗 Copy link", ivt_copied: "🔗 Copied! Paste it in a chat with your friend", ivt_copy_no: "Copy the link by hand — it's above the buttons",
+      ivt_send: "✈️ Send to a friend", ivt_copy: "🔗 Copy link", ivt_copied: "🔗 Copied! Paste it in a chat with your friend", ivt_copy_no: "Copy the link by hand, it's above the buttons",
       ivt_text: "I'm job hunting on GroszykWork: you swipe jobs like profiles and tap ❤️. Join with my link and we both get 7 days of ⚡ Priority",
-      shr_h: "Application sent!", shr_p: "Show your profile to the employer? You'll get an answer faster. They'll see your name, age, photo, languages, “About me” and your rating from employers; your phone, nick and CV only once they take your profile on. This also covers your next ❤️; turn it off in your profile.",
+      shr_h: "Application sent!", shr_p: "Show your profile to the employer? You'll get an answer faster. They'll see your name, age, photo, languages, \"About me\" and your rating from employers; your phone, nick and CV only once they take your profile on. This also covers your next ❤️; turn it off in your profile.",
       shr_yes: "👔 Yes, show it", shr_no: "No, thanks", shr_ok: "✅ The employer can already see your profile", shr_wait: "✅ Saved! We'll pass your profile to the employer", shr_b: "Show to employers", shr_s: "After ❤️ your profile goes straight to the employer",
-      tel_h: "Add your number — get hired faster", tel_p: "Then the employer can call you, and you'll get hired faster. One tap — the number fills in by itself. They'll see it once they take your profile on.", tel_no: "Later", tel_po: "Then we can call you, and you'll find a job faster. One tap — the number fills in by itself.",
+      tel_h: "Add your number: get hired faster", tel_p: "Then the employer can call you, and you'll get hired faster. One tap: the number fills in by itself. They'll see it once they take your profile on.", tel_no: "Later", tel_po: "Then we can call you, and you'll find a job faster. One tap: the number fills in by itself.",
       ivta_h: "Application sent!", ivta_p: "We'll get in touch soon. Want your applications seen before others? Invite a friend: you both get 7 days of ⚡ Priority", ivta_no: "Keep swiping",
       rw_fr_h: "The gift is yours!", rw_fr_p: "⚡ Priority is on for 7 days: your applications are seen before others. Your friend got the same",
-      rw_in_h: "Your friend has joined!", rw_in_p: "⚡ Priority lasts another {t}. Great time to tap ❤️", rw_3_h: "You're a 🔥 “Regular” now!", rw_3_p: "The badge is in your profile for good. ⚡ Priority lasts another {t}",
-      rw_5_h: "You're a 👑 “Legend”!", rw_5_p: "The crown and gold frame are in your profile for good. ⚡ Priority lasts another {t}", rw_ok: "🔥 Browse jobs",
+      rw_in_h: "Your friend has joined!", rw_in_p: "⚡ Priority lasts another {t}. Great time to tap ❤️", rw_3_h: "You're a 🔥 \"Regular\" now!", rw_3_p: "The badge is in your profile for good. ⚡ Priority lasts another {t}",
+      rw_5_h: "You're a 👑 \"Legend\"!", rw_5_p: "The crown and gold frame are in your profile for good. ⚡ Priority lasts another {t}", rw_ok: "🔥 Browse jobs",
       prio_h: "You have priority", prio_p: "Your applications are now seen before others", prio_left: "left", prio_dh: "{d}d {h}h", prio_hm: "{h}h {m}m",
       hid_h: "Profile under review", hid_ok: "We're checking it. All your ❤️ are saved, nothing for you to do.", hid_st: "Under review",
       fix_h: "Please update your profile", fix_b: "✏️ Fix it", fix_ok: "Thanks! Sent for review 🙌", liked_hid: "❤️ Saved! We'll send it once your profile is checked",
-      fx_photo: "Change your photo to one where your face is clearly visible.", fx_about: "Add a few words in “About me”: experience, when you can work.", fx_phone: "Add your phone number so we can call you quickly.",
-      fx_name: "Check your name and age: they must be real.", fx_any: "Check that everything is right: photo, name, age, “About me”.",
+      fx_photo: "Change your photo to one where your face is clearly visible.", fx_about: "Add a few words in \"About me\": experience, when you can work.", fx_phone: "Add your phone number so we can call you quickly.",
+      fx_name: "Check your name and age: they must be real.", fx_any: "Check that everything is right: photo, name, age, \"About me\".",
       ban_h: "Access closed", ban_t: "Jobs are unavailable until {d}.", ban_f: "Jobs are no longer available.", ban_r: "Reason: {r}", ban_x: "Close",
       bn_spam: "spam", bn_rude: "abusive messages", bn_fake: "fake profile",
       b_prio: "⚡ Priority", b_3: "🔥 Regular", b_5: "👑 Legend", e_not_registered: "Fill in your profile first",
     },
     ru: {
-      loading: "Загрузка…", intro_wait: "Ищем для тебя работу", load_job: "Загружаем вакансию…", nogram_h: "Открой через Telegram", nogram_p: "Это мини-приложение бота @GroszykWorkBot. Открой бота и нажми «Открыть».", nogram_b: "Перейти к боту",
+      loading: "Загрузка...", intro_wait: "Ищем для тебя работу", load_job: "Загружаем вакансию...", nogram_h: "Открой через Telegram", nogram_p: "Это мини-приложение бота @GroszykWorkBot. Открой бота и нажми \"Открыть\".", nogram_b: "Перейти к боту",
       err_h: "Не удалось загрузить", retry: "Попробовать ещё",
-      hero_h: "Найди работу в Польше", hero_p: "Листай вакансии, как анкеты. Понравилась — жми ❤, и мы с тобой свяжемся.",
-      s1b: "Анкета за 1–2 минуты", s1s: "Имя, возраст, город, фото и пару слов о себе",
-      s2b: "Листай вакансии", s2s: "Вправо — хочу, влево — дальше. Есть вопрос — пиши сразу",
+      hero_h: "Найди работу в Польше", hero_p: "Листай вакансии, как анкеты. Понравилась? Жми ❤, и мы с тобой свяжемся.",
+      s1b: "Анкета за 1-2 минуты", s1s: "Имя, возраст, город, фото и пару слов о себе",
+      s2b: "Листай вакансии", s2s: "Вправо: хочу, влево: дальше. Есть вопрос? Пиши сразу",
       s3b: "Мы свяжемся", s3s: "Твою анкету увидят, только когда ты лайкнешь вакансию",
       start: "Соглашаюсь, начать", consent: "Нажимая, ты соглашаешься на обработку данных. Анкету можно выключить в настройках.",
       form_h: "Твоя анкета", form_sub: "Одна страница, и можно листать вакансии", edit_h: "Редактировать анкету", edit_sub: "Измени, что нужно, и сохрани",
       photo_b: "Фото с лицом", photo_s: "Из галереи или камеры. Видит только работодатель", photo_ch: "Нажми, чтобы сменить фото",
       name: "Имя", age: "Возраст", langs_l: "На каких языках говоришь", cats_l: "Какую работу ищешь", city_l: "Город", city_other: "Другой ✍️", city_ph: "Напиши свой город",
       phone_l: "Телефон", phone_share: "📱 Поделиться номером", phone_tg: "✓ из Telegram", phone_hint: "Необязательно, но так с тобой свяжутся быстрее", phone_rm: "Убрать",
-      phone_saved: "📱 Номер сохранён", phone_wait: "Номер отправлен боту — сейчас появится", phone_old: "Обнови Telegram, чтобы поделиться номером",
-      save_first: "Сохранить и листать", save: "Сохранить", saving: "Сохраняю…", saved: "✅ Анкета сохранена",
-      e_bad_name: "Напиши имя — от 2 до 40 букв", e_too_young: "Извини, работать можно с 16 лет", e_bad_age: "Укажи возраст числом, от 16 до 80",
+      phone_saved: "📱 Номер сохранён", phone_wait: "Номер отправлен боту, сейчас появится", phone_old: "Обнови Telegram, чтобы поделиться номером",
+      save_first: "Сохранить и листать", save: "Сохранить", saving: "Сохраняю...", saved: "✅ Анкета сохранена",
+      e_bad_name: "Напиши имя: от 2 до 40 букв", e_too_young: "Извини, работать можно с 16 лет", e_bad_age: "Укажи возраст числом, от 16 до 80",
       e_need_levels: "Выбери уровень для каждого языка", e_bad_other_lang: "Напиши, какой это язык (от 2 до 30 букв)",
       langs_hint: "Выбери языки и уровень каждого: фирмы смотрят на это в первую очередь", lv_of: "{l}: уровень", lv_other: "Другой язык, какой?", lv_other_ph: "Напр.: Немецкий",
       lv_legend: "A1-A2: пару фраз · B1-B2: говорю на работе · C1-C2: свободно, как родной", lv_add: "🗣 Добавить уровень языков",
       lvq_h: "🗣 Добавь уровень языков", lvq_p: "Фирмы смотрят на это в первую очередь: с уровнем тебя возьмут быстрее", lvq_save: "Сохранить", lvq_later: "Позже", lvq_ok: "✅ Уровень языков сохранён",
       p_from: "Польский от {l}", en_from: "Английский от {l}",
       e_bad_languages: "Выбери хотя бы один язык", e_bad_categories: "Выбери хотя бы одну работу", e_bad_city: "Укажи город", e_need_photo: "Добавь фото с лицом",
-      e_need_consent: "Нужно согласие на обработку данных", e_photo_big: "Фото слишком большое — выбери другое", e_photo_type: "Это не похоже на фото — выбери другое",
-      e_photo_bad: "Это не похоже на фото — выбери другое", e_photo_read: "Не удалось открыть фото — выбери другое",
-      e_net: "Нет связи — попробуй ещё раз", e_auth: "Сессия устарела — закрой приложение и открой снова", e_server: "Что-то пошло не так — попробуй ещё раз",
+      e_need_consent: "Нужно согласие на обработку данных", e_photo_big: "Фото слишком большое, выбери другое", e_photo_type: "Это не похоже на фото, выбери другое",
+      e_photo_bad: "Это не похоже на фото, выбери другое", e_photo_read: "Не удалось открыть фото, выбери другое",
+      e_net: "Нет связи: попробуй ещё раз", e_auth: "Сессия устарела: закрой приложение и открой снова", e_server: "Что-то пошло не так, попробуй ещё раз",
       tab_jobs: "Вакансии", tab_profile: "Профиль",
       f_all: "🌍 Все вакансии", f_city: "📍 Мой город", f_title: "Что показывать", f_cat: "Или одна категория (по всем городам)",
-      rep: "🔁 Ещё раз", rep_bar: "🔁 Новых нет — это пропущенные раньше",
+      rep: "🔁 Ещё раз", rep_bar: "🔁 Новых нет: это пропущенные раньше",
       nnq_h: "Новые вакансии пока закончились 🙌", nnq_p: "Хочешь, Грошик напишет тебе, как только в городе {city} появятся новые? А пока можно ещё раз глянуть пропущенные.", nnq_yes: "🔔 Да, сообщить", nnq_no: "Не сейчас", nnq_s: "Выключить можно в любой момент в Профиле", more: "ℹ️ Подробнее", st_yes: "ХОЧУ", st_no: "ДАЛЬШЕ",
-      liked: "❤️ Круто! Мы скоро с тобой свяжемся", repeats: "Новых вакансий пока нет — показываю пропущенные ещё раз",
-      empty_h: "Пока это все вакансии 🙌", empty_p: "Грошик уже ищет новые — как только появятся, они будут здесь. Загляни чуть позже!", empty_f: "{f}: здесь пока всё — показываю все вакансии",
+      liked: "❤️ Круто! Мы скоро с тобой свяжемся", repeats: "Новых вакансий пока нет, показываю пропущенные ещё раз",
+      empty_h: "Пока это все вакансии 🙌", empty_p: "Грошик уже ищет новые, как только появятся, они будут здесь. Загляни чуть позже!", empty_f: "{f}: здесь пока всё, показываю все вакансии",
       paused_h: "Анкета выключена", paused_p: "Пока она выключена, вакансии и рассылки не приходят", paused_on: "▶️ Включить анкету",
       d_desc: "О работе", d_todo: "Что делать", d_offer: "Что предлагают", d_req: "Требования", ask: "💬 Задать вопрос",
       c_uop: "Umowa o pracę", c_zlecenie: "Umowa zlecenie", c_b2b: "B2B", c_none: "Без договора",
       p_none: "Польский не нужен", h_yes: "🏠 Есть жильё", h_no: "Без жилья",
-      q_h: "Вопрос о вакансии", q_for: "Про «{t}». Ответ придёт тебе в чат с ботом",
+      q_h: "Вопрос о вакансии", q_for: "Про \"{t}\". Ответ придёт тебе в чат с ботом",
       q1: "Есть ли жильё?", q2: "Когда можно начать?", q3: "Нужен ли польский?", q4: "Как платят?",
-      q_ph: "Напиши свой вопрос…", q_send: "Отправить", q_sent: "💬 Отправлено! Ответ придёт в чат с ботом", q_empty: "Напиши вопрос 🙂",
-      e_bad_question: "Вопрос — от 2 до 500 символов", e_too_many_open: "У тебя уже 5 вопросов без ответа — дождись ответа",
-      e_too_many_today: "На сегодня хватит вопросов — попробуй завтра", e_bad_vacancy: "Этой вакансии уже нет",
+      q_ph: "Напиши свой вопрос...", q_send: "Отправить", q_sent: "💬 Отправлено! Ответ придёт в чат с ботом", q_empty: "Напиши вопрос 🙂",
+      e_bad_question: "Вопрос: от 2 до 500 символов", e_too_many_open: "У тебя уже 5 вопросов без ответа, дождись ответа",
+      e_too_many_today: "На сегодня хватит вопросов, попробуй завтра", e_bad_vacancy: "Этой вакансии уже нет",
       pr_active: "Анкета активна", pr_paused: "Анкета выключена", pr_langs: "Языки", pr_cats: "Ищу", pr_phone: "Телефон", pr_settings: "Настройки",
-      bc_b: "Рассылки", bc_s: "Новости и срочные вакансии", on_b: "Анкета включена", on_s: "Выключишь — вакансии и рассылки не приходят", lang_b: "Язык", edit: "Редактировать анкету",
-      about_l: "О себе", about_hint: "2–3 вещи о тебе: опыт, что умеешь, когда можешь работать. Это первое, что читает работодатель", about_ph: "Например: есть водительские права, есть опыт на складе, быстро учусь", e_bad_about: "Слишком длинно — до 300 знаков", e_need_about: "Напиши пару слов о себе — хотя бы 20 знаков",
-      cv_l: "CV", cv_opt: "(если есть)", cv_add: "📎 Добавить CV", cv_hint: "PDF, Word или фото, до 4 МБ. Работодатель увидит его, когда возьмёт твою анкету", cv_rm: "Убрать", cv_ch: "Заменить", cv_ok: "📎 CV добавлено", cv_off: "CV убрано", cv_wait: "Отправляю CV…", cv_later: "Сохранится вместе с анкетой", cv_fail: "Анкета сохранена, а CV — нет. {e}. Добавь его ещё раз в Профиле",
-      e_cv_big: "CV слишком большое — до 4 МБ", e_cv_type: "Подойдёт PDF, Word (.doc, .docx) или фото", e_cv_bad: "Не удалось открыть файл — выбери другой", e_too_big: "Файл слишком большой — выбери поменьше", e_not_registered: "Сначала заполни анкету",
+      bc_b: "Рассылки", bc_s: "Новости и срочные вакансии", on_b: "Анкета включена", on_s: "Выключишь: вакансии и рассылки не приходят", lang_b: "Язык", edit: "Редактировать анкету",
+      about_l: "О себе", about_hint: "2-3 вещи о тебе: опыт, что умеешь, когда можешь работать. Это первое, что читает работодатель", about_ph: "Например: есть водительские права, есть опыт на складе, быстро учусь", e_bad_about: "Слишком длинно: до 300 знаков", e_need_about: "Напиши пару слов о себе, хотя бы 20 знаков",
+      cv_l: "CV", cv_opt: "(если есть)", cv_add: "📎 Добавить CV", cv_hint: "PDF, Word или фото, до 4 МБ. Работодатель увидит его, когда возьмёт твою анкету", cv_rm: "Убрать", cv_ch: "Заменить", cv_ok: "📎 CV добавлено", cv_off: "CV убрано", cv_wait: "Отправляю CV...", cv_later: "Сохранится вместе с анкетой", cv_fail: "Анкета сохранена, а CV нет. {e}. Добавь его ещё раз в Профиле",
+      e_cv_big: "CV слишком большое, до 4 МБ", e_cv_type: "Подойдёт PDF, Word (.doc, .docx) или фото", e_cv_bad: "Не удалось открыть файл, выбери другой", e_too_big: "Файл слишком большой, выбери поменьше", e_not_registered: "Сначала заполни анкету",
       pr_about: "О себе", about_add: "✍️ Добавить",
       sex_l: "Пол", sex_f: "👩 Женский", sex_m: "👨 Мужской", sex_x: "Не указывать", sex_hint: "Некоторые фирмы ищут только девушек или только парней. Покажем то, что тебе подходит", e_bad_sex: "Выбери один вариант",
       sxq_h: "Один короткий вопрос", sxq_f: "👩 Я девушка", sxq_m: "👨 Я парень", sxq_ok: "✅ Готово! Показываем работу для тебя",
@@ -338,34 +338,34 @@
       pv_btn: "👁 Как меня видит работодатель", pv_h: "Так тебя видит работодатель", pv_sub: "Эту анкету получает работодатель, когда ты нажимаешь ❤ на его вакансии",
       pv_age: "{n}", pv_langs: "Языки", pv_cats: "Ищет", pv_city: "Город", pv_phone: "Телефон", pv_nophone: "не указан", pv_nonick: "без @ника", pv_close: "Закрыть",
       nn_btn: "🔔 Сообщить, когда появятся новые", nn_on: "🔔 Напишем, как только в городе {city} появятся новые вакансии", nn_done: "✅ Готово! Напишем, как только в городе {city} появятся новые вакансии",
-      nn_b: "Новые вакансии в моём городе", nn_s: "Сообщение, когда в городе {city} появятся новые", nn_offd: "🔕 Выключено — о новых вакансиях больше писать не будем. Передумаешь — включи переключатель ниже", nn_was_off: "🔕 Эти сообщения уже выключены",
-      tab_my: "Отклики", my_h: "Мои отклики", my_sub: "Вакансии, которые тебе понравились, и что с ними сейчас", my_empty_h: "Здесь пока пусто", my_empty_p: "Нажми ❤ на вакансии — и она появится здесь", my_go: "Листать вакансии",
+      nn_b: "Новые вакансии в моём городе", nn_s: "Сообщение, когда в городе {city} появятся новые", nn_offd: "🔕 Выключено: о новых вакансиях больше писать не будем. Передумаешь: включи переключатель ниже", nn_was_off: "🔕 Эти сообщения уже выключены",
+      tab_my: "Отклики", my_h: "Мои отклики", my_sub: "Вакансии, которые тебе понравились, и что с ними сейчас", my_empty_h: "Здесь пока пусто", my_empty_p: "Нажми ❤ на вакансии, и она появится здесь", my_go: "Листать вакансии",
       s_waiting: "⏳ Рассматриваем", s_contacted: "📞 Мы с тобой связались", s_rejected: "❌ В этот раз не подошло", s_invited: "💌 Тебя приглашают снова", s_closed: "🔒 Вакансия уже закрыта",
       r_polish: "нужен польский язык", r_experience: "нужен опыт", r_filled: "на эту вакансию уже нашли человека", r_schedule: "не подошёл график или возраст",
-      relike: "🔁 Откликнуться ещё раз", relike_hint: "Обнови анкету (фото, «О себе», языки) — и сможешь откликнуться ещё раз", relike_used: "Вторая попытка уже использована", relike_done: "🔁 Готово! Мы снова рассмотрим тебя на эту вакансию",
-      e_profile_unchanged: "Сначала обнови анкету: фото, «О себе», языки или работу", e_relike_used: "Вторая попытка уже использована", e_not_rejected: "Этот отклик ещё рассматривают", e_paused: "Сначала включи анкету в профиле",
+      relike: "🔁 Откликнуться ещё раз", relike_hint: "Обнови анкету (фото, \"О себе\", языки), и сможешь откликнуться ещё раз", relike_used: "Вторая попытка уже использована", relike_done: "🔁 Готово! Мы снова рассмотрим тебя на эту вакансию",
+      e_profile_unchanged: "Сначала обнови анкету: фото, \"О себе\", языки или работу", e_relike_used: "Вторая попытка уже использована", e_not_rejected: "Этот отклик ещё рассматривают", e_paused: "Сначала включи анкету в профиле",
       my_admin: "❤️ Мои отклики",
-      ivt_card_h: "Приведи друга — обоих заметят раньше", ivt_card_p: "⚡ Приоритет на 7 дней тебе и другу: ваши отклики смотрят раньше других", ivt_btn: "🎁 Пригласить друга",
+      ivt_card_h: "Приведи друга: обоих заметят раньше", ivt_card_p: "⚡ Приоритет на 7 дней тебе и другу: ваши отклики смотрят раньше других", ivt_btn: "🎁 Пригласить друга",
       ivt_card2_h: "Хочешь дольше? +7 дней за друга", ivt_have: "Приглашено: {n}", ivt_again: "🎁 Пригласить ещё",
       ivt_h: "Зови своих 🤝", ivt_sub: "Вместе искать работу веселее. И заметят вас раньше",
-      ivt_l1: "1 друг", ivt_l1s: "⚡ Приоритет на 7 дней вам обоим. И ещё +7 за каждого следующего", ivt_l3: "3 друга", ivt_l3s: "Значок «Свой» в анкете навсегда", ivt_l5: "5 друзей", ivt_l5s: "«Легенда»: корона и золотая рамка анкеты навсегда",
+      ivt_l1: "1 друг", ivt_l1s: "⚡ Приоритет на 7 дней вам обоим. И ещё +7 за каждого следующего", ivt_l3: "3 друга", ivt_l3s: "Значок \"Свой\" в анкете навсегда", ivt_l5: "5 друзей", ivt_l5s: "\"Легенда\": корона и золотая рамка анкеты навсегда",
       ivt_more: "Деньги за друзей", ivt_more_s: "Акции от фирм и условия", ivt_rules: "Условия",
       of_taxi: "Друг пойдёт водителем такси? По 100 zł вам обоим", of_taxi_s: "После 2 недель его работы, когда фирма их подтвердит",
-      ivt_r1: "Друг должен быть здесь впервые, заполнить анкету и хорошо полистать вакансии. Тогда ⚡ включится вам обоим", ivt_r2: "Дни приоритета складываются, максимум — 28 дней вперёд", ivt_pend: "⏳ Уже здесь, ещё листают: {n}",
-      ivt_send: "✈️ Отправить другу", ivt_copy: "🔗 Скопировать ссылку", ivt_copied: "🔗 Скопировано! Вставь в чат с другом", ivt_copy_no: "Скопируй ссылку вручную — она над кнопками",
-      ivt_text: "Ищу работу в GroszykWork: листаешь вакансии, как анкеты, и ставишь ❤️. Заходи по моей ссылке — нам обоим дадут ⚡ Приоритет на 7 дней",
-      shr_h: "Отклик улетел!", shr_p: "Показать твою анкету работодателю? Тогда тебе ответят быстрее. Он увидит имя, возраст, фото, языки, «О себе» и рейтинг от работодателей, а телефон, ник и CV — когда возьмёт анкету в работу. Разрешение действует и для следующих ❤️, выключить можно в профиле.",
+      ivt_r1: "Друг должен быть здесь впервые, заполнить анкету и хорошо полистать вакансии. Тогда ⚡ включится вам обоим", ivt_r2: "Дни приоритета складываются, максимум: 28 дней вперёд", ivt_pend: "⏳ Уже здесь, ещё листают: {n}",
+      ivt_send: "✈️ Отправить другу", ivt_copy: "🔗 Скопировать ссылку", ivt_copied: "🔗 Скопировано! Вставь в чат с другом", ivt_copy_no: "Скопируй ссылку вручную, она над кнопками",
+      ivt_text: "Ищу работу в GroszykWork: листаешь вакансии, как анкеты, и ставишь ❤️. Заходи по моей ссылке, нам обоим дадут ⚡ Приоритет на 7 дней",
+      shr_h: "Отклик улетел!", shr_p: "Показать твою анкету работодателю? Тогда тебе ответят быстрее. Он увидит имя, возраст, фото, языки, \"О себе\" и рейтинг от работодателей, а телефон, ник и CV, когда возьмёт анкету в работу. Разрешение действует и для следующих ❤️, выключить можно в профиле.",
       shr_yes: "👔 Да, показать", shr_no: "Нет, спасибо", shr_ok: "✅ Работодатель уже видит твою анкету", shr_wait: "✅ Записали! Передадим анкету работодателю", shr_b: "Показывать работодателям", shr_s: "После ❤️ анкета сразу идёт работодателю",
-      tel_h: "Добавь номер — возьмут быстрее", tel_p: "Так фирма сможет тебе позвонить, и возьмут быстрее. Одна кнопка — номер подставится сам. Фирма увидит его, когда возьмёт анкету в работу.", tel_no: "Позже", tel_po: "Так мы сможем тебе позвонить, и работу найдёшь быстрее. Одна кнопка — номер подставится сам.",
+      tel_h: "Добавь номер: возьмут быстрее", tel_p: "Так фирма сможет тебе позвонить, и возьмут быстрее. Одна кнопка: номер подставится сам. Фирма увидит его, когда возьмёт анкету в работу.", tel_no: "Позже", tel_po: "Так мы сможем тебе позвонить, и работу найдёшь быстрее. Одна кнопка: номер подставится сам.",
       ivta_h: "Отклик улетел!", ivta_p: "Мы скоро с тобой свяжемся. Хочешь, чтобы твои отклики смотрели раньше других? Позови друга: вам обоим ⚡ Приоритет на 7 дней", ivta_no: "Листать дальше",
       rw_fr_h: "Подарок твой!", rw_fr_p: "⚡ Приоритет включён на 7 дней: твои отклики смотрят раньше других. Твой друг получил столько же",
-      rw_in_h: "Друг уже с нами!", rw_in_p: "⚡ Приоритет действует ещё {t}. Самое время поставить ❤️", rw_3_h: "Теперь ты 🔥 «Свой»!", rw_3_p: "Значок уже в твоей анкете, и он навсегда. ⚡ Приоритет действует ещё {t}",
-      rw_5_h: "Ты — 👑 «Легенда»!", rw_5_p: "Корона и золотая рамка уже в твоей анкете, навсегда. ⚡ Приоритет действует ещё {t}", rw_ok: "🔥 Листать вакансии",
+      rw_in_h: "Друг уже с нами!", rw_in_p: "⚡ Приоритет действует ещё {t}. Самое время поставить ❤️", rw_3_h: "Теперь ты 🔥 \"Свой\"!", rw_3_p: "Значок уже в твоей анкете, и он навсегда. ⚡ Приоритет действует ещё {t}",
+      rw_5_h: "Ты теперь 👑 \"Легенда\"!", rw_5_p: "Корона и золотая рамка уже в твоей анкете, навсегда. ⚡ Приоритет действует ещё {t}", rw_ok: "🔥 Листать вакансии",
       prio_h: "Ты в приоритете", prio_p: "Твои отклики сейчас смотрят раньше других", prio_left: "осталось", prio_dh: "{d} дн {h} ч", prio_hm: "{h} ч {m} мин",
       hid_h: "Анкета на проверке", hid_ok: "Проверяем. Все твои ❤️ сохранены, делать ничего не нужно.", hid_st: "На проверке",
       fix_h: "Обнови, пожалуйста, анкету", fix_b: "✏️ Исправить", fix_ok: "Спасибо! Передали на проверку 🙌", liked_hid: "❤️ Сохранено! Отправим, как только проверим анкету",
-      fx_photo: "Смени фото на такое, где хорошо видно лицо.", fx_about: "Допиши пару слов «О себе»: опыт, когда можешь работать.", fx_phone: "Добавь номер телефона, чтобы мы могли быстро тебе позвонить.",
-      fx_name: "Проверь имя и возраст: они должны быть настоящими.", fx_any: "Проверь, всё ли правильно: фото, имя, возраст, «О себе».",
+      fx_photo: "Смени фото на такое, где хорошо видно лицо.", fx_about: "Допиши пару слов \"О себе\": опыт, когда можешь работать.", fx_phone: "Добавь номер телефона, чтобы мы могли быстро тебе позвонить.",
+      fx_name: "Проверь имя и возраст: они должны быть настоящими.", fx_any: "Проверь, всё ли правильно: фото, имя, возраст, \"О себе\".",
       ban_h: "Доступ закрыт", ban_t: "До {d} вакансии недоступны.", ban_f: "Вакансии больше недоступны.", ban_r: "Причина: {r}", ban_x: "Закрыть",
       bn_spam: "спам", bn_rude: "грубое общение", bn_fake: "ненастоящая анкета",
       b_prio: "⚡ Приоритет", b_3: "🔥 Свой", b_5: "👑 Легенда", e_not_registered: "Сначала заполни анкету",
@@ -802,7 +802,7 @@
         <div id="lvBox">${lvBox(f.langs, f.lv, f.otherLang)}</div><div class="err"></div></div>
       <div class="fld" id="fCats"><span class="l">${t("cats_l")}</span><div class="chips">${CATS.map((x) => chip(catLabel(x), f.cats.has(x), "tglCat", x)).join("")}</div><div class="err"></div></div>
       <div class="fld" id="fCity"><span class="l">${t("city_l")}</span><div class="chips">${CITIES.map((x) => chip(x, !other && f.city === x, "pickCity", x)).join("")}${chip(t("city_other"), other, "cityOther", "")}</div>
-        <input class="other" id="iCity" maxlength="40" placeholder="${t("city_ph")}" value="${esc(other ? f.city : "")}"${other ? "" : " hidden"}><div class="err"></div></div>
+        <input class="other" id="iCity" maxlength="40" placeholder="${esc(t("city_ph"))}" value="${esc(other ? f.city : "")}"${other ? "" : " hidden"}><div class="err"></div></div>
       <div class="fld" id="fAbout"><label class="l" for="iAbout">${t("about_l")}</label><p class="hint abh">${t("about_hint")}</p>
         <textarea id="iAbout" maxlength="300" placeholder="${esc(t("about_ph"))}">${esc(c.about || "")}</textarea><div class="cnt2" id="aboutN">${(c.about || "").length}/300</div><div class="err"></div></div>
       <div class="fld" id="fCv"><span class="l">${t("cv_l")} <i class="opt0">${t("cv_opt")}</i></span><div class="cvb">${cvBox()}</div><div class="err"></div></div>
@@ -1166,8 +1166,8 @@
     $("#pane").innerHTML = `<div class="body" style="overflow:hidden">${strip}
       <div class="bar"><button class="filter" id="bFilter" data-act="filter">${esc(filterLabel())} ▾</button><div class="repbar" id="repbar" hidden></div></div>
       <div class="deck" id="deck"></div>
-      <div class="acts"><button class="act no" id="bNo" data-act="no" aria-label="${t("st_no")}"><svg><use href="#ix"/></svg></button>` +
-      `<button class="act yes" id="bYes" data-act="yes" aria-label="${t("st_yes")}"><svg><use href="#ih"/></svg></button></div></div>`;
+      <div class="acts"><button class="act no" id="bNo" data-act="no" aria-label="${esc(t("st_no"))}"><svg><use href="#ix"/></svg></button>` +
+      `<button class="act yes" id="bYes" data-act="yes" aria-label="${esc(t("st_yes"))}"><svg><use href="#ih"/></svg></button></div></div>`;
   }
   function renderJobs() {
     jobsShell();
@@ -1510,9 +1510,9 @@
     const v = S.card;
     if (!v) return;
     openLayer(`<div class="body">${galHTML(v)}${detailBody(v)}</div>
-      <div class="dacts"><button class="act no" data-act="dNo" aria-label="${t("st_no")}"><svg><use href="#ix"/></svg></button>` +
+      <div class="dacts"><button class="act no" data-act="dNo" aria-label="${esc(t("st_no"))}"><svg><use href="#ix"/></svg></button>` +
       `<button class="btn2" data-act="ask">${t("ask")}</button>` +
-      `<button class="act yes" data-act="dYes" aria-label="${t("st_yes")}"><svg><use href="#ih"/></svg></button></div>`);
+      `<button class="act yes" data-act="dYes" aria-label="${esc(t("st_yes"))}"><svg><use href="#ih"/></svg></button></div>`);
   }
   ACT.dNo = () => { closeLayer(); swipe(false); };
   ACT.dYes = () => { closeLayer(); swipe(true); };
@@ -1522,7 +1522,7 @@
     S.askFor = v.id;
     openSheet(`<h3>${t("q_h")}</h3><p>${esc(t("q_for", { t: v.title }))}</p>
       <div class="chips">${["q1", "q2", "q3", "q4"].map((k) => `<button type="button" class="chip" data-act="qQuick">${t(k)}</button>`).join("")}</div>
-      <textarea id="qText" maxlength="500" placeholder="${t("q_ph")}"></textarea>
+      <textarea id="qText" maxlength="500" placeholder="${esc(t("q_ph"))}"></textarea>
       <button class="btn" id="qSend" data-act="qSend">${t("q_send")}</button>`);
   };
   ACT.qQuick = (el) => { const ta = $("#qText"); ta.value = el.textContent; ta.focus(); };
@@ -1549,7 +1549,7 @@
     $("#pane").innerHTML = `<div class="body"><div class="pad">
       ${fixBox(c)}<div class="pcard${prioOn(c) || lvlOf(c) >= 5 ? " gold" : ""}"><div class="ava">${avaInner(c.photo)}</div><div><b>${esc(c.name)}, ${esc(c.age)}</b><span>📍 ${esc(c.city)}</span>` +
       `<span class="pst${c.paused ? " off" : c.hidden ? " wait" : ""}">${t(c.paused ? "pr_paused" : c.hidden ? "hid_st" : "pr_active")}</span>${badges(prioOn(c), lvlOf(c), c.badges)}</div>` +
-      `<button class="pen" data-act="edit" aria-label="${t("edit")}">✏️</button></div>
+      `<button class="pen" data-act="edit" aria-label="${esc(t("edit"))}">✏️</button></div>
       ${inviteCard(c)}
       <button class="btn2 pvbtn" data-act="pvMe">${t("pv_btn")}</button>
       <div class="list">
@@ -1638,13 +1638,13 @@
   }
   // «Ще 2 друзі, і ти 🔥 «Свій»» — видно, скільки лишилось до наступної нагороди
   function refGoal(n, lvl = ownLvl(n)) {
-    if (lvl >= 5 || lvl < ownLvl(n)) return { uk: "Кожен новий друг — ще +7 днів ⚡", pl: "Każda nowa osoba to +7 dni ⚡", en: "Every new friend is +7 days of ⚡", ru: "Каждый новый друг — ещё +7 дней ⚡" }[L];
+    if (lvl >= 5 || lvl < ownLvl(n)) return { uk: "Кожен новий друг, ще +7 днів ⚡", pl: "Każda nowa osoba to +7 dni ⚡", en: "Every new friend is +7 days of ⚡", ru: "Каждый новый друг, ещё +7 дней ⚡" }[L];
     const k = lvl < 3 ? 3 - n : 5 - n;
     const st = t(lvl < 3 ? "b_3" : "b_5");
     if (L === "pl") return `Jeszcze ${k} ${k === 1 ? "osoba" : k < 5 ? "osoby" : "osób"} do: ${st}`;
     if (L === "en") return `${k} more friend${k === 1 ? "" : "s"} to: ${st}`;
-    if (L === "ru") return `Ещё ${k} ${k === 1 ? "друг" : k < 5 ? "друга" : "друзей"}, и ты ${st.split(" ")[0]} «${st.split(" ")[1]}»`;
-    return `Ще ${k} ${k === 1 ? "друг" : k < 5 ? "друзі" : "друзів"}, і ти ${st.split(" ")[0]} «${st.split(" ")[1]}»`;
+    if (L === "ru") return `Ещё ${k} ${k === 1 ? "друг" : k < 5 ? "друга" : "друзей"}, и ты ${st.split(" ")[0]} "${st.split(" ")[1]}"`;
+    return `Ще ${k} ${k === 1 ? "друг" : k < 5 ? "друзі" : "друзів"}, і ти ${st.split(" ")[0]} "${st.split(" ")[1]}"`;
   }
   function inviteCard(c) {
     const n = refN(c), on = prioOn(c);
@@ -1672,7 +1672,7 @@
     if (!box || !foot) return; // людина вже закрила екран
     const n = Number(j.ref_count) || 0, lvl = lvlOf(j);
     const lv = (need, em, h, s, ok = n >= need) => `<div class="lv${ok ? " done" : ""}"><i>${em}</i><div><b>${t(h)}</b><span>${t(s)}</span></div>${ok ? "<em>✓</em>" : ""}</div>`;
-    box.innerHTML = `<button class="ivx" data-act="layerClose" aria-label="${t("pv_close")}">✕</button><div class="pad ivt">${coinSvg("ivcoin")}<div class="h2">${t("ivt_h")}</div><p class="sub">${t("ivt_sub")}</p>
+    box.innerHTML = `<button class="ivx" data-act="layerClose" aria-label="${esc(t("pv_close"))}">✕</button><div class="pad ivt">${coinSvg("ivcoin")}<div class="h2">${t("ivt_h")}</div><p class="sub">${t("ivt_sub")}</p>
       <div class="prog"><div class="slots">${[0, 1, 2, 3, 4].map((k) => `<i class="${k < n ? "on" : ""}" style="--k:${k}">${k < n ? coinSvg("") : ""}</i>`).join("")}</div><b>${refGoal(n, lvl)}</b>${j.pending ? `<span>${t("ivt_pend", { n: j.pending })}</span>` : ""}</div>
       <div class="lvs">${lv(1, "⚡", "ivt_l1", "ivt_l1s")}${lv(3, "🔥", "ivt_l3", "ivt_l3s", lvl >= 3)}${lv(5, "👑", "ivt_l5", "ivt_l5s", lvl >= 5)}
         <button class="lv ivmore" data-act="ivtMore" aria-expanded="false" aria-controls="ivTerms"><i>💰</i><div><b>${t("ivt_more")}</b><span>${t("ivt_more_s")}</span></div><em>›</em></button></div>
@@ -1803,7 +1803,7 @@
     const row = (k, v) => `<div class="li"><span>${k}</span><b>${v}</b></div>`;
     openLayer(`<div class="body">${c.photo ? `<img class="big pvph" src="${esc(c.photo)}" alt="">` : ""}<div class="pad">
       <p class="sub pvsub">${t("pv_sub")}</p>
-      <div class="h2">${esc(c.name)}, ${esc(t("pv_age", { n: c.age }))}${Number(c.age) < 18 ? `<i class="warn">16–17</i>` : ""}</div>${badges(prioOn(c), lvlOf(c), c.badges)}
+      <div class="h2">${esc(c.name)}, ${esc(t("pv_age", { n: c.age }))}${Number(c.age) < 18 ? `<i class="warn">16-17</i>` : ""}</div>${badges(prioOn(c), lvlOf(c), c.badges)}
       <div class="list">${c.sex && c.sex !== "x" ? row(t("sex_l"), t("sex_" + c.sex)) : ""}${row(t("pv_langs"), langsLine(c))}${row(t("pv_cats"), esc((c.categories || []).map(catLabel).join(", ")))}` +
       `${row(t("pv_city"), esc(c.city))}${row(t("pv_phone"), c.phone ? esc(c.phone) : t("pv_nophone"))}${row("Telegram", c.username ? "@" + esc(c.username) : t("pv_nonick"))}</div>
       ${c.about ? `<div class="about me">📝 ${esc(c.about)}</div>` : ""}</div></div>
@@ -1814,7 +1814,7 @@
   // ── «❤️ Мої відгуки» (у кандидата — вкладка, в адміна — з профілю) ──
   function myItem(x) {
     const [em, g1, g2] = CAT_LOOK[x.category] || CAT_LOOK.other;
-    const why = x.status === "rejected" && x.reason && x.reason !== "none" ? ` — ${esc(t("r_" + x.reason))}` : "";
+    const why = x.status === "rejected" && x.reason && x.reason !== "none" ? ` - ${esc(t("r_" + x.reason))}` : "";
     let tail = "";
     if (x.can_relike) tail = `<button class="btn" data-act="relike" data-id="${x.vacancy_id}">${t("relike")}</button>`;
     else if (x.status === "rejected" && x.active && x.reason !== "filled") tail = `<div class="mnote">${t(x.relike_used ? "relike_used" : "relike_hint")}</div>`;
@@ -1878,50 +1878,50 @@
     tab_vac: "Вакансії", tab_resp: "Відгуки", tab_q: "Питання", tab_swipe: "Гортати",
     vac_h: "Мої вакансії", new: "+ Нова", new_btn: "➕ Додати вакансію", st_active: "активні", st_likes: "нових ❤", st_q: "питання",
     shown: "показується", hidden: "сховано", show_aria: "Показувати людям",
-    vac_empty_h: "Ще немає вакансій", vac_empty_p: "Додай першу — люди одразу побачать її, коли гортатимуть",
-    t_shown: "👁 Вакансію знову видно людям", t_hidden: "🙈 Вакансію сховано — люди її не бачать",
-    del: "🗑 Видалити назавжди", del_q: "Видалити «{t}» назавжди?\n\nЗникне разом з нею: ❤️ — {l}, питань — {q}, фото. Повернути не можна.", t_deleted: "🗑 Вакансію видалено",
-    f_new: "Нова вакансія", f_new_sub: "Заповни й опублікуй — люди одразу побачать", f_edit: "Редагувати вакансію", f_edit_sub: "Зміни, що треба, і збережи",
-    ph_add: "📷 Додати фото", ph_change: "📷 Змінити фото", ph_rm: "Прибрати фото", ph_full: "📷 Уже 5 фото — це максимум",
-    ph_main: "Зробити головним", ph_main_s: "Головне", ph_max: "Максимум 5 фото — додано {n}",
-    ph_hint2: "Перше фото — головне, його видно на картці. Решту людина гортає в «Детальніше». Можна вибрати кілька одразу",
-    e_too_many_photos: "Максимум 5 фото", e_photo_stale: "Фото вже змінились — відкрий вакансію ще раз", e_too_big: "Фото разом завеликі — додай частину, збережи, потім решту", ph_hint: "Без фото буде яскрава картинка за категорією",
+    vac_empty_h: "Ще немає вакансій", vac_empty_p: "Додай першу: люди одразу побачать її, коли гортатимуть",
+    t_shown: "👁 Вакансію знову видно людям", t_hidden: "🙈 Вакансію сховано: люди її не бачать",
+    del: "🗑 Видалити назавжди", del_q: "Видалити \"{t}\" назавжди?\n\nЗникне разом з нею: ❤️ ({l}), питання ({q}) і фото. Повернути не можна.", t_deleted: "🗑 Вакансію видалено",
+    f_new: "Нова вакансія", f_new_sub: "Заповни й опублікуй, люди одразу побачать", f_edit: "Редагувати вакансію", f_edit_sub: "Зміни, що треба, і збережи",
+    ph_add: "📷 Додати фото", ph_change: "📷 Змінити фото", ph_rm: "Прибрати фото", ph_full: "📷 Уже 5 фото, це максимум",
+    ph_main: "Зробити головним", ph_main_s: "Головне", ph_max: "Максимум 5 фото, додано {n}",
+    ph_hint2: "Перше фото: головне, його видно на картці. Решту людина гортає в \"Детальніше\". Можна вибрати кілька одразу",
+    e_too_many_photos: "Максимум 5 фото", e_photo_stale: "Фото вже змінились, відкрий вакансію ще раз", e_too_big: "Фото разом завеликі, додай частину, збережи, потім решту", ph_hint: "Без фото буде яскрава картинка за категорією",
     f_title: "Посада", f_co: "Фірма", f_cat: "Категорія", f_city: "Місто", f_addr: "Район / адреса", f_pay: "Зарплата", f_sch: "Графік",
     f_contract: "Договір", f_polish: "🇵🇱 Польська мова", f_housing: "Житло", f_desc: "Про роботу",
-    f_duties: "Що робити", f_offers: "Що пропонують", f_requirements: "Вимоги", lines_hint: "Кожен пункт — з нового рядка (до 8 пунктів)",
-    ph_title: "Напр.: Бариста, можна без досвіду", ph_co: "Напр.: Кав'ярня «Зерно»", ph_city: "Напиши місто", ph_addr: "Напр.: Mokotów, біля метро",
-    ph_pay: "28–32 zł/год", ph_sch: "2/2, 8:00–20:00", ph_desc: "Коротко: що за робота і для кого",
+    f_duties: "Що робити", f_offers: "Що пропонують", f_requirements: "Вимоги", lines_hint: "Кожен пункт: з нового рядка (до 8 пунктів)",
+    ph_title: "Напр.: Бариста, можна без досвіду", ph_co: "Напр.: Кав'ярня \"Зерно\"", ph_city: "Напиши місто", ph_addr: "Напр.: Mokotów, біля метро",
+    ph_pay: "28-32 zł/год", ph_sch: "2/2, 8:00-20:00", ph_desc: "Коротко: що за робота і для кого",
     ph_duties: "Готувати каву\nПриймати замовлення", ph_offers: "Навчання 2 тижні\nОбід безкоштовно", ph_requirements: "Від 18 років\nОхайність",
     f_age: "З якого віку", age_18: "Лише 18+", age_16: "З 16 років", f_sex: "Кого шукають", sex_all: "Усіх", sex_f: "👩 Лише дівчат", sex_m: "👨 Лише хлопців",
     sex_warn: "⚠️ У Польщі обирати людей за статтю можна, лише якщо цього справді вимагає сама робота (напр., модель жіночого одягу). Інакше людина може піти в суд і отримати щонайменше мінімальну зарплату.", e_bad_sex: "Обери, кого шукають",
     pl_none: "Не потрібна", pl_from: "від {l}", f_english: "🇬🇧 Англійська мова (за бажанням)", h_yes: "🏠 Є", h_no: "Немає", opt_hint: "Натисни ще раз, щоб зняти вибір",
     pl_hint: "Людям з нижчим рівнем вакансію покажемо, але в анкеті буде позначка ⚠️, щоб не гадати",
-    preview: "👁 Зразок", publish: "Опублікувати", save: "Зберегти", saving: "Зберігаю…",
-    t_published: "✅ Вакансію опубліковано — люди вже бачать", t_saved: "✅ Зміни збережено", t_tr_wait: "🌐 Переклад ще не готовий: поки всі бачать українською, перекладу сам трохи згодом",
+    preview: "👁 Зразок", publish: "Опублікувати", save: "Зберегти", saving: "Зберігаю...",
+    t_published: "✅ Вакансію опубліковано: люди вже бачать", t_saved: "✅ Зміни збережено", t_tr_wait: "🌐 Переклад ще не готовий: поки всі бачать українською, перекладу сам трохи згодом",
     leave_q: "Вийти без збереження? Зміни пропадуть.",
-    pv_h: "Так люди бачать картку", pv_more: "А так — після «Детальніше»", pv_close: "Закрити зразок", pv_title: "Посада",
-    e_title: "Напиши посаду — від 2 до 80 знаків", e_co: "Напиши назву фірми", e_cat: "Обери категорію", e_city: "Вкажи місто",
-    e_desc: "Задовго — до 600 знаків", e_lines: "До 8 пунктів, кожен до 120 знаків", e_photo_read: "Не вдалося відкрити фото — обери інше",
+    pv_h: "Так люди бачать картку", pv_more: "А так: після \"Детальніше\"", pv_close: "Закрити зразок", pv_title: "Посада",
+    e_title: "Напиши посаду: від 2 до 80 знаків", e_co: "Напиши назву фірми", e_cat: "Обери категорію", e_city: "Вкажи місто",
+    e_desc: "Задовго: до 600 знаків", e_lines: "До 8 пунктів, кожен до 120 знаків", e_photo_read: "Не вдалося відкрити фото, обери інше",
     resp_h: "Відгуки", rf_new: "Нові", rf_done: "Зв'язався", rf_rej: "Не підійшли", rf_all: "Усі",
     rej: "❌ Не підійшло", rej_is: "Не підійшло", rej_h: "Чому не підійшло?", rej_sub: "Людині прийде ввічливе повідомлення її мовою (з причиною, якщо обереш)",
     rr_polish: "🇵🇱 Потрібна польська", rr_experience: "🛠 Потрібен досвід", rr_filled: "✅ Вже знайшли людину", rr_schedule: "🕐 Не підходить графік / вік", rr_none: "Без причини",
-    inv: "💌 Запросити знову", inv_q: "Запросити знову? Людині прийде: «Гарні новини! Ми хочемо розглянути тебе ще раз»",
-    t_rej: "❌ Позначено — людині надіслано ввічливе повідомлення", t_inv: "💌 Запрошення надіслано", t_nd: "Збережено, але людині не доставлено: {e}",
-    by_fr: "🤝 Від друга", tag_re: "🔁 повторно", tag_inv: "💌 запрошено", resp_empty_rej: "Тут порожньо", resp_empty_rej_p: "Сюди потрапляють відгуки з позначкою «❌ Не підійшло»",
-    e_already_rejected: "Уже позначено — онови список", e_bad_reason: "Обери причину",
+    inv: "💌 Запросити знову", inv_q: "Запросити знову? Людині прийде: \"Гарні новини! Ми хочемо розглянути тебе ще раз\"",
+    t_rej: "❌ Позначено: людині надіслано ввічливе повідомлення", t_inv: "💌 Запрошення надіслано", t_nd: "Збережено, але людині не доставлено: {e}",
+    by_fr: "🤝 Від друга", tag_re: "🔁 повторно", tag_inv: "💌 запрошено", resp_empty_rej: "Тут порожньо", resp_empty_rej_p: "Сюди потрапляють відгуки з позначкою \"❌ Не підійшло\"",
+    e_already_rejected: "Уже позначено: онови список", e_bad_reason: "Обери причину",
     resp_empty_new: "Нових відгуків немає", resp_empty: "Тут поки порожньо", resp_empty_p: "Коли людина натисне ❤ на вакансії, вона з'явиться тут",
-    resp_empty_done: "Ще нікого не позначено", resp_empty_done_p: "Натисни «✓ Позначити: зв'язався» під відгуком — і він з'явиться тут",
+    resp_empty_done: "Ще нікого не позначено", resp_empty_done_p: "Натисни \"✓ Позначити: зв'язався\" під відгуком, і він з'явиться тут",
     call: "📞 Подзвонити", no_phone: "без номера", write: "💬 Написати", no_nick: "без @ніка",
     mark: "✓ Позначити: зв'язався", marked: "✓ Зв'язався (натисни, щоб зняти)", photo_aria: "Збільшити фото", close: "Закрити",
     q_h: "Питання", q_sub: "Твоя відповідь прийде людині в чат з ботом", qf_open: "Без відповіді", qf_all: "Усі",
     q_empty: "Питань немає", q_empty_p: "Тут з'являться питання людей про вакансії",
-    about_v: "про", reply_ph: "Відповідь…", send: "Надіслати", reply_empty: "Напиши відповідь 🙂",
+    about_v: "про", reply_ph: "Відповідь...", send: "Надіслати", reply_empty: "Напиши відповідь 🙂",
     delivered: "✓ надіслано в чат бота", not_delivered: "⚠️ не доставлено",
     t_answered: "✅ Відповідь надіслано людині", t_not_delivered: "Відповідь збережено, але людині не доставлено", t_already: "На це питання вже відповіли",
     in_review: "🏢 ⏳ фірма чекає перевірки", rejected_f: "🏢 ❌ відхилено",
-    e_in_review: "Ця вакансія від фірми ще не перевірена — натисни «✅ Схвалити» в чаті з ботом",
-    e_forbidden: "Це лише для адміністратора", e_bad_vacancy: "Вакансію не знайдено — онови список", e_not_found: "Не знайдено — онови список",
-    e_bad_answer: "Відповідь задовга (до 1000 знаків)", e_bad_request: "Щось не так із запитом — онови сторінку",
+    e_in_review: "Ця вакансія від фірми ще не перевірена, натисни \"✅ Схвалити\" в чаті з ботом",
+    e_forbidden: "Це лише для адміністратора", e_bad_vacancy: "Вакансію не знайдено, онови список", e_not_found: "Не знайдено: онови список",
+    e_bad_answer: "Відповідь задовга (до 1000 знаків)", e_bad_request: "Щось не так із запитом, онови сторінку",
   };
   const CONTRACTS = ["uop", "zlecenie", "b2b", "none"];
   const POLISH = ["none", "A2", "B1", "B2", "C1"];
@@ -1984,7 +1984,7 @@
 
   // ── Мої вакансії ──
   // Якими мовами вакансію вже видно: українська завжди, решту перекладає сервер
-  const trTag = (ls) => { const l = (ls || []).map((x) => x.toUpperCase()); return l.length === 3 ? "🌐 PL EN RU" : l.length ? "🌐 " + l.join(" ") + ", решта — скоро" : "🌐 поки лише UA"; };
+  const trTag = (ls) => { const l = (ls || []).map((x) => x.toUpperCase()); return l.length === 3 ? "🌐 PL EN RU" : l.length ? "🌐 " + l.join(" ") + ", решта скоро" : "🌐 поки лише UA"; };
   async function renderAdmVac() {
     const j = await admLoad("adm-vac", A.vac_h, "adm_vacancies", {}, "admReload");
     if (!j) return;
@@ -2001,7 +2001,7 @@
     return `<div class="vi${v.is_active ? "" : " off"}" data-act="vEdit" data-id="${v.id}">${vacThumb(v)}
       <div class="t"><b>${esc(v.title)}</b><span>${esc(v.company)} · ${esc(v.city)} · ${v.adults_only ? "18+" : "з 16"} · ${trTag(v.langs)}${v.sex ? " · " + (v.sex === "f" ? "👩" : "👨") : ""}</span>
       <div class="n">❤ ${v.likes}${nl} · 💬 ${v.questions}${nq} · ${v.is_active ? A.shown : A.hidden}${v.review === "pending" ? " · " + A.in_review : v.review === "rejected" && !v.is_active ? " · " + A.rejected_f : ""}</div></div>
-      <button class="sw${v.is_active ? " on" : ""}" role="switch" aria-checked="${v.is_active}" aria-label="${A.show_aria}" data-act="vTgl" data-id="${v.id}"></button></div>`;
+      <button class="sw${v.is_active ? " on" : ""}" role="switch" aria-checked="${v.is_active}" aria-label="${esc(A.show_aria)}" data-act="vTgl" data-id="${v.id}"></button></div>`;
   }
   function drawAdmVac() {
     const vs = S.vacs || [], n = S.admin || {};
@@ -2058,7 +2058,7 @@
       <div class="fld" id="vfCat"><span class="l">${A.f_cat} *</span><div class="chips">${CATS.map((c) => one("category", c, CAT_LABEL[FL()][c])).join("")}</div><div class="err"></div></div>
       <div class="fld" id="vfCity"><span class="l">${A.f_city} *</span><div class="chips">${CITIES.map((c) => `<button type="button" class="chip${!other && f.city === c ? " on" : ""}" data-act="vCity" data-v="${esc(c)}">${esc(c)}</button>`).join("")}` +
       `<button type="button" class="chip${other ? " on" : ""}" data-act="vCityOther">${T[FL()].city_other}</button></div>
-        <input class="other" id="vCityI" maxlength="40" placeholder="${A.ph_city}" value="${esc(other ? f.city : "")}"${other ? "" : " hidden"}><div class="err"></div></div>
+        <input class="other" id="vCityI" maxlength="40" placeholder="${esc(A.ph_city)}" value="${esc(other ? f.city : "")}"${other ? "" : " hidden"}><div class="err"></div></div>
       ${inp("vAddr", "vfAddr", A.f_addr, 120, e.address, A.ph_addr)}
       <div class="half">${inp("vPay", "vfPay", A.f_pay, 60, e.salary, A.ph_pay)}${inp("vSch", "vfSch", A.f_sch, 80, e.schedule, A.ph_sch)}</div>
       <div class="fld"><span class="l">${A.f_age}</span><div class="chips">${one("adults", true, A.age_18)}${one("adults", false, A.age_16)}</div></div>
@@ -2067,7 +2067,7 @@
       <div class="fld"><span class="l">${A.f_polish}</span><div class="chips">${POLISH.map((c) => one("polish", c, reqLabel(c))).join("")}</div><div class="hint">${A.pl_hint}</div></div>
       <div class="fld"><span class="l">${A.f_english}</span><div class="chips">${POLISH.map((c) => one("english", c, reqLabel(c))).join("")}</div><div class="hint">${A.opt_hint}</div></div>
       <div class="fld"><span class="l">${A.f_housing}</span><div class="chips">${one("housing", true, A.h_yes)}${one("housing", false, A.h_no)}</div><div class="hint">${A.opt_hint}</div></div>
-      <div class="fld" id="vfDesc"><label class="l" for="vDesc">${A.f_desc}</label><textarea id="vDesc" maxlength="600" placeholder="${A.ph_desc}">${esc(e.description)}</textarea><div class="err"></div></div>
+      <div class="fld" id="vfDesc"><label class="l" for="vDesc">${A.f_desc}</label><textarea id="vDesc" maxlength="600" placeholder="${esc(A.ph_desc)}">${esc(e.description)}</textarea><div class="err"></div></div>
       ${["duties", "offers", "requirements"].map((k) => `<div class="fld" id="vf_${k}"><label class="l" for="v_${k}">${A["f_" + k]}</label>` +
         `<textarea id="v_${k}" placeholder="${esc(A["ph_" + k])}">${esc((e[k] || []).join("\n"))}</textarea><div class="hint">${A.lines_hint}</div><div class="err"></div></div>`).join("")}
       ${v && !BIZ ? `<button type="button" class="btn2 bdel" data-act="vDel">${A.del}</button>` : ""}
@@ -2090,8 +2090,8 @@
       `<span>${n >= VPH_MAX ? A.ph_full : A.ph_add + (n ? ` (${n}/${VPH_MAX})` : "")}</span>`;
     $("#vUpRow").innerHTML = n
       ? `<div class="vths">${f.gal.map((g, i) => `<div class="vth${i ? "" : " main"}">${gSrc(g) ? `<img src="${esc(gSrc(g))}" alt="">` : "<i>🖼</i>"}` +
-          (i ? `<button type="button" class="vmain" data-act="vPhMain" data-i="${i}" aria-label="${A.ph_main}">⭐</button>` : `<em>⭐ ${A.ph_main_s}</em>`) +
-          `<button type="button" class="vrm" data-act="vPhRm" data-i="${i}" aria-label="${A.ph_rm}">✕</button></div>`).join("")}</div><span class="hint">${A.ph_hint2}</span>`
+          (i ? `<button type="button" class="vmain" data-act="vPhMain" data-i="${i}" aria-label="${esc(A.ph_main)}">⭐</button>` : `<em>⭐ ${A.ph_main_s}</em>`) +
+          `<button type="button" class="vrm" data-act="vPhRm" data-i="${i}" aria-label="${esc(A.ph_rm)}">✕</button></div>`).join("")}</div><span class="hint">${A.ph_hint2}</span>`
       : `<span class="hint">${A.ph_hint}</span>`;
   }
   const VPH_MAX = 5;
@@ -2228,7 +2228,7 @@
     if (!f) return;
     const d = vDraft();
     const v = {
-      ...d, category: d.category || "other", city: d.city || "—", title: d.title || A.pv_title, company: d.company || "—",
+      ...d, category: d.category || "other", city: d.city || "-", title: d.title || A.pv_title, company: d.company || "-",
       photo: f.gal.length ? gSrc(f.gal[0]) : null, photos: f.gal.map(gSrc).filter(Boolean), is_repeat: false,
     };
     openLayer(`<div class="body"><div class="pad"><div class="pvh">${A.pv_h}</div><div class="pvcard"><div class="card">${cardHTML(v)}</div></div>
@@ -2243,13 +2243,13 @@
   // бачить статус перевірки й цифри, ховає / показує вакансії. Анкети людей після ❤️ приходять їй у чат з ботом.
   const BT = {
     uk: {
-      reg_h: "Реєстрація фірми", reg_sub: "Кілька слів про вас — і можна додавати вакансії. Телефон бачимо лише ми.",
-      set_h: "Дані фірми", set_sub: "Назву фірми бачимо ми; у вакансії людям показується те, що ви напишете в полі «Фірма».",
-      f_firm: "Назва фірми", ph_firm: "Напр.: Автомийка «Блиск»", f_contact: "Ваше ім'я", ph_contact: "Напр.: Оксана",
+      reg_h: "Реєстрація фірми", reg_sub: "Кілька слів про вас, і можна додавати вакансії. Телефон бачимо лише ми.",
+      set_h: "Дані фірми", set_sub: "Назву фірми бачимо ми; у вакансії людям показується те, що ви напишете в полі \"Фірма\".",
+      f_firm: "Назва фірми", ph_firm: "Напр.: Автомийка \"Блиск\"", f_contact: "Ваше ім'я", ph_contact: "Напр.: Оксана",
       f_phone: "Телефон", f_lang: "Мова кабінету й повідомлень",
-      rules: "Реєструючись, ви погоджуєтесь: публікуємо лише справжню й легальну роботу, без оплати від кандидатів; назва й адреса — справжні. Анкети людей — лише для найму, нікому їх не передавайте.",
+      rules: "Реєструючись, ви погоджуєтесь: публікуємо лише справжню й легальну роботу, без оплати від кандидатів; назва й адреса справжні. Анкети людей: лише для найму, нікому їх не передавайте.",
       reg_btn: "Готово, далі", save_btn: "Зберегти",
-      e_bad_firm: "Напишіть назву фірми (2–80 знаків)", e_bad_contact: "Напишіть ваше ім'я (2–60 знаків)", e_bad_phone: "Перевірте номер телефону",
+      e_bad_firm: "Напишіть назву фірми (2-80 знаків)", e_bad_contact: "Напишіть ваше ім'я (2-60 знаків)", e_bad_phone: "Перевірте номер телефону",
       home_sub: "Хто поставить ❤️ вашій вакансії й дозволить показати анкету, з'явиться тут (натисніть на ❤) і в чаті з ботом.",
       new: "➕ Нова вакансія", new_s: "+ Нова",
       s_live: ["вакансія зараз видна людям", "вакансії зараз видно людям", "вакансій зараз видно людям"],
@@ -2259,37 +2259,37 @@
       pp_hidden: ["Ще {n} людина поставила ❤, але поки не дозволила показати анкету", "Ще {n} людини поставили ❤, але поки не дозволили показати анкету", "Ще {n} людей поставили ❤, але поки не дозволили показати анкету"],
       pp_none_h: "Поки нікого", pp_none_p: "Щойно хтось поставить ❤ і дозволить показати анкету, він з'явиться тут",
       st_new: "🆕 Нова людина", st_taken: "✋ Ви взяли", st_work: "✅ Вийшов на роботу", st_no: "❌ Не підійшов",
-      prio: "⚡ Пріоритет — активна людина в GroszykWork, радимо глянути першою",
+      prio: "⚡ Пріоритет: активна людина в GroszykWork, радимо глянути першою",
       lives: "Живе", langs: "Мови", wants: "Шукає", write_lang: "Мова спілкування", minor: "⚠️ Ще немає 18 років",
       pl_h: "🇵🇱 Польська", en_h: "🇬🇧 Англійська", no_speak: "не говорить", no_lvl: "рівень ще не вказано", need_low: "⚠️ ви просите від {r}", langs_more: "Інші мови",
-      p_hint: "Телефон і нік з'являться, коли натиснете «✋ Беру».", nophone: "Телефону немає", nonick: "Ніка в Telegram немає",
+      p_hint: "Телефон і нік з'являться, коли натиснете \"✋ Беру\".", nophone: "Телефону немає", nonick: "Ніка в Telegram немає",
       b_take: "✋ Беру", b_no: "❌ Не підійшов", b_work: "✅ Вийшов на роботу", b_call: "📞", b_write: "✉️ Написати",
       taken_at: "✋ Ви взяли анкету {d}", work_at: "✅ Перший день: {d}", no_at: "❌ Не підійшов ({d})",
       rt_new: "⭐ Ще без оцінок", rt_n: ["оцінка", "оцінки", "оцінок"], b_rate: "⭐ Оцінити людину", b_rerate: "⭐ Змінити оцінку", b_unrate: "↩️ Зняти оцінку",
       k_good: "👍 Гарно працює", k_weak: "👎 Погано працює", k_noint: "🚷 Не прийшов на співбесіду", k_noshow: "🕐 Не вийшов на стажування чи роботу", k_left: "🏃 Пішов без попередження", k_bad: "❗ Серйозне порушення",
       ask_rate: "Як усе пройшло?", ask_rate_p: "Оцінка змінює рейтинг людини, його бачать інші роботодавці. Людина отримає повідомлення.",
       rate_sure: "Людина одразу отримає повідомлення, а її рейтинг знизиться. Усе правильно?", b_yes: "✅ Так, надіслати", b_cancel: "Скасувати",
-      bad_p: "Напишіть, що сталося: коли й що саме. Це прочитає лише GroszykWork, інші роботодавці цього не побачать.", bad_ph: "Напр.: 20 грудня пішов зі зміни й забрав…", b_send: "Надіслати",
+      bad_p: "Напишіть, що сталося: коли й що саме. Це прочитає лише GroszykWork, інші роботодавці цього не побачать.", bad_ph: "Напр.: 20 грудня пішов зі зміни й забрав...", b_send: "Надіслати",
       my_rate: "Ваша оцінка: {k}", my_check: "Ваша оцінка: {k} (перевіряє GroszykWork)", t_rated: "⭐ Записали, рейтинг оновлено", t_bad: "✅ Дякуємо, передали. Перевіримо й самі напишемо людині", t_unrated: "↩️ Оцінку знято",
-      b_cv: "📎 Відкрити CV", cv_soon: "📎 Є CV, відкриється після «✋ Беру»",
+      b_cv: "📎 Відкрити CV", cv_soon: "📎 Є CV, відкриється після \"✋ Беру\"",
       ask_day: "Коли перший робочий день?", ask_no: "Чому не склалось?", r_noans: "Не відповідає", r_fit: "Не підходить", r_self: "Сам відмовився",
       d_today: "Сьогодні", d_tomorrow: "Завтра", d_yesterday: "Вчора", t_taken: "✋ Записали. Тепер видно телефон і нік",
-      empty_h: "Ще немає вакансій", empty_p: "Додайте першу — ми перевіримо її й опублікуємо (зазвичай протягом 6 годин)",
+      empty_h: "Ще немає вакансій", empty_p: "Додайте першу: ми перевіримо її й опублікуємо (зазвичай протягом 6 годин)",
       st_pending: "⏳ На перевірці", st_live: "✅ Опубліковано", st_hidden: "🙈 Сховано", st_rej: "❌ Не опубліковано",
       st_draft: "⏳ зміни на перевірці", st_draft_rej: "❌ зміни не прийнято", why: "Причина: ",
       nums: "👀 {v} побачили · ❤ {l} поставили · ✋ {t} ви взяли", show_aria: "Показувати людям", settings: "⚙️ Дані фірми",
-      limit: "Це максимум — {n} вакансій. Якщо треба більше, напишіть нам у чат з ботом.",
-      t_sent: "📤 Надіслано на перевірку! Напишемо в чат, щойно опублікуємо", t_shown: "👁 Вакансію знову видно людям", t_hidden: "🙈 Вакансію сховано — люди її не бачать",
+      limit: "Це максимум: {n} вакансій. Якщо треба більше, напишіть нам у чат з ботом.",
+      t_sent: "📤 Надіслано на перевірку! Напишемо в чат, щойно опублікуємо", t_shown: "👁 Вакансію знову видно людям", t_hidden: "🙈 Вакансію сховано: люди її не бачать",
       t_saved: "✅ Збережено", lang_uk: "Українська", lang_pl: "Polski",
     },
     pl: {
-      reg_h: "Rejestracja firmy", reg_sub: "Kilka słów o Was — i można dodawać oferty. Telefon widzimy tylko my.",
-      set_h: "Dane firmy", set_sub: "Nazwę firmy widzimy my; w ofercie ludzie widzą to, co wpiszesz w polu „Firma”.",
+      reg_h: "Rejestracja firmy", reg_sub: "Kilka słów o Was, i można dodawać oferty. Telefon widzimy tylko my.",
+      set_h: "Dane firmy", set_sub: "Nazwę firmy widzimy my; w ofercie ludzie widzą to, co wpiszesz w polu \"Firma\".",
       f_firm: "Nazwa firmy", ph_firm: "Np.: Myjnia Blask", f_contact: "Twoje imię", ph_contact: "Np.: Anna",
       f_phone: "Telefon", f_lang: "Język panelu i wiadomości",
-      rules: "Rejestrując się, zgadzasz się: publikujemy tylko prawdziwą i legalną pracę, bez opłat od kandydatów; nazwa i adres są prawdziwe. Profile kandydatów służą tylko do zatrudnienia — nie przekazuj ich nikomu.",
+      rules: "Rejestrując się, zgadzasz się: publikujemy tylko prawdziwą i legalną pracę, bez opłat od kandydatów; nazwa i adres są prawdziwe. Profile kandydatów służą tylko do zatrudnienia, nie przekazuj ich nikomu.",
       reg_btn: "Gotowe, dalej", save_btn: "Zapisz",
-      e_bad_firm: "Wpisz nazwę firmy (2–80 znaków)", e_bad_contact: "Wpisz swoje imię (2–60 znaków)", e_bad_phone: "Sprawdź numer telefonu",
+      e_bad_firm: "Wpisz nazwę firmy (2-80 znaków)", e_bad_contact: "Wpisz swoje imię (2-60 znaków)", e_bad_phone: "Sprawdź numer telefonu",
       home_sub: "Kto da ❤️ Twojej ofercie i zgodzi się pokazać profil, pojawi się tutaj (kliknij ❤) i na czacie z botem.",
       new: "➕ Nowa oferta", new_s: "+ Nowa",
       s_live: ["oferta widoczna teraz", "oferty widoczne teraz", "ofert widocznych teraz"],
@@ -2299,75 +2299,75 @@
       pp_hidden: ["Jeszcze {n} osoba dała ❤, ale na razie nie zgodziła się pokazać profilu", "Jeszcze {n} osoby dały ❤, ale na razie nie zgodziły się pokazać profilu", "Jeszcze {n} osób dało ❤, ale na razie nie zgodziło się pokazać profilu"],
       pp_none_h: "Na razie nikogo", pp_none_p: "Gdy ktoś da ❤ i zgodzi się pokazać profil, pojawi się tutaj",
       st_new: "🆕 Nowa osoba", st_taken: "✋ Wzięte", st_work: "✅ Zaczął pracę", st_no: "❌ Nie pasuje",
-      prio: "⚡ Priorytet — aktywna osoba w GroszykWork, warto obejrzeć najpierw",
+      prio: "⚡ Priorytet: aktywna osoba w GroszykWork, warto obejrzeć najpierw",
       lives: "Mieszka", langs: "Języki", wants: "Szuka", write_lang: "Język kontaktu", minor: "⚠️ Osoba nie ma jeszcze 18 lat",
       pl_h: "🇵🇱 Polski", en_h: "🇬🇧 Angielski", no_speak: "nie mówi", no_lvl: "poziom jeszcze nie podany", need_low: "⚠️ wymagacie od {r}", langs_more: "Inne języki",
-      p_hint: "Telefon i nick zobaczysz po kliknięciu „✋ Biorę”.", nophone: "Brak telefonu", nonick: "Brak nicku w Telegramie",
+      p_hint: "Telefon i nick zobaczysz po kliknięciu \"✋ Biorę\".", nophone: "Brak telefonu", nonick: "Brak nicku w Telegramie",
       b_take: "✋ Biorę", b_no: "❌ Nie pasuje", b_work: "✅ Zaczął pracę", b_call: "📞", b_write: "✉️ Napisz",
       taken_at: "✋ Profil wzięty {d}", work_at: "✅ Pierwszy dzień: {d}", no_at: "❌ Nie pasuje ({d})",
       rt_new: "⭐ Jeszcze bez opinii", rt_n: ["opinia", "opinie", "opinii"], b_rate: "⭐ Oceń osobę", b_rerate: "⭐ Zmień opinię", b_unrate: "↩️ Usuń opinię",
       k_good: "👍 Dobrze pracuje", k_weak: "👎 Słabo pracuje", k_noint: "🚷 Nie przyszedł na rozmowę", k_noshow: "🕐 Nie przyszedł na staż lub do pracy", k_left: "🏃 Odszedł bez uprzedzenia", k_bad: "❗ Poważne naruszenie",
       ask_rate: "Jak poszło?", ask_rate_p: "Twoja opinia zmienia ocenę osoby, widzą ją inni pracodawcy. Osoba dostanie wiadomość.",
       rate_sure: "Osoba od razu dostanie wiadomość, a jej ocena spadnie. Wszystko się zgadza?", b_yes: "✅ Tak, wyślij", b_cancel: "Anuluj",
-      bad_p: "Napisz, co się stało: kiedy i co dokładnie. Przeczyta to tylko GroszykWork, inni pracodawcy tego nie zobaczą.", bad_ph: "Np.: 20 grudnia wyszedł ze zmiany i zabrał…", b_send: "Wyślij",
+      bad_p: "Napisz, co się stało: kiedy i co dokładnie. Przeczyta to tylko GroszykWork, inni pracodawcy tego nie zobaczą.", bad_ph: "Np.: 20 grudnia wyszedł ze zmiany i zabrał...", b_send: "Wyślij",
       my_rate: "Twoja opinia: {k}", my_check: "Twoja opinia: {k} (sprawdza GroszykWork)", t_rated: "⭐ Zapisane, ocena zaktualizowana", t_bad: "✅ Dziękujemy, przekazane. Sprawdzimy i sami napiszemy do tej osoby", t_unrated: "↩️ Opinia usunięta",
-      b_cv: "📎 Otwórz CV", cv_soon: "📎 Jest CV, otworzysz je po „✋ Biorę”",
+      b_cv: "📎 Otwórz CV", cv_soon: "📎 Jest CV, otworzysz je po \"✋ Biorę\"",
       ask_day: "Kiedy pierwszy dzień pracy?", ask_no: "Dlaczego się nie udało?", r_noans: "Nie odpowiada", r_fit: "Nie pasuje", r_self: "Osoba zrezygnowała",
       d_today: "Dziś", d_tomorrow: "Jutro", d_yesterday: "Wczoraj", t_taken: "✋ Zapisane. Teraz widać telefon i nick",
-      empty_h: "Nie ma jeszcze ofert", empty_p: "Dodaj pierwszą — sprawdzimy ją i opublikujemy (zwykle w ciągu 6 godzin)",
+      empty_h: "Nie ma jeszcze ofert", empty_p: "Dodaj pierwszą: sprawdzimy ją i opublikujemy (zwykle w ciągu 6 godzin)",
       st_pending: "⏳ W weryfikacji", st_live: "✅ Opublikowana", st_hidden: "🙈 Ukryta", st_rej: "❌ Nieopublikowana",
       st_draft: "⏳ zmiany w weryfikacji", st_draft_rej: "❌ zmiany nieprzyjęte", why: "Powód: ",
       nums: "👀 {v} zobaczyło · ❤ {l} dało · ✋ {t} wziętych", show_aria: "Pokazuj ludziom", settings: "⚙️ Dane firmy",
-      limit: "To maksimum — {n} ofert. Jeśli potrzebujesz więcej, napisz do nas na czacie z botem.",
-      t_sent: "📤 Wysłano do weryfikacji! Napiszemy na czacie, gdy opublikujemy", t_shown: "👁 Oferta znów jest widoczna", t_hidden: "🙈 Oferta ukryta — ludzie jej nie widzą",
+      limit: "To maksimum: {n} ofert. Jeśli potrzebujesz więcej, napisz do nas na czacie z botem.",
+      t_sent: "📤 Wysłano do weryfikacji! Napiszemy na czacie, gdy opublikujemy", t_shown: "👁 Oferta znów jest widoczna", t_hidden: "🙈 Oferta ukryta: ludzie jej nie widzą",
       t_saved: "✅ Zapisano", lang_uk: "Українська", lang_pl: "Polski",
     },
   };
   // Форма вакансії для фірми: ті самі поля, що в адміна, але звертаємось на «ви» / польською
   const AF = {
     uk: {
-      f_new: "Нова вакансія", f_new_sub: "Заповніть — ми перевіримо й опублікуємо, зазвичай протягом 6 годин.",
+      f_new: "Нова вакансія", f_new_sub: "Заповніть: ми перевіримо й опублікуємо, зазвичай протягом 6 годин.",
       f_edit: "Змінити вакансію", f_edit_sub: "Зміни підуть на перевірку. Доти люди бачать попередню версію.",
-      f_co: "Фірма (видно людям)", f_addr: "Адреса (видно людям)", ph_co: "Напр.: Автомийка «Блиск»", ph_addr: "Напр.: ul. Puławska 10, Warszawa",
-      ph_city: "Напишіть місто", lines_hint: "Кожен пункт — з нового рядка (до 8 пунктів)", opt_hint: "Натисніть ще раз, щоб зняти вибір",
-      ph_hint: "Додайте 1–5 справжніх фото місця роботи — так відгукуються охочіше. Без фото буде картинка за категорією.",
-      ph_hint2: "Перше фото — головне, його видно на картці. Решту людина гортає в «Детальніше». Можна вибрати кілька одразу",
-      e_photo_stale: "Фото вже змінились — відкрийте вакансію ще раз", e_too_big: "Фото разом завеликі — додайте частину, надішліть, потім решту",
-      e_title: "Напишіть посаду — від 2 до 80 знаків", e_co: "Напишіть назву фірми", e_cat: "Оберіть категорію", e_city: "Вкажіть місто",
-      e_photo_read: "Не вдалося відкрити фото — оберіть інше", e_bad_sex: "Оберіть, кого шукаєте",
+      f_co: "Фірма (видно людям)", f_addr: "Адреса (видно людям)", ph_co: "Напр.: Автомийка \"Блиск\"", ph_addr: "Напр.: ul. Puławska 10, Warszawa",
+      ph_city: "Напишіть місто", lines_hint: "Кожен пункт: з нового рядка (до 8 пунктів)", opt_hint: "Натисніть ще раз, щоб зняти вибір",
+      ph_hint: "Додайте 1-5 справжніх фото місця роботи, так відгукуються охочіше. Без фото буде картинка за категорією.",
+      ph_hint2: "Перше фото: головне, його видно на картці. Решту людина гортає в \"Детальніше\". Можна вибрати кілька одразу",
+      e_photo_stale: "Фото вже змінились, відкрийте вакансію ще раз", e_too_big: "Фото разом завеликі, додайте частину, надішліть, потім решту",
+      e_title: "Напишіть посаду: від 2 до 80 знаків", e_co: "Напишіть назву фірми", e_cat: "Оберіть категорію", e_city: "Вкажіть місто",
+      e_photo_read: "Не вдалося відкрити фото, оберіть інше", e_bad_sex: "Оберіть, кого шукаєте",
       f_sex: "Кого шукаєте", sex_warn: "⚠️ У Польщі обирати людей за статтю можна, лише якщо цього справді вимагає сама робота. Інакше людина може піти до суду.",
-      publish: "📤 Надіслати на перевірку", save: "📤 Надіслати на перевірку", saving: "Надсилаю…", preview: "👁 Як побачать люди",
+      publish: "📤 Надіслати на перевірку", save: "📤 Надіслати на перевірку", saving: "Надсилаю...", preview: "👁 Як побачать люди",
       leave_q: "Вийти без надсилання? Зміни пропадуть.", e_limit: "Більше вакансій додати не можна", e_no_firm: "Спершу зареєструйте фірму",
-      e_bad_vacancy: "Вакансію не знайдено — відкрийте кабінет ще раз",
+      e_bad_vacancy: "Вакансію не знайдено, відкрийте кабінет ще раз",
       e_gone: "Цю анкету вже веде GroszykWork", e_off: "Людина зараз недоступна",
-      e_locked: "Цю оцінку GroszykWork уже перевірив, змінити її не можна", e_need_note: "Напишіть, що сталося — хоча б 10 знаків",
+      e_locked: "Цю оцінку GroszykWork уже перевірив, змінити її не можна", e_need_note: "Напишіть, що сталося, хоча б 10 знаків",
     },
     pl: {
-      f_new: "Nowa oferta", f_new_sub: "Wypełnij — sprawdzimy i opublikujemy, zwykle w ciągu 6 godzin.",
+      f_new: "Nowa oferta", f_new_sub: "Wypełnij: sprawdzimy i opublikujemy, zwykle w ciągu 6 godzin.",
       f_edit: "Zmień ofertę", f_edit_sub: "Zmiany trafią do weryfikacji. Do tego czasu ludzie widzą poprzednią wersję.",
-      ph_add: "📷 Dodaj zdjęcia", ph_change: "📷 Zmień zdjęcie", ph_rm: "Usuń zdjęcie", ph_full: "📷 Już 5 zdjęć — to maksimum",
-      ph_main: "Ustaw jako główne", ph_main_s: "Główne", ph_max: "Maksymalnie 5 zdjęć — dodano {n}",
-      ph_hint2: "Pierwsze zdjęcie jest główne, widać je na karcie. Resztę ludzie przeglądają w „Szczegóły”. Możesz wybrać kilka naraz",
-      ph_hint: "Dodaj 1–5 prawdziwych zdjęć miejsca pracy — wtedy ludzie chętniej się zgłaszają. Bez zdjęć będzie obrazek kategorii.",
-      e_too_many_photos: "Maksymalnie 5 zdjęć", e_photo_stale: "Zdjęcia już się zmieniły — otwórz ofertę jeszcze raz", e_too_big: "Zdjęcia razem są za duże — dodaj część, wyślij, potem resztę",
+      ph_add: "📷 Dodaj zdjęcia", ph_change: "📷 Zmień zdjęcie", ph_rm: "Usuń zdjęcie", ph_full: "📷 Już 5 zdjęć, to maksimum",
+      ph_main: "Ustaw jako główne", ph_main_s: "Główne", ph_max: "Maksymalnie 5 zdjęć, dodano {n}",
+      ph_hint2: "Pierwsze zdjęcie jest główne, widać je na karcie. Resztę ludzie przeglądają w \"Szczegóły\". Możesz wybrać kilka naraz",
+      ph_hint: "Dodaj 1-5 prawdziwych zdjęć miejsca pracy, wtedy ludzie chętniej się zgłaszają. Bez zdjęć będzie obrazek kategorii.",
+      e_too_many_photos: "Maksymalnie 5 zdjęć", e_photo_stale: "Zdjęcia już się zmieniły, otwórz ofertę jeszcze raz", e_too_big: "Zdjęcia razem są za duże, dodaj część, wyślij, potem resztę",
       f_title: "Stanowisko", f_co: "Firma (widoczna dla ludzi)", f_cat: "Kategoria", f_city: "Miasto", f_addr: "Adres (widoczny dla ludzi)", f_pay: "Wynagrodzenie", f_sch: "Grafik",
       f_contract: "Umowa", f_polish: "🇵🇱 Język polski", f_housing: "Zakwaterowanie", f_desc: "O pracy",
       f_duties: "Obowiązki", f_offers: "Oferujemy", f_requirements: "Wymagania", lines_hint: "Każdy punkt w nowej linii (do 8 punktów)",
       ph_title: "Np.: Myjący samochody, bez doświadczenia", ph_co: "Np.: Myjnia Blask", ph_city: "Wpisz miasto", ph_addr: "Np.: ul. Puławska 10, Warszawa",
-      ph_pay: "28–32 zł/h", ph_sch: "2/2, 8:00–20:00", ph_desc: "Krótko: jaka to praca i dla kogo",
+      ph_pay: "28-32 zł/h", ph_sch: "2/2, 8:00-20:00", ph_desc: "Krótko: jaka to praca i dla kogo",
       ph_duties: "Mycie samochodów\nObsługa klientów", ph_offers: "Szkolenie na start\nWypłata co tydzień", ph_requirements: "Od 18 lat\nSumienność",
       f_age: "Od jakiego wieku", age_18: "Tylko 18+", age_16: "Od 16 lat", f_sex: "Kogo szukasz", sex_all: "Wszystkich", sex_f: "👩 Tylko kobiety", sex_m: "👨 Tylko mężczyzn",
       sex_warn: "⚠️ W Polsce wybór kandydatów według płci jest dozwolony tylko wtedy, gdy naprawdę wymaga tego sama praca. Inaczej grozi to sprawą w sądzie.", e_bad_sex: "Wybierz, kogo szukasz",
       pl_none: "Niewymagany", pl_from: "od {l}", f_english: "🇬🇧 Język angielski (opcjonalnie)", h_yes: "🏠 Jest", h_no: "Brak", opt_hint: "Naciśnij jeszcze raz, aby odznaczyć",
       pl_hint: "Osobom z niższym poziomem pokażemy ofertę, ale w profilu będzie znak ⚠️, żeby nie zgadywać",
-      preview: "👁 Jak zobaczą ludzie", publish: "📤 Wyślij do weryfikacji", save: "📤 Wyślij do weryfikacji", saving: "Wysyłam…",
+      preview: "👁 Jak zobaczą ludzie", publish: "📤 Wyślij do weryfikacji", save: "📤 Wyślij do weryfikacji", saving: "Wysyłam...",
       leave_q: "Wyjść bez wysyłania? Zmiany przepadną.",
-      pv_h: "Tak ludzie widzą kartę", pv_more: "A tak — po „Szczegóły”", pv_close: "Zamknij podgląd", pv_title: "Stanowisko",
-      e_title: "Wpisz stanowisko — od 2 do 80 znaków", e_co: "Wpisz nazwę firmy", e_cat: "Wybierz kategorię", e_city: "Podaj miasto",
-      e_desc: "Za długo — do 600 znaków", e_lines: "Do 8 punktów, każdy do 120 znaków", e_photo_read: "Nie udało się otworzyć zdjęcia — wybierz inne",
-      e_limit: "Nie można dodać więcej ofert", e_no_firm: "Najpierw zarejestruj firmę", e_bad_vacancy: "Nie znaleziono oferty — otwórz panel jeszcze raz",
+      pv_h: "Tak ludzie widzą kartę", pv_more: "A tak: po \"Szczegóły\"", pv_close: "Zamknij podgląd", pv_title: "Stanowisko",
+      e_title: "Wpisz stanowisko: od 2 do 80 znaków", e_co: "Wpisz nazwę firmy", e_cat: "Wybierz kategorię", e_city: "Podaj miasto",
+      e_desc: "Za długo: do 600 znaków", e_lines: "Do 8 punktów, każdy do 120 znaków", e_photo_read: "Nie udało się otworzyć zdjęcia, wybierz inne",
+      e_limit: "Nie można dodać więcej ofert", e_no_firm: "Najpierw zarejestruj firmę", e_bad_vacancy: "Nie znaleziono oferty, otwórz panel jeszcze raz",
       e_gone: "Tym profilem zajmuje się już GroszykWork", e_off: "Osoba jest teraz niedostępna",
-      e_locked: "GroszykWork już sprawdził tę opinię, nie można jej zmienić", e_need_note: "Napisz, co się stało — co najmniej 10 znaków",
+      e_locked: "GroszykWork już sprawdził tę opinię, nie można jej zmienić", e_need_note: "Napisz, co się stało, co najmniej 10 znaków",
     },
   };
   let B = BT.uk;
@@ -2397,7 +2397,7 @@
   }
   function bItem(v) {
     const note = v.review === "rejected" && v.note ? `<div class="n bnote">${B.why}${esc(v.note)}</div>` : "";
-    const sw = v.approved ? `<button class="sw${v.is_active ? " on" : ""}" role="switch" aria-checked="${v.is_active}" aria-label="${B.show_aria}" data-act="bTgl" data-id="${v.id}"></button>` : "";
+    const sw = v.approved ? `<button class="sw${v.is_active ? " on" : ""}" role="switch" aria-checked="${v.is_active}" aria-label="${esc(B.show_aria)}" data-act="bTgl" data-id="${v.id}"></button>` : "";
     const nums = B.nums.replace("{v}", v.views || 0).replace("{l}", v.likes || 0).replace("{t}", v.taken || 0);
     return `<div class="vi${!v.approved || v.is_active ? "" : " off"}" data-act="bEdit" data-id="${v.id}">${vacThumb(v)}
       <div class="t"><b>${esc(v.title)}</b><span>${esc(bState(v))}</span><div class="n">${v.approved ? nums : esc(v.city)}</div>${note}</div>${sw}</div>`;
@@ -2469,7 +2469,7 @@
     if (k === "good" || k === "x") { closeSheet(); bAct("rate", { code: k }); return; }
     closeSheet();
     if (k === "bad") {
-      openSheet(`<h3>${B.k_bad}</h3><p>${B.bad_p}</p><textarea id="bNote" maxlength="1000" placeholder="${esc(B.bad_ph)}" aria-label="${B.k_bad}"></textarea><div class="err" id="bNoteE"></div><button class="btn" data-act="bRateBad">${B.b_send}</button>`);
+      openSheet(`<h3>${B.k_bad}</h3><p>${B.bad_p}</p><textarea id="bNote" maxlength="1000" placeholder="${esc(B.bad_ph)}" aria-label="${esc(B.k_bad)}"></textarea><div class="err" id="bNoteE"></div><button class="btn" data-act="bRateBad">${B.b_send}</button>`);
       return;
     }
     openSheet(`<h3>${B["k_" + k]}</h3><p>${B.rate_sure}</p><button class="btn" data-act="bRateYes" data-k="${k}">${B.b_yes}</button><button class="btn2 mt8" data-act="sheetClose">${B.b_cancel}</button>`);
@@ -2676,8 +2676,8 @@
     const tags = (r.relike_at ? `<i class="tagx">${A.tag_re}</i>` : "") + (r.invited_at && !rej ? `<i class="tagx">${A.tag_inv}</i>` : "");
     const by = r.invited_by && r.invited_by.name ? r.invited_by : null;
     return `<div class="cand${done ? " done" : ""}${rej ? " rej" : ""}${r.priority ? " gold" : ""}" id="rc${i}">
-      <div class="ctop"><button class="ava" data-act="photoBig" data-i="${i}" aria-label="${A.photo_aria}">${avaInner(r.photo)}</button>
-      <div><b>${esc(r.name)}, ${esc(r.age)}${r.sex === "f" ? " 👩" : r.sex === "m" ? " 👨" : ""}${Number(r.age) < 18 ? `<i class="warn">16–17</i>` : ""}${tags}${r.rating ? ` <i class="rts">⭐ ${esc(r.rating.s)}</i>` : ""}</b>
+      <div class="ctop"><button class="ava" data-act="photoBig" data-i="${i}" aria-label="${esc(A.photo_aria)}">${avaInner(r.photo)}</button>
+      <div><b>${esc(r.name)}, ${esc(r.age)}${r.sex === "f" ? " 👩" : r.sex === "m" ? " 👨" : ""}${Number(r.age) < 18 ? `<i class="warn">16-17</i>` : ""}${tags}${r.rating ? ` <i class="rts">⭐ ${esc(r.rating.s)}</i>` : ""}</b>
       <span>📍 ${esc(r.city)} · 🗣 ${esc((r.languages || []).map((x) => (x === "other" && r.other_lang ? r.other_lang : SPOKEN_SHORT[x] || x) + ((r.lang_levels || {})[x] ? " " + r.lang_levels[x] : "")).join(", "))}${pLow(r) ? ` <i class="warn">⚠️ PL</i>` : ""}</span>
       <span>${esc(ago(r.created_at))}${tel ? " · 📱 " + esc(r.phone) : ""}</span>${badges(r.priority, lvlOf(r), r.badges, "uk")}</div></div>
       <div class="about">❤ ${esc(r.vacancy_title)} · ${esc(r.vacancy_company)}${r.vacancy_city ? ", " + esc(r.vacancy_city) : ""}</div>
@@ -2790,10 +2790,10 @@
     const ini = String(q.name || "?").trim().charAt(0).toUpperCase() || "?";
     const tail = q.answered_at
       ? `<div class="bub me">${esc(q.answer)}<small>${q.delivered ? A.delivered : A.not_delivered + (q.deliver_error ? ": " + esc(humanErr(q.deliver_error)) : "")}</small></div>`
-      : `<div class="reply"><textarea id="qa${i}" rows="1" maxlength="1000" placeholder="${A.reply_ph}" aria-label="${A.reply_ph}"></textarea>` +
-        `<button data-act="qAns" data-i="${i}" aria-label="${A.send}">➤</button></div>`;
+      : `<div class="reply"><textarea id="qa${i}" rows="1" maxlength="1000" placeholder="${esc(A.reply_ph)}" aria-label="${esc(A.reply_ph)}"></textarea>` +
+        `<button data-act="qAns" data-i="${i}" aria-label="${esc(A.send)}">➤</button></div>`;
     return `<div class="qt" id="qt${i}"><div class="who"><div class="ava ini">${esc(ini)}</div><div><b>${esc(q.name)}${q.age ? ", " + esc(q.age) : ""}</b>` +
-      `<span>${A.about_v} «${esc(q.vacancy_title)}${q.vacancy_company ? " · " + esc(q.vacancy_company) : ""}»</span></div></div>
+      `<span>${A.about_v} "${esc(q.vacancy_title)}${q.vacancy_company ? " · " + esc(q.vacancy_company) : ""}"</span></div></div>
       <div class="bub">${esc(q.text)}<small>${esc(ago(q.created_at))}</small></div>${tail}</div>`;
   }
   ACT.qAns = async (btn) => {
