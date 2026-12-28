@@ -96,7 +96,7 @@
       nn_btn: "🔔 Повідомити, коли з'являться нові", nn_on: "🔔 Напишемо, щойно в {city} з'являться нові вакансії", nn_done: "✅ Готово! Напишемо, щойно в {city} з'являться нові вакансії",
       nn_b: "Нові вакансії в моєму місті", nn_s: "Повідомлення, коли в {city} з'являться нові", nn_offd: "🔕 Вимкнено: про нові вакансії більше не писатимемо. Передумаєш: увімкни перемикач нижче", nn_was_off: "🔕 Ці повідомлення вже вимкнені",
       tab_my: "Відгуки", my_h: "Мої відгуки", my_sub: "Вакансії, які тобі сподобались, і що з ними зараз", my_empty_h: "Тут поки порожньо", my_empty_p: "Натисни ❤ на вакансії, і вона з'явиться тут", my_go: "Гортати вакансії",
-      s_waiting: "⏳ Розглядаємо", s_contacted: "📞 Ми з тобою зв'язались", s_rejected: "❌ Цього разу не підійшло", s_invited: "💌 Тебе запрошують знову", s_firm: "📞 Фірма взяла твій контакт, чекай дзвінка", s_meet: "📅 Тебе запросили на співбесіду", s_hired: "🎉 Тебе беруть на роботу", s_closed: "🔒 Вакансію вже закрито",
+      s_waiting: "⏳ Розглядаємо", s_contacted: "📞 Ми з тобою зв'язались", s_rejected: "❌ Цього разу не підійшло", s_self: "🙅 Ти відмови{вся|лась|вся(лась)} від цієї роботи", s_invited: "💌 Тебе запрошують знову", s_firm: "📞 Фірма взяла твій контакт, чекай дзвінка", s_meet: "📅 Тебе запросили на співбесіду", s_hired: "🎉 Тебе беруть на роботу", s_closed: "🔒 Вакансію вже закрито",
       r_polish: "потрібна польська мова", r_experience: "потрібен досвід", r_filled: "на цю вакансію вже знайшли людину", r_schedule: "не підійшов графік або вік",
       relike: "🔁 Відгукнутися ще раз", relike_hint: "Онови анкету (фото, \"про себе\", мови), і зможеш відгукнутися ще раз", relike_used: "Другу спробу вже використано", relike_done: "🔁 Готово! Ми знову розглянемо тебе на цю вакансію",
       e_profile_unchanged: "Спершу онови анкету: фото, \"про себе\", мови чи роботу", e_relike_used: "Другу спробу вже використано", e_not_rejected: "Цей відгук ще розглядають", e_paused: "Спершу увімкни анкету в профілі",
@@ -179,7 +179,7 @@
       nn_btn: "🔔 Powiadom o nowych ofertach", nn_on: "🔔 Napiszemy, gdy w {city} pojawią się nowe oferty", nn_done: "✅ Gotowe! Napiszemy, gdy w {city} pojawią się nowe oferty",
       nn_b: "Nowe oferty w moim mieście", nn_s: "Powiadomienie, gdy w {city} pojawią się nowe", nn_offd: "🔕 Wyłączone: nie będziemy już pisać o nowych ofertach. Zmienisz zdanie: włącz przełącznik poniżej", nn_was_off: "🔕 Te powiadomienia są już wyłączone",
       tab_my: "Zgłoszenia", my_h: "Moje zgłoszenia", my_sub: "Oferty, które Ci się spodobały, i co się z nimi dzieje", my_empty_h: "Na razie pusto", my_empty_p: "Naciśnij ❤ przy ofercie, pojawi się tutaj", my_go: "Przeglądaj oferty",
-      s_waiting: "⏳ Rozpatrujemy", s_contacted: "📞 Skontaktowaliśmy się z Tobą", s_rejected: "❌ Tym razem się nie udało", s_invited: "💌 Zapraszamy ponownie", s_firm: "📞 Firma pobrała Twój kontakt, czekaj na telefon", s_meet: "📅 Zaproszenie na rozmowę", s_hired: "🎉 Zatrudniają Cię", s_closed: "🔒 Oferta jest już zamknięta",
+      s_waiting: "⏳ Rozpatrujemy", s_contacted: "📞 Skontaktowaliśmy się z Tobą", s_rejected: "❌ Tym razem się nie udało", s_self: "🙅 Zrezygnował{eś|aś|eś(aś)} z tej pracy", s_invited: "💌 Zapraszamy ponownie", s_firm: "📞 Firma pobrała Twój kontakt, czekaj na telefon", s_meet: "📅 Zaproszenie na rozmowę", s_hired: "🎉 Zatrudniają Cię", s_closed: "🔒 Oferta jest już zamknięta",
       r_polish: "potrzebny jest język polski", r_experience: "potrzebne jest doświadczenie", r_filled: "na tę ofertę już znaleziono osobę", r_schedule: "nie pasuje grafik lub wiek",
       relike: "🔁 Zgłoś się ponownie", relike_hint: "Zaktualizuj profil (zdjęcie, \"O sobie\", języki), i zgłoś się ponownie", relike_used: "Druga próba już wykorzystana", relike_done: "🔁 Gotowe! Rozpatrzymy Cię ponownie",
       e_profile_unchanged: "Najpierw zaktualizuj profil: zdjęcie, \"O sobie\", języki lub pracę", e_relike_used: "Druga próba już wykorzystana", e_not_rejected: "To zgłoszenie jest jeszcze rozpatrywane", e_paused: "Najpierw włącz profil",
@@ -262,7 +262,7 @@
       nn_btn: "🔔 Notify me about new jobs", nn_on: "🔔 We'll message you when new jobs appear in {city}", nn_done: "✅ Done! We'll message you when new jobs appear in {city}",
       nn_b: "New jobs in my city", nn_s: "A message when new jobs appear in {city}", nn_offd: "🔕 Turned off: we won't message you about new jobs. Changed your mind? Use the switch below", nn_was_off: "🔕 These messages are already off",
       tab_my: "Applied", my_h: "My applications", my_sub: "Jobs you liked and what's happening with them", my_empty_h: "Nothing here yet", my_empty_p: "Tap ❤ on a job, it will appear here", my_go: "Browse jobs",
-      s_waiting: "⏳ Under review", s_contacted: "📞 We've contacted you", s_rejected: "❌ Didn't work out this time", s_invited: "💌 You're invited again", s_firm: "📞 The employer took your contact, expect a call", s_meet: "📅 You're invited to an interview", s_hired: "🎉 You're hired", s_closed: "🔒 This job is already closed",
+      s_waiting: "⏳ Under review", s_contacted: "📞 We've contacted you", s_rejected: "❌ Didn't work out this time", s_self: "🙅 You declined this job", s_invited: "💌 You're invited again", s_firm: "📞 The employer took your contact, expect a call", s_meet: "📅 You're invited to an interview", s_hired: "🎉 You're hired", s_closed: "🔒 This job is already closed",
       r_polish: "Polish is required", r_experience: "experience is required", r_filled: "the position has already been filled", r_schedule: "the schedule or age doesn't fit",
       relike: "🔁 Apply again", relike_hint: "Update your profile (photo, \"About me\", languages) and you can apply again", relike_used: "Second try already used", relike_done: "🔁 Done! We'll consider you again",
       e_profile_unchanged: "First update your profile: photo, \"About me\", languages or jobs", e_relike_used: "Second try already used", e_not_rejected: "This application is still under review", e_paused: "First turn your profile on",
@@ -345,7 +345,7 @@
       nn_btn: "🔔 Сообщить, когда появятся новые", nn_on: "🔔 Напишем, как только в городе {city} появятся новые вакансии", nn_done: "✅ Готово! Напишем, как только в городе {city} появятся новые вакансии",
       nn_b: "Новые вакансии в моём городе", nn_s: "Сообщение, когда в городе {city} появятся новые", nn_offd: "🔕 Выключено: о новых вакансиях больше писать не будем. Передумаешь: включи переключатель ниже", nn_was_off: "🔕 Эти сообщения уже выключены",
       tab_my: "Отклики", my_h: "Мои отклики", my_sub: "Вакансии, которые тебе понравились, и что с ними сейчас", my_empty_h: "Здесь пока пусто", my_empty_p: "Нажми ❤ на вакансии, и она появится здесь", my_go: "Листать вакансии",
-      s_waiting: "⏳ Рассматриваем", s_contacted: "📞 Мы с тобой связались", s_rejected: "❌ В этот раз не подошло", s_invited: "💌 Тебя приглашают снова", s_firm: "📞 Фирма взяла твой контакт, жди звонка", s_meet: "📅 Тебя пригласили на собеседование", s_hired: "🎉 Тебя берут на работу", s_closed: "🔒 Вакансия уже закрыта",
+      s_waiting: "⏳ Рассматриваем", s_contacted: "📞 Мы с тобой связались", s_rejected: "❌ В этот раз не подошло", s_self: "🙅 Ты отказал{ся|ась|ся(ась)} от этой работы", s_invited: "💌 Тебя приглашают снова", s_firm: "📞 Фирма взяла твой контакт, жди звонка", s_meet: "📅 Тебя пригласили на собеседование", s_hired: "🎉 Тебя берут на работу", s_closed: "🔒 Вакансия уже закрыта",
       r_polish: "нужен польский язык", r_experience: "нужен опыт", r_filled: "на эту вакансию уже нашли человека", r_schedule: "не подошёл график или возраст",
       relike: "🔁 Откликнуться ещё раз", relike_hint: "Обнови анкету (фото, \"О себе\", языки), и сможешь откликнуться ещё раз", relike_used: "Вторая попытка уже использована", relike_done: "🔁 Готово! Мы снова рассмотрим тебя на эту вакансию",
       e_profile_unchanged: "Сначала обнови анкету: фото, \"О себе\", языки или работу", e_relike_used: "Вторая попытка уже использована", e_not_rejected: "Этот отклик ещё рассматривают", e_paused: "Сначала включи анкету в профиле",
@@ -589,6 +589,8 @@
       `<a class="btn" href="${BOT_URL}" style="text-decoration:none">${t("nogram_b")}</a></div>`);
   }
   const LOC = { uk: "uk-UA", pl: "pl-PL", en: "en-GB", ru: "ru-RU" };
+  // Рід за статтю людини: "Вийш{ов|ла|ов(ла)}" дає хлопцю "Вийшов", дівчині "Вийшла", без статі "Вийшов(ла)" (як у боті)
+  const gx = (t, sex) => String(t || "").replace(/\{([^|{}]*)\|([^|{}]*)\|([^|{}]*)\}/g, (_, m, f, n) => (sex === "m" ? m : sex === "f" ? f : n));
   const dayMonth = (iso) => { try { return new Date(iso).toLocaleDateString(LOC[L], { day: "numeric", month: "long" }); } catch { return String(iso).slice(0, 10); } };
   function viewBanned(j) {
     setLang(j.lang || L);
@@ -1818,15 +1820,17 @@
 
   // ── «❤️ Мої відгуки» (у кандидата — вкладка, в адміна — з профілю) ──
   function myItem(x0) {
-    const x = x0.firm ? { ...x0, status: x0.firm } : x0; // що робить фірма: контакт, співбесіда, беруть на роботу
+    // що робить фірма: контакт, співбесіда, беруть на роботу, відмова (через 15 хв), людина сама відмовилась
+    const fno = x0.firm === "no" || x0.firm === "self";
+    const x = x0.firm ? { ...x0, status: x0.firm === "no" ? "rejected" : x0.firm } : x0;
     const [em, g1, g2] = CAT_LOOK[x.category] || CAT_LOOK.other;
-    const why = x.status === "rejected" && x.reason && x.reason !== "none" ? ` - ${esc(t("r_" + x.reason))}` : "";
+    const why = x.status !== "rejected" ? "" : x0.why ? `: ${esc(x0.why)}` : x.reason && x.reason !== "none" ? `: ${esc(t("r_" + x.reason))}` : "";
     let tail = "";
     if (x.can_relike) tail = `<button class="btn" data-act="relike" data-id="${x.vacancy_id}">${t("relike")}</button>`;
-    else if (x.status === "rejected" && x.active && x.reason !== "filled") tail = `<div class="mnote">${t(x.relike_used ? "relike_used" : "relike_hint")}</div>`;
+    else if (!fno && x.status === "rejected" && x.active && x.reason !== "filled") tail = `<div class="mnote">${t(x.relike_used ? "relike_used" : "relike_hint")}</div>`;
     return `<div class="myv ${x.status}"><div class="mtop"><span class="mem" style="background:linear-gradient(135deg,${g1},${g2})">${em}</span>` +
       `<div><b>${esc(x.title)}</b><span>${esc(x.company)} · 📍 ${esc(x.city)}</span></div></div>` +
-      `<div class="mst">${t("s_" + x.status)}${why}${x.on && /^\d{4}-\d{2}-\d{2}$/.test(x.on) ? " · " + esc(dayMonth(x.on + "T12:00:00")) : ""}</div>` + (x.active ? "" : `<div class="mnote">${t("s_closed")}</div>`) + tail + `</div>`;
+      `<div class="mst">${x.status === "self" ? esc(gx(t("s_self"), S.cand && S.cand.sex)) : t("s_" + x.status)}${why}${x.on && /^\d{4}-\d{2}-\d{2}$/.test(x.on) ? " · " + esc(dayMonth(x.on + "T12:00:00")) : ""}</div>` + (x.active ? "" : `<div class="mnote">${t("s_closed")}</div>`) + tail + `</div>`;
   }
   const myItems = (list) => (list.length ? list.map(myItem).join("")
     : `<div class="empty inl">${coinSvg("")}<h3>${t("my_empty_h")}</h3><p>${t("my_empty_p")}</p>` +
@@ -2269,7 +2273,7 @@
       lives: "Живе", langs: "Мови", wants: "Шукає", write_lang: "Мова спілкування", minor: "⚠️ Ще немає 18 років",
       pl_h: "🇵🇱 Польська", en_h: "🇬🇧 Англійська", no_speak: "не говорить", no_lvl: "рівень ще не вказано", need_low: "⚠️ ви просите від {r}", langs_more: "Інші мови",
       p_hint: "Телефон і нік з'являться, коли натиснете \"📞 Отримати контакт\".", nophone: "Телефону немає", nonick: "Ніка в Telegram немає",
-      b_take: "📞 Отримати контакт", b_no: "❌ Не підходить", b_nogo: "❌ Не склалось", b_meet: "📅 Співбесіда", b_hire: "✅ Беремо на роботу", b_work: "✅ Вийшла на роботу", b_noshow: "🏃 Не вийшла", b_undo: "↩️ Скасувати крок", b_call: "📞", b_write: "✉️ Написати",
+      b_take: "📞 Отримати контакт", b_no: "❌ Не підходить", b_nogo: "❌ Не склалось", b_meet: "📅 Співбесіда", b_hire: "✅ Беремо на роботу", b_work: "✅ Вийш{ов|ла|ов(ла)} на роботу", b_noshow: "🏃 Не вийш{ов|ла|ов(ла)}", b_undo: "↩️ Скасувати крок", b_call: "📞", b_write: "✉️ Написати",
       taken_at: "📞 Контакт отримано {d}", meet_at: "📅 Співбесіда: {d}", meet_nd: "📅 Співбесіда, без дати", hire_at: "✅ Беремо на роботу, перший день: {d}", hire_nd: "✅ Беремо на роботу, перший день ще не відомий", work_at: "✅ Працює, перший день: {d}", no_at: "❌ Не склалось ({d}): {r}",
       step: "{p} Крок {n} з 4: {s}", s1: "нова анкета", s2: "контакт", s3: "співбесіда", s4: "беремо на роботу",
       rt_new: "⭐ Ще без оцінок", rt_n: ["оцінка", "оцінки", "оцінок"], b_rate: "⭐ Оцінити людину", b_rerate: "⭐ Змінити оцінку", b_unrate: "↩️ Зняти оцінку",
@@ -2279,7 +2283,7 @@
       bad_p: "Напишіть, що сталося: коли й що саме. Це прочитає лише GroszykWork, інші роботодавці цього не побачать.", bad_ph: "Напр.: 20 грудня пішов зі зміни й забрав...", b_send: "Надіслати",
       my_rate: "Ваша оцінка: {k}", my_check: "Ваша оцінка: {k} (перевіряє GroszykWork)", t_rated: "⭐ Записали, рейтинг оновлено", t_bad: "✅ Дякуємо, передали. Перевіримо й самі напишемо людині", t_unrated: "↩️ Оцінку знято",
       b_cv: "📎 Відкрити CV",
-      ask_day: "Коли людина вийшла на роботу?", ask_no: "Чому не склалось?", r_noans: "Не відповідає", r_noint: "Не прийшла на співбесіду", r_after: "Не підійшла після співбесіди", r_self: "Сама відмовилась", r_fit: "Не підходить", r_noshow: "Не вийшла на роботу",
+      ask_day: "Коли людина вийшла на роботу?", ask_no: "Чому не склалось?", r_noans: "Не відповідає", r_noint: "Не прийш{ов|ла|ов(ла)} на співбесіду", r_after: "Не підійш{ов|ла|ов(ла)} після співбесіди", r_self: "Сам{|а|(а)} відмови{вся|лась|вся(лась)}", r_fit: "Не підходить", r_noshow: "Не вийш{ов|ла|ов(ла)} на роботу", r_polish: "Потрібна польська", r_experience: "Потрібен досвід", r_filled: "Вже знайшли людину", r_schedule: "Не підходить графік", r_none: "Без причини", r_own: "✍️ Написати свою", r_own_st: "свій текст", ask_fit: "Чому не підходить?", no_hint: "Людина отримає ввічливе повідомлення з причиною через 15 хвилин. Натиснули не те? За цей час можна скасувати.", own_h: "✍️ Що передати людині?", own_p: "Людина отримає це через 15 хвилин, перекладене своєю мовою.", own_ph: "Напр.: Дякуємо! Зараз шукаємо людину з досвідом, напишемо, якщо щось зміниться", own_text: "✍️ Ваш текст: {t}", no_wait: "⏳ Людина отримає повідомлення через 15 хвилин", no_told: "✉️ Людині повідомили", t_no: "❌ Записали. Людина дізнається через 15 хвилин", t_no_self: "❌ Записали",
       ask_meet: "📅 Коли співбесіда?", ask_meet_p: "Людина отримає запрошення з датою.", ask_hire: "✅ Коли перший робочий день?", ask_hire_p: "Людина отримає повідомлення.", d_other: "📅 Інша дата", d_none_meet: "Без дати", d_none_hire: "Ще не знаємо", t_undone: "↩️ Скасовано",
       d_today: "Сьогодні", d_tomorrow: "Завтра", d_yesterday: "Вчора", t_taken: "📞 Записали. Тепер видно телефон і нік",
       empty_h: "Ще немає вакансій", empty_p: "Додайте першу: ми перевіримо її й опублікуємо (зазвичай протягом 6 годин)",
@@ -2311,7 +2315,7 @@
       lives: "Mieszka", langs: "Języki", wants: "Szuka", write_lang: "Język kontaktu", minor: "⚠️ Osoba nie ma jeszcze 18 lat",
       pl_h: "🇵🇱 Polski", en_h: "🇬🇧 Angielski", no_speak: "nie mówi", no_lvl: "poziom jeszcze nie podany", need_low: "⚠️ wymagacie od {r}", langs_more: "Inne języki",
       p_hint: "Telefon i nick zobaczysz po kliknięciu \"📞 Pobierz kontakt\".", nophone: "Brak telefonu", nonick: "Brak nicku w Telegramie",
-      b_take: "📞 Pobierz kontakt", b_no: "❌ Nie pasuje", b_nogo: "❌ Nie wyszło", b_meet: "📅 Rozmowa", b_hire: "✅ Zatrudniamy", b_work: "✅ Przyszła do pracy", b_noshow: "🏃 Nie przyszła", b_undo: "↩️ Cofnij krok", b_call: "📞", b_write: "✉️ Napisz",
+      b_take: "📞 Pobierz kontakt", b_no: "❌ Nie pasuje", b_nogo: "❌ Nie wyszło", b_meet: "📅 Rozmowa", b_hire: "✅ Zatrudniamy", b_work: "✅ Przysz{edł|ła|edł(a)} do pracy", b_noshow: "🏃 Nie przysz{edł|ła|edł(a)}", b_undo: "↩️ Cofnij krok", b_call: "📞", b_write: "✉️ Napisz",
       taken_at: "📞 Kontakt pobrany {d}", meet_at: "📅 Rozmowa: {d}", meet_nd: "📅 Rozmowa, bez daty", hire_at: "✅ Zatrudniamy, pierwszy dzień: {d}", hire_nd: "✅ Zatrudniamy, pierwszy dzień jeszcze nieznany", work_at: "✅ Pracuje, pierwszy dzień: {d}", no_at: "❌ Nie wyszło ({d}): {r}",
       step: "{p} Krok {n} z 4: {s}", s1: "nowy profil", s2: "kontakt", s3: "rozmowa", s4: "zatrudniamy",
       rt_new: "⭐ Jeszcze bez opinii", rt_n: ["opinia", "opinie", "opinii"], b_rate: "⭐ Oceń osobę", b_rerate: "⭐ Zmień opinię", b_unrate: "↩️ Usuń opinię",
@@ -2321,7 +2325,7 @@
       bad_p: "Napisz, co się stało: kiedy i co dokładnie. Przeczyta to tylko GroszykWork, inni pracodawcy tego nie zobaczą.", bad_ph: "Np.: 20 grudnia wyszedł ze zmiany i zabrał...", b_send: "Wyślij",
       my_rate: "Twoja opinia: {k}", my_check: "Twoja opinia: {k} (sprawdza GroszykWork)", t_rated: "⭐ Zapisane, ocena zaktualizowana", t_bad: "✅ Dziękujemy, przekazane. Sprawdzimy i sami napiszemy do tej osoby", t_unrated: "↩️ Opinia usunięta",
       b_cv: "📎 Otwórz CV",
-      ask_day: "Kiedy osoba przyszła do pracy?", ask_no: "Dlaczego się nie udało?", r_noans: "Nie odpowiada", r_noint: "Nie przyszła na rozmowę", r_after: "Nie pasuje po rozmowie", r_self: "Sama zrezygnowała", r_fit: "Nie pasuje", r_noshow: "Nie przyszła do pracy",
+      ask_day: "Kiedy osoba przyszła do pracy?", ask_no: "Dlaczego się nie udało?", r_noans: "Nie odpowiada", r_noint: "Nie przysz{edł|ła|edł(a)} na rozmowę", r_after: "Nie pasuje po rozmowie", r_self: "Sam{|a|(a)} zrezygnował{|a|(a)}", r_fit: "Nie pasuje", r_noshow: "Nie przysz{edł|ła|edł(a)} do pracy", r_polish: "Potrzebny polski", r_experience: "Potrzebne doświadczenie", r_filled: "Już znaleźliśmy osobę", r_schedule: "Grafik nie pasuje", r_none: "Bez powodu", r_own: "✍️ Napisz własny", r_own_st: "własny tekst", ask_fit: "Dlaczego nie pasuje?", no_hint: "Osoba dostanie uprzejmą wiadomość z powodem za 15 minut. Kliknięto nie to? W tym czasie można cofnąć.", own_h: "✍️ Co przekazać tej osobie?", own_p: "Osoba dostanie to za 15 minut, przetłumaczone na swój język.", own_ph: "Np.: Dziękujemy! Szukamy teraz osoby z doświadczeniem, napiszemy, jeśli coś się zmieni", own_text: "✍️ Twój tekst: {t}", no_wait: "⏳ Osoba dostanie wiadomość za 15 minut", no_told: "✉️ Osoba została powiadomiona", t_no: "❌ Zapisane. Osoba dowie się za 15 minut", t_no_self: "❌ Zapisane",
       ask_meet: "📅 Kiedy rozmowa?", ask_meet_p: "Osoba dostanie zaproszenie z datą.", ask_hire: "✅ Kiedy pierwszy dzień pracy?", ask_hire_p: "Osoba dostanie wiadomość.", d_other: "📅 Inna data", d_none_meet: "Bez daty", d_none_hire: "Jeszcze nie wiemy", t_undone: "↩️ Cofnięte",
       d_today: "Dziś", d_tomorrow: "Jutro", d_yesterday: "Wczoraj", t_taken: "📞 Zapisane. Teraz widać telefon i nick",
       empty_h: "Nie ma jeszcze ofert", empty_p: "Dodaj pierwszą: sprawdzimy ją i opublikujemy (zwykle w ciągu 6 godzin)",
@@ -2350,7 +2354,7 @@
       leave_q: "Вийти без надсилання? Зміни пропадуть.", e_limit: "Більше вакансій додати не можна", e_no_firm: "Спершу зареєструйте фірму",
       e_bad_vacancy: "Вакансію не знайдено, відкрийте кабінет ще раз",
       e_gone: "Цю анкету вже веде GroszykWork", e_off: "Людина зараз недоступна",
-      e_locked: "Цю оцінку GroszykWork уже перевірив, змінити її не можна", e_need_note: "Напишіть, що сталося, хоча б 10 знаків",
+      e_locked: "Цю оцінку GroszykWork уже перевірив, змінити її не можна", e_need_note: "Напишіть, що сталося, хоча б 10 знаків", e_need_text: "Напишіть хоча б кілька слів",
     },
     pl: {
       f_new: "Nowa oferta", f_new_sub: "Wypełnij: sprawdzimy i opublikujemy, zwykle w ciągu 6 godzin.",
@@ -2377,7 +2381,7 @@
       e_desc: "Za długo: do 600 znaków", e_lines: "Do 8 punktów, każdy do 120 znaków", e_photo_read: "Nie udało się otworzyć zdjęcia, wybierz inne",
       e_limit: "Nie można dodać więcej ofert", e_no_firm: "Najpierw zarejestruj firmę", e_bad_vacancy: "Nie znaleziono oferty, otwórz panel jeszcze raz",
       e_gone: "Tym profilem zajmuje się już GroszykWork", e_off: "Osoba jest teraz niedostępna",
-      e_locked: "GroszykWork już sprawdził tę opinię, nie można jej zmienić", e_need_note: "Napisz, co się stało, co najmniej 10 znaków",
+      e_locked: "GroszykWork już sprawdził tę opinię, nie można jej zmienić", e_need_note: "Napisz, co się stało, co najmniej 10 znaków", e_need_text: "Napisz chociaż kilka słów",
     },
   };
   let B = BT.uk;
@@ -2504,7 +2508,11 @@
     if (p.meet_at) sts.push(p.meet_on ? B.meet_at.replace("{d}", bDate(p.meet_on)) : B.meet_nd);
     if (p.hire_at) sts.push(p.hire_on ? B.hire_at.replace("{d}", bDate(p.hire_on)) : B.hire_nd);
     if (p.started_on) sts.push(B.work_at.replace("{d}", bDate(p.started_on)));
-    else if (p.no_at) sts.push(B.no_at.replace("{d}", bDate(p.no_at)).replace("{r}", lowFirst(B["r_" + p.no_reason] || B.r_fit)));
+    else if (p.no_at) {
+      sts.push(B.no_at.replace("{d}", bDate(p.no_at)).replace("{r}", p.no_reason === "own" ? B.r_own_st : lowFirst(gx(B["r_" + p.no_reason] || B.r_fit, p.sex))));
+      if (p.no_text) sts.push(B.own_text.replace("{t}", () => p.no_text));
+      if (p.no_reason !== "self") sts.push(p.no_sent ? B.no_told : B.no_wait); // людина дізнається через 15 хв, якщо не скасують
+    }
     const lab = (k) => (SPOKEN_LABEL[L] || SPOKEN_LABEL.uk)[k] || k;
     // Польська окремим рядком з ⚠️, якщо нижче, ніж просить вакансія (так само, як у боті)
     const need = (k, req) => {
@@ -2522,7 +2530,7 @@
     // Унизу два головні кроки; "❌ Не склалось" на кроці контакту і "↩️ Скасувати крок" у самій анкеті
     const b1 = (act, x) => `<button class="btn" data-act="${act}">${x}</button>`, b2 = (act, x) => `<button class="btn2" data-act="${act}">${x}</button>`;
     const btns = { new: b2("bNoFit", B.b_no) + b1("bTake", B.b_take), taken: b2("bMeet", B.b_meet) + b1("bHire", B.b_hire),
-      meet: b2("bNo", B.b_nogo) + b1("bHire", B.b_hire), hire: b2("bNoshow", B.b_noshow) + b1("bWork", B.b_work) }[p.status] || "";
+      meet: b2("bNo", B.b_nogo) + b1("bHire", B.b_hire), hire: b2("bNoshow", gx(B.b_noshow, p.sex)) + b1("bWork", gx(B.b_work, p.sex)) }[p.status] || "";
     const more = (p.status === "taken" ? `<button class="btn2 mt8" data-act="bNo">${B.b_nogo}</button>` : "") +
       (p.can_undo ? `<button class="btn2 mt8" data-act="bUndo">${B.b_undo}</button>` : "");
     screen(`<div class="scr"><div class="body">${p.photo ? `<img class="big" src="${esc(p.photo)}" alt="">` : ""}<div class="pad">
@@ -2566,7 +2574,7 @@
       S.bp = j.person;
       const it = (S.bpeople || []).find((x) => x.cid === p.cid && x.vid === p.vid);
       if (it) { it.status = j.person.status; it.rating = j.person.rating ? j.person.rating.s : null; }
-      toast(act === "take" ? B.t_taken : act === "undo" ? B.t_undone : act === "rate" ? (extra.code === "bad" ? B.t_bad : extra.code === "x" ? B.t_unrated : B.t_rated) : B.t_saved);
+      toast(act === "take" ? B.t_taken : act === "undo" ? B.t_undone : act === "no" ? (extra.reason === "self" ? B.t_no_self : B.t_no) : act === "rate" ? (extra.code === "bad" ? B.t_bad : extra.code === "x" ? B.t_unrated : B.t_rated) : B.t_saved);
       haptic(act === "no" || act === "undo" || (act === "rate" && extra.code !== "good") ? "tap" : "like");
       S.busy = false;
       drawBizPerson(S.bp);
@@ -2578,7 +2586,21 @@
     S.busy = false;
   }
   ACT.bTake = () => bAct("take");
-  ACT.bNoFit = () => bAct("no", { reason: "fit" });
+  // "❌ Не підходить" і "❌ Не склалось": причина або свій текст; людина отримає повідомлення через 15 хв (так само, як в Андрія)
+  const noSheet = (h, list) => openSheet(`<h3>${h}</h3><p>${B.no_hint}</p><div class="opts">` +
+    list.map((r) => `<button class="opt" data-act="bNoGo" data-r="${r}">${esc(gx(B["r_" + r], S.bp && S.bp.sex))}</button>`).join("") +
+    `<button class="opt" data-act="bOwn">${B.r_own}</button></div>`);
+  ACT.bNoFit = () => noSheet(B.ask_fit, ["polish", "experience", "filled", "schedule", "none"]);
+  ACT.bOwn = () => {
+    closeSheet();
+    openSheet(`<h3>${B.own_h}</h3><p>${B.own_p}</p><textarea id="bOwnT" maxlength="1000" placeholder="${esc(B.own_ph)}" aria-label="${esc(B.own_h)}"></textarea><div class="err" id="bOwnE"></div><button class="btn" data-act="bOwnGo">${B.b_send}</button>`);
+  };
+  ACT.bOwnGo = () => {
+    const note = $("#bOwnT").value.trim();
+    if (note.length < 2) { $("#bOwnE").textContent = A.e_need_text; $("#bOwnE").style.display = "block"; haptic("err"); return; }
+    closeSheet();
+    bAct("no", { reason: "own", note });
+  };
   ACT.bNoshow = () => bAct("no", { reason: "noshow" });
   ACT.bUndo = () => bAct("undo", { step: (S.bp && S.bp.last_step) || "" });
   // "Коли?" для співбесіди й першого робочого дня: сьогодні / завтра / інша дата (наступні 2 тижні) / без дати
@@ -2610,8 +2632,7 @@
     openSheet(`<h3>${B.ask_day}</h3><div class="opts">${days.join("")}</div>`);
   };
   ACT.bWorkGo = (el) => { closeSheet(); bAct("work", { day: el.dataset.d }); };
-  ACT.bNo = () => openSheet(`<h3>${B.ask_no}</h3><div class="opts">` +
-    ["noans", "noint", "after", "self"].map((r) => `<button class="opt" data-act="bNoGo" data-r="${r}">${B["r_" + r]}</button>`).join("") + `</div>`);
+  ACT.bNo = () => noSheet(B.ask_no, ["noans", "noint", "after", "self"]);
   ACT.bNoGo = (el) => { closeSheet(); bAct("no", { reason: el.dataset.r }); };
   ACT.bNew = () => {
     const f = S.firm;
