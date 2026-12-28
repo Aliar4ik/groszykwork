@@ -318,6 +318,8 @@ img.pvph{max-height:46vh}
 .mst{margin-top:10px;font-weight:800;font-size:14px;padding:8px 10px;border-radius:12px;background:var(--chip);color:var(--chipInk)}
 .myv.rejected .mst{background:rgba(255,122,122,.14);color:#FFB4B4}
 .myv.contacted .mst,.myv.invited .mst{background:rgba(255,194,26,.16);color:var(--ok)}
+.myv.firm .mst,.myv.meet .mst{background:rgba(255,194,26,.16);color:var(--ok)}
+.myv.hired .mst{background:rgba(70,210,130,.16);color:#8BE8B0}
 .mnote{font-size:13px;color:var(--mute);margin-top:8px;line-height:1.35}
 .myv .btn{margin-top:10px;padding:11px;font-size:15px}
 .cand.rej{opacity:.75}
@@ -552,6 +554,8 @@ svg.in-l{display:block}
 .stat.go span{color:var(--ink)}
 .cand.bp{cursor:pointer}
 .bst{margin:12px 0 6px}
+.bstep{margin:4px 0 2px;font-weight:700;font-size:14px;color:var(--ink)}
+.bstl{margin:2px 0;font-size:14px}
 .bdel{width:100%;margin-top:22px;color:#FF9C9C;border-color:rgba(255,122,122,.45)}
 /* ⭐ Рейтинг, 📎 CV (2026-12-21) */
 .rtb{display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px;margin:10px 0;padding:10px 12px;border-radius:14px;background:var(--chip);color:var(--chipInk);font-size:14px}
