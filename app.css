@@ -568,3 +568,17 @@ svg.in-l{display:block}
 .cvf span{display:block;white-space:normal;margin-top:2px}
 .li.col .cvb{width:100%;margin-top:6px}
 .sheet .err{color:var(--bad);font-size:13px;margin:0 0 8px}
+/* Рівні мов (2026-12-28): плашки A1-C2 під кожною обраною мовою */
+.lvl{margin:8px 0 0;padding:8px 10px;border-left:2px solid var(--gold,#E8A600);background:rgba(232,166,0,.07);border-radius:0 10px 10px 0}
+.lvl .nm{font-size:13px;font-weight:700;margin-bottom:6px}
+.lvl .chips{gap:5px;flex-wrap:nowrap;margin-bottom:0}
+.lvl .other{margin:0 0 8px}
+.lvl.miss{border-left-color:var(--bad);background:rgba(255,122,122,.08)}
+.lvl.miss .nm{color:var(--bad)}
+.chip.sm{padding:6px 0;font-size:13px;flex:1;text-align:center;min-width:0}
+.legend{font-size:12px;color:var(--mute);margin-top:8px;line-height:1.45}
+.sheet .lverr{display:block;margin-top:10px}
+.sheet .lverr[hidden]{display:none}
+.lvq{text-align:left}
+.lvq h3{margin-bottom:4px}
+.fld.bad .lvl:not(.miss) .lvo{border-color:var(--line)}

@@ -8,6 +8,10 @@
 
   const CATS = ["warehouse", "production", "construction", "horeca", "cleaning", "shop", "delivery", "care", "other"];
   const SPOKEN = ["uk", "pl", "en", "ru", "other"];
+  // Рівні мов (2026-12-28): людина обирає A1-C2 для кожної мови, вакансія просить "від A2 ... від C1"
+  const LEVELS = ["A1", "A2", "B1", "B2", "C1", "C2"];
+  const OLD_REQ = { basic: "A2", fluent: "B2" }; // старі вакансії до 2026-12-28
+  const reqOf = (x) => (x ? OLD_REQ[x] || x : null);
   const SEX = ["f", "m", "x"]; // жіноча, чоловіча, «не вказувати»
   const CITIES = ["Warszawa", "Kraków", "Wrocław", "Poznań", "Gdańsk", "Łódź", "Katowice", "Lublin"];
   const LANGS = ["uk", "pl", "en", "ru"];
@@ -49,6 +53,11 @@
       phone_saved: "📱 Номер збережено", phone_wait: "Номер надіслано боту — зараз з'явиться", phone_old: "Онови Telegram, щоб поділитися номером",
       save_first: "Зберегти і гортати", save: "Зберегти", saving: "Зберігаю…", saved: "✅ Анкету збережено",
       e_bad_name: "Напиши ім'я — від 2 до 40 літер", e_too_young: "Вибач, працювати можна з 16 років", e_bad_age: "Вкажи вік числом, від 16 до 80",
+      e_need_levels: "Обери рівень для кожної мови", e_bad_other_lang: "Напиши, яка це мова (від 2 до 30 літер)",
+      langs_hint: "Обери мови й рівень кожної: фірми дивляться на це першими", lv_of: "{l}: рівень", lv_other: "Інша мова, яка?", lv_other_ph: "Напр.: Німецька",
+      lv_legend: "A1-A2: кілька фраз · B1-B2: говорю на роботі · C1-C2: вільно, як рідна", lv_add: "🗣 Додати рівень мов",
+      lvq_h: "🗣 Додай рівень мов", lvq_p: "Фірми дивляться на це першими: з рівнем тебе візьмуть швидше", lvq_save: "Зберегти", lvq_later: "Пізніше", lvq_ok: "✅ Рівень мов збережено",
+      p_from: "Польська від {l}", en_from: "Англійська від {l}",
       e_bad_languages: "Обери хоча б одну мову", e_bad_categories: "Обери хоча б одну роботу", e_bad_city: "Вкажи місто", e_need_photo: "Додай фото з обличчям",
       e_need_consent: "Потрібна згода на обробку даних", e_photo_big: "Фото завелике — обери інше", e_photo_type: "Це не схоже на фото — обери інше",
       e_photo_bad: "Це не схоже на фото — обери інше", e_photo_read: "Не вдалося відкрити фото — обери інше",
@@ -62,7 +71,7 @@
       paused_h: "Анкета вимкнена", paused_p: "Поки вона вимкнена, вакансії й розсилки не приходять", paused_on: "▶️ Увімкнути анкету",
       d_desc: "Про роботу", d_todo: "Що робити", d_offer: "Що пропонують", d_req: "Вимоги", ask: "💬 Задати питання",
       c_uop: "Umowa o pracę", c_zlecenie: "Umowa zlecenie", c_b2b: "B2B", c_none: "Без договору",
-      p_none: "Польська не потрібна", p_basic: "Базова польська", p_fluent: "Вільна польська", h_yes: "🏠 Є житло", h_no: "Без житла",
+      p_none: "Польська не потрібна", h_yes: "🏠 Є житло", h_no: "Без житла",
       q_h: "Питання про вакансію", q_for: "Про «{t}». Відповідь прийде тобі в чат з ботом",
       q1: "Чи є житло?", q2: "Коли можна почати?", q3: "Чи потрібна польська?", q4: "Як платять?",
       q_ph: "Напиши своє питання…", q_send: "Надіслати", q_sent: "💬 Надіслано! Відповідь прийде в чат з ботом", q_empty: "Напиши питання 🙂",
@@ -127,6 +136,11 @@
       phone_saved: "📱 Numer zapisany", phone_wait: "Numer wysłany do bota — zaraz się pojawi", phone_old: "Zaktualizuj Telegram, aby udostępnić numer",
       save_first: "Zapisz i przeglądaj", save: "Zapisz", saving: "Zapisuję…", saved: "✅ Profil zapisany",
       e_bad_name: "Wpisz imię — od 2 do 40 liter", e_too_young: "Przepraszamy, pracować można od 16 lat", e_bad_age: "Podaj wiek liczbą, od 16 do 80",
+      e_need_levels: "Wybierz poziom dla każdego języka", e_bad_other_lang: "Napisz, jaki to język (od 2 do 30 liter)",
+      langs_hint: "Wybierz języki i poziom każdego: firmy patrzą na to najpierw", lv_of: "{l}: poziom", lv_other: "Inny język, jaki?", lv_other_ph: "Np.: Niemiecki",
+      lv_legend: "A1-A2: kilka zdań · B1-B2: mówię w pracy · C1-C2: swobodnie, jak ojczysty", lv_add: "🗣 Dodaj poziom języków",
+      lvq_h: "🗣 Dodaj poziom języków", lvq_p: "Firmy patrzą na to najpierw: z poziomem szybciej Cię zatrudnią", lvq_save: "Zapisz", lvq_later: "Później", lvq_ok: "✅ Poziom języków zapisany",
+      p_from: "Polski od {l}", en_from: "Angielski od {l}",
       e_bad_languages: "Wybierz co najmniej jeden język", e_bad_categories: "Wybierz co najmniej jedną pracę", e_bad_city: "Podaj miasto", e_need_photo: "Dodaj zdjęcie z twarzą",
       e_need_consent: "Potrzebna jest zgoda na przetwarzanie danych", e_photo_big: "Zdjęcie jest za duże — wybierz inne", e_photo_type: "To nie wygląda na zdjęcie — wybierz inne",
       e_photo_bad: "To nie wygląda na zdjęcie — wybierz inne", e_photo_read: "Nie udało się otworzyć zdjęcia — wybierz inne",
@@ -140,7 +154,7 @@
       paused_h: "Profil wyłączony", paused_p: "Gdy jest wyłączony, nie dostajesz ofert ani wiadomości", paused_on: "▶️ Włącz profil",
       d_desc: "O pracy", d_todo: "Co robić", d_offer: "Co oferują", d_req: "Wymagania", ask: "💬 Zadaj pytanie",
       c_uop: "Umowa o pracę", c_zlecenie: "Umowa zlecenie", c_b2b: "B2B", c_none: "Bez umowy",
-      p_none: "Polski niepotrzebny", p_basic: "Podstawowy polski", p_fluent: "Płynny polski", h_yes: "🏠 Jest zakwaterowanie", h_no: "Bez zakwaterowania",
+      p_none: "Polski niepotrzebny", h_yes: "🏠 Jest zakwaterowanie", h_no: "Bez zakwaterowania",
       q_h: "Pytanie o ofertę", q_for: "O „{t}”. Odpowiedź przyjdzie na czat z botem",
       q1: "Czy jest zakwaterowanie?", q2: "Kiedy można zacząć?", q3: "Czy potrzebny jest polski?", q4: "Jak płacą?",
       q_ph: "Napisz swoje pytanie…", q_send: "Wyślij", q_sent: "💬 Wysłano! Odpowiedź przyjdzie na czat z botem", q_empty: "Napisz pytanie 🙂",
@@ -205,6 +219,11 @@
       phone_saved: "📱 Number saved", phone_wait: "Number sent to the bot — it'll appear in a moment", phone_old: "Update Telegram to share your number",
       save_first: "Save and start swiping", save: "Save", saving: "Saving…", saved: "✅ Profile saved",
       e_bad_name: "Enter your name — 2 to 40 letters", e_too_young: "Sorry, you need to be at least 16", e_bad_age: "Enter your age as a number, 16 to 80",
+      e_need_levels: "Pick a level for each language", e_bad_other_lang: "Write which language it is (2 to 30 letters)",
+      langs_hint: "Pick your languages and the level of each: employers look at this first", lv_of: "{l}: level", lv_other: "Other language, which one?", lv_other_ph: "E.g. German",
+      lv_legend: "A1-A2: a few phrases · B1-B2: I can talk at work · C1-C2: fluent, like a native", lv_add: "🗣 Add language levels",
+      lvq_h: "🗣 Add your language levels", lvq_p: "Employers look at this first: with levels you get hired faster", lvq_save: "Save", lvq_later: "Later", lvq_ok: "✅ Language levels saved",
+      p_from: "Polish {l}+", en_from: "English {l}+",
       e_bad_languages: "Pick at least one language", e_bad_categories: "Pick at least one job", e_bad_city: "Enter your city", e_need_photo: "Add a photo with your face",
       e_need_consent: "Consent to data processing is required", e_photo_big: "The photo is too big — pick another", e_photo_type: "That doesn't look like a photo — pick another",
       e_photo_bad: "That doesn't look like a photo — pick another", e_photo_read: "Couldn't open the photo — pick another",
@@ -218,7 +237,7 @@
       paused_h: "Profile is off", paused_p: "While it's off, you get no jobs or messages", paused_on: "▶️ Turn profile on",
       d_desc: "About the job", d_todo: "What you'll do", d_offer: "What they offer", d_req: "Requirements", ask: "💬 Ask a question",
       c_uop: "Employment contract (UoP)", c_zlecenie: "Umowa zlecenie", c_b2b: "B2B", c_none: "No contract",
-      p_none: "No Polish needed", p_basic: "Basic Polish", p_fluent: "Fluent Polish", h_yes: "🏠 Housing provided", h_no: "No housing",
+      p_none: "No Polish needed", h_yes: "🏠 Housing provided", h_no: "No housing",
       q_h: "Question about the job", q_for: "About “{t}”. The answer will come to your chat with the bot",
       q1: "Is housing provided?", q2: "When can I start?", q3: "Is Polish required?", q4: "How do they pay?",
       q_ph: "Type your question…", q_send: "Send", q_sent: "💬 Sent! The answer will come to your chat with the bot", q_empty: "Type a question 🙂",
@@ -283,6 +302,11 @@
       phone_saved: "📱 Номер сохранён", phone_wait: "Номер отправлен боту — сейчас появится", phone_old: "Обнови Telegram, чтобы поделиться номером",
       save_first: "Сохранить и листать", save: "Сохранить", saving: "Сохраняю…", saved: "✅ Анкета сохранена",
       e_bad_name: "Напиши имя — от 2 до 40 букв", e_too_young: "Извини, работать можно с 16 лет", e_bad_age: "Укажи возраст числом, от 16 до 80",
+      e_need_levels: "Выбери уровень для каждого языка", e_bad_other_lang: "Напиши, какой это язык (от 2 до 30 букв)",
+      langs_hint: "Выбери языки и уровень каждого: фирмы смотрят на это в первую очередь", lv_of: "{l}: уровень", lv_other: "Другой язык, какой?", lv_other_ph: "Напр.: Немецкий",
+      lv_legend: "A1-A2: пару фраз · B1-B2: говорю на работе · C1-C2: свободно, как родной", lv_add: "🗣 Добавить уровень языков",
+      lvq_h: "🗣 Добавь уровень языков", lvq_p: "Фирмы смотрят на это в первую очередь: с уровнем тебя возьмут быстрее", lvq_save: "Сохранить", lvq_later: "Позже", lvq_ok: "✅ Уровень языков сохранён",
+      p_from: "Польский от {l}", en_from: "Английский от {l}",
       e_bad_languages: "Выбери хотя бы один язык", e_bad_categories: "Выбери хотя бы одну работу", e_bad_city: "Укажи город", e_need_photo: "Добавь фото с лицом",
       e_need_consent: "Нужно согласие на обработку данных", e_photo_big: "Фото слишком большое — выбери другое", e_photo_type: "Это не похоже на фото — выбери другое",
       e_photo_bad: "Это не похоже на фото — выбери другое", e_photo_read: "Не удалось открыть фото — выбери другое",
@@ -296,7 +320,7 @@
       paused_h: "Анкета выключена", paused_p: "Пока она выключена, вакансии и рассылки не приходят", paused_on: "▶️ Включить анкету",
       d_desc: "О работе", d_todo: "Что делать", d_offer: "Что предлагают", d_req: "Требования", ask: "💬 Задать вопрос",
       c_uop: "Umowa o pracę", c_zlecenie: "Umowa zlecenie", c_b2b: "B2B", c_none: "Без договора",
-      p_none: "Польский не нужен", p_basic: "Базовый польский", p_fluent: "Свободный польский", h_yes: "🏠 Есть жильё", h_no: "Без жилья",
+      p_none: "Польский не нужен", h_yes: "🏠 Есть жильё", h_no: "Без жилья",
       q_h: "Вопрос о вакансии", q_for: "Про «{t}». Ответ придёт тебе в чат с ботом",
       q1: "Есть ли жильё?", q2: "Когда можно начать?", q3: "Нужен ли польский?", q4: "Как платят?",
       q_ph: "Напиши свой вопрос…", q_send: "Отправить", q_sent: "💬 Отправлено! Ответ придёт в чат с ботом", q_empty: "Напиши вопрос 🙂",
@@ -373,6 +397,12 @@
   }
   const catLabel = (c) => CAT_LABEL[L][c] || c;
   const spokenLabel = (x) => SPOKEN_LABEL[L][x] || x;
+  // Мова з рівнем: "🇵🇱 Польська (B1)"; "інша" — своєю назвою
+  const langItem = (c, k, lab = spokenLabel) => { const n = k === "other" && c.other_lang ? c.other_lang : lab(k); const lv = (c.lang_levels || {})[k]; return lv ? `${n} (${lv})` : n; };
+  const langsLine = (c, sep = ", ") => (c.languages || []).map((k) => esc(langItem(c, k))).join(sep);
+  // Чи бракує рівня хоч одній мові (анкети до 2026-12-28)
+  const lvNeed = (c) => !!c && !!c.registered && (c.languages || []).length > 0 &&
+    ((c.languages || []).some((k) => !(c.lang_levels || {})[k]) || ((c.languages || []).includes("other") && !c.other_lang));
   const ver = (v) => { try { return !!(tg && tg.isVersionAtLeast && tg.isVersionAtLeast(v)); } catch { return false; } };
   function setLang(l) { L = T[l] ? l : "uk"; document.documentElement.lang = L; try { localStorage.setItem("gw_lang", L); } catch { /* приватний режим */ } }
   // Мова телефона чи Telegram: українська, польська й англійська — свої, усі інші — російська (так само на сервері й у боті)
@@ -612,12 +642,45 @@
   function afterOpen() {
     checkReward();
     const c = S.cand;
+    if (c && c.registered && c.sex && lvNeed(c) && !S.lvAsked && !layerEl && !$("#sheet").classList.contains("open")) { S.lvAsked = true; ACT.lvAsk(); return; }
     if (!c || !c.registered || c.sex || S.sexAsked || layerEl || $("#sheet").classList.contains("open")) return;
     S.sexAsked = true;
     openSheet(`<div class="nnask"><div class="nnbell">👋</div><h3>${t("sxq_h")}</h3><p>${t("sex_hint")}</p></div>` +
       `<div class="two-btn sxq"><button class="btn2" data-act="sexSet" data-v="f">${t("sxq_f")}</button><button class="btn2" data-act="sexSet" data-v="m">${t("sxq_m")}</button></div>` +
       `<button class="sxx" data-act="sexSet" data-v="x">${t("sex_x")}</button>`);
   }
+  // "🗣 Додай рівень мов": для анкет, заповнених до 2026-12-28 (один раз при відкритті і кнопкою в профілі)
+  ACT.lvAsk = () => {
+    const c = S.cand;
+    if (!c || !(c.languages || []).length) return;
+    S.lvq = { lv: { ...(c.lang_levels || {}) }, otherLang: c.other_lang || "" };
+    openSheet(`<div class="nnask lvq"><h3>${t("lvq_h")}</h3><p>${t("lvq_p")}</p></div><div id="lvqBox">${lvBox(new Set(c.languages), S.lvq.lv, S.lvq.otherLang)}</div>` +
+      `<p class="err lverr" id="lvqErr" hidden></p><button class="btn" data-act="lvSave">${t("lvq_save")}</button><button class="sxx" data-act="lvLater">${t("lvq_later")}</button>`);
+  };
+  ACT.lvLater = () => { S.lvq = null; closeSheet(); };
+  ACT.lvSave = async (btn) => {
+    const c = S.cand, q = S.lvq;
+    if (!c || !q || S.lvBusy) return;
+    const langs = c.languages || [];
+    const bad = langs.some((k) => !q.lv[k]) ? "need_levels" : langs.includes("other") && !otherOk(q.otherLang) ? "bad_other_lang" : "";
+    const er = $("#lvqErr");
+    if (bad) { lvMiss($("#lvqBox"), q.lv, q.otherLang); er.textContent = t("e_" + bad); er.hidden = false; haptic("err"); return; }
+    S.lvBusy = true;
+    btn.disabled = true;
+    try {
+      const j = await api("levels_save", { lang_levels: Object.fromEntries(langs.map((k) => [k, q.lv[k]])), other_lang: langs.includes("other") ? one1(q.otherLang) : undefined });
+      S.cand = j.candidate;
+      S.lvq = null;
+      closeSheet();
+      haptic("like");
+      toast(t("lvq_ok"));
+      if (S.tab === "profile" && $("#pane") && !S.form) renderProfile();
+    } catch (e) {
+      er.textContent = errText(e); er.hidden = false; haptic("err");
+    }
+    S.lvBusy = false;
+    btn.disabled = false;
+  };
   ACT.sexSet = async (el) => {
     if (S.sexBusy) return;
     S.sexBusy = true;
@@ -720,7 +783,7 @@
     const other = !!c.city && !CITIES.includes(c.city);
     S.form = {
       edit, photo: null, photoUrl: c.photo || null,
-      langs: new Set(c.languages || []), cats: new Set(c.categories || []),
+      langs: new Set(c.languages || []), lv: { ...(c.lang_levels || {}) }, otherLang: c.other_lang || "", cats: new Set(c.categories || []),
       city: c.city || "", other, phone: c.phone || null, sex: c.sex || "", cv: null,
     };
     const f = S.form;
@@ -735,7 +798,8 @@
         <div class="fld" id="fAge"><label class="l" for="iAge">${t("age")}</label><input id="iAge" inputmode="numeric" maxlength="2" value="${esc(c.age ?? "")}"><div class="err"></div></div>
       </div>
       <div class="fld" id="fSex"><span class="l">${t("sex_l")}</span><div class="chips">${SEX.map((x) => chip(t("sex_" + x), f.sex === x, "pickSex", x)).join("")}</div><div class="hint">${t("sex_hint")}</div><div class="err"></div></div>
-      <div class="fld" id="fLangs"><span class="l">${t("langs_l")}</span><div class="chips">${SPOKEN.map((x) => chip(spokenLabel(x), f.langs.has(x), "tglLang", x)).join("")}</div><div class="err"></div></div>
+      <div class="fld" id="fLangs"><span class="l">${t("langs_l")}</span><p class="hint abh">${t("langs_hint")}</p><div class="chips">${SPOKEN.map((x) => chip(spokenLabel(x), f.langs.has(x), "tglLang", x)).join("")}</div>
+        <div id="lvBox">${lvBox(f.langs, f.lv, f.otherLang)}</div><div class="err"></div></div>
       <div class="fld" id="fCats"><span class="l">${t("cats_l")}</span><div class="chips">${CATS.map((x) => chip(catLabel(x), f.cats.has(x), "tglCat", x)).join("")}</div><div class="err"></div></div>
       <div class="fld" id="fCity"><span class="l">${t("city_l")}</span><div class="chips">${CITIES.map((x) => chip(x, !other && f.city === x, "pickCity", x)).join("")}${chip(t("city_other"), other, "cityOther", "")}</div>
         <input class="other" id="iCity" maxlength="40" placeholder="${t("city_ph")}" value="${esc(other ? f.city : "")}"${other ? "" : " hidden"}><div class="err"></div></div>
@@ -760,6 +824,8 @@
     else if (age < 16) errs.push(["fAge", "too_young"]);
     if (!f.sex) errs.push(["fSex", "bad_sex"]);
     if (!f.langs.size) errs.push(["fLangs", "bad_languages"]);
+    else if ([...f.langs].some((k) => !f.lv[k])) errs.push(["fLangs", "need_levels"]);
+    else if (f.langs.has("other") && !otherOk(f.otherLang)) errs.push(["fLangs", "bad_other_lang"]);
     if (!f.cats.size) errs.push(["fCats", "bad_categories"]);
     if (city.length < 2 || city.length > 40) errs.push(["fCity", "bad_city"]);
     if (about.length > 300) errs.push(["fAbout", "bad_about"]);
@@ -784,7 +850,38 @@
   };
   const markOne = (el) => { el.parentElement.querySelectorAll(".chip").forEach((x) => x.classList.toggle("on", x === el)); };
   function toggleIn(set, v, el) { if (set.has(v)) set.delete(v); else set.add(v); el.classList.toggle("on", set.has(v)); }
-  ACT.tglLang = (el) => { toggleIn(S.form.langs, el.dataset.v, el); clearErr("fLangs"); };
+  ACT.tglLang = (el) => { const f = S.form; toggleIn(f.langs, el.dataset.v, el); $("#lvBox").innerHTML = lvBox(f.langs, f.lv, f.otherLang); clearErr("fLangs"); };
+  // Плашки рівня під кожною обраною мовою (анкета і віконце "Додай рівень мов")
+  const otherOk = (s) => { const n = one1(String(s || "")).length; return n >= 2 && n <= 30; };
+  function lvBox(langs, lv, otherName) {
+    const ks = SPOKEN.filter((k) => langs.has(k));
+    if (!ks.length) return "";
+    return ks.map((k) => `<div class="lvl" data-k="${k}"><div class="nm">${k === "other" ? t("lv_other") : esc(t("lv_of", { l: spokenLabel(k) }))}</div>` +
+      (k === "other" ? `<input class="other lvo" maxlength="30" placeholder="${esc(t("lv_other_ph"))}" value="${esc(otherName)}">` : "") +
+      `<div class="chips">${LEVELS.map((x) => chip(x, lv[k] === x, "pickLv", x).replace('class="chip', 'class="chip sm')).join("")}</div></div>`).join("") +
+      `<p class="legend">${t("lv_legend")}</p>`;
+  }
+  // Підсвітити мови без рівня (або "іншу" без назви)
+  function lvMiss(root, lv, otherName) {
+    root.querySelectorAll(".lvl").forEach((b) => b.classList.toggle("miss", !lv[b.dataset.k] || (b.dataset.k === "other" && !otherOk(otherName))));
+  }
+  // Назва "іншої мови": поле є і в анкеті, і у віконці (воно поза #app), тож слухаємо весь документ
+  document.addEventListener("input", (e) => {
+    if (!e.target.classList || !e.target.classList.contains("lvo")) return;
+    const st = e.target.closest("#sheet") ? S.lvq : S.form;
+    if (!st) return;
+    st.otherLang = e.target.value;
+    const box = e.target.closest(".lvl");
+    if (box && box.classList.contains("miss") && st.lv.other && otherOk(st.otherLang)) box.classList.remove("miss");
+  });
+  ACT.pickLv = (el) => {
+    const box = el.closest(".lvl"), k = box.dataset.k, st = el.closest("#sheet") ? S.lvq : S.form;
+    if (!st) return;
+    st.lv[k] = el.dataset.v;
+    markOne(el);
+    if (box.classList.contains("miss") && (k !== "other" || otherOk(st.otherLang))) box.classList.remove("miss");
+    if (S.form) clearErr("fLangs");
+  };
   ACT.tglCat = (el) => { toggleIn(S.form.cats, el.dataset.v, el); clearErr("fCats"); };
   ACT.pickSex = (el) => { S.form.sex = el.dataset.v; markOne(el); clearErr("fSex"); };
   ACT.pickCity = (el) => { S.form.other = false; S.form.city = el.dataset.v; $("#iCity").hidden = true; markOne(el); clearErr("fCity"); };
@@ -889,6 +986,7 @@
     if (errs.length) {
       if (!f.edit) sendStage("save", formMiss(errs));
       errs.forEach(([id, code]) => setErr(id, t("e_" + code)));
+      lvMiss($("#fLangs"), f.lv, f.otherLang);
       scrollToErr(errs[0][0]);
       haptic("err");
       return;
@@ -899,7 +997,8 @@
     try {
       const j = await api("save_profile", {
         name, age, sex: f.sex, languages: [...f.langs], categories: [...f.cats], city, lang: L, about,
-        consent: S.consent ? true : undefined, photo: f.photo || undefined, v: 24,
+        lang_levels: Object.fromEntries([...f.langs].map((k) => [k, f.lv[k]])), other_lang: f.langs.has("other") ? one1(f.otherLang) : undefined,
+        consent: S.consent ? true : undefined, photo: f.photo || undefined, v: 29,
       });
       const asked = !!(S.cand && S.cand.fix);
       S.cand = j.candidate;
@@ -913,7 +1012,7 @@
       showMain(f.edit ? "profile" : "jobs");
       return;
     } catch (e) {
-      const FIELD = { bad_name: "fName", too_young: "fAge", bad_age: "fAge", bad_sex: "fSex", bad_languages: "fLangs", bad_categories: "fCats", bad_city: "fCity", need_photo: "fPhoto", photo_big: "fPhoto", photo_type: "fPhoto", photo_bad: "fPhoto", bad_about: "fAbout", need_about: "fAbout" };
+      const FIELD = { bad_name: "fName", too_young: "fAge", bad_age: "fAge", bad_sex: "fSex", bad_languages: "fLangs", need_levels: "fLangs", bad_other_lang: "fLangs", bad_categories: "fCats", bad_city: "fCity", need_photo: "fPhoto", photo_big: "fPhoto", photo_type: "fPhoto", photo_bad: "fPhoto", bad_about: "fAbout", need_about: "fAbout" };
       if (e.code === "need_consent") { S.busy = false; viewWelcome(); return; }
       if (!f.edit) sendStage("save", FIELD[e.code] ? formMiss([[FIELD[e.code], e.code]]) : []);
       if (FIELD[e.code]) { setErr(FIELD[e.code], errText(e)); scrollToErr(FIELD[e.code]); haptic("err"); } else errToast(e);
@@ -1393,7 +1492,9 @@
     if (v.adults_only) a.push(`<span class="fact">${t("v_18")}</span>`);
     if (v.sex) a.push(`<span class="fact">${t("v_" + v.sex)}</span>`);
     if (v.contract) a.push(`<span class="fact">📄 ${esc(t("c_" + v.contract))}</span>`);
-    if (v.polish) a.push(`<span class="fact">🗣 ${esc(t("p_" + v.polish))}</span>`);
+    const pq = reqOf(v.polish), eq = reqOf(v.english);
+    if (pq) a.push(`<span class="fact">${pq === "none" ? "🗣 " + esc(t("p_none")) : "🇵🇱 " + esc(t("p_from", { l: pq }))}</span>`);
+    if (eq && eq !== "none") a.push(`<span class="fact">🇬🇧 ${esc(t("en_from", { l: eq }))}</span>`);
     if (v.housing === true) a.push(`<span class="fact">${t("h_yes")}</span>`);
     if (v.housing === false) a.push(`<span class="fact">${t("h_no")}</span>`);
     return a.join("");
@@ -1452,7 +1553,7 @@
       ${inviteCard(c)}
       <button class="btn2 pvbtn" data-act="pvMe">${t("pv_btn")}</button>
       <div class="list">
-        <div class="li"><span>${t("pr_langs")}</span><b>${esc((c.languages || []).map(spokenLabel).join(", "))}</b></div>
+        <div class="li"><span>${t("pr_langs")}</span><b>${langsLine(c, "<br>")}${lvNeed(c) ? `<br><button class="link" data-act="lvAsk">${t("lv_add")}</button>` : ""}</b></div>
         <div class="li"><span>${t("pr_cats")}</span><b>${esc((c.categories || []).map(catLabel).join(", "))}</b></div>
         <div class="li"><span>${t("pr_phone")}</span>${c.phone ? `<b>${esc(c.phone)}</b>` : `<button class="link" data-act="phone">${t("phone_share")}</button>`}</div>
         ${c.about ? `<div class="li col"><span>${t("pr_about")}</span><p>${esc(c.about)}</p></div>`
@@ -1703,7 +1804,7 @@
     openLayer(`<div class="body">${c.photo ? `<img class="big pvph" src="${esc(c.photo)}" alt="">` : ""}<div class="pad">
       <p class="sub pvsub">${t("pv_sub")}</p>
       <div class="h2">${esc(c.name)}, ${esc(t("pv_age", { n: c.age }))}${Number(c.age) < 18 ? `<i class="warn">16–17</i>` : ""}</div>${badges(prioOn(c), lvlOf(c), c.badges)}
-      <div class="list">${c.sex && c.sex !== "x" ? row(t("sex_l"), t("sex_" + c.sex)) : ""}${row(t("pv_langs"), esc((c.languages || []).map(spokenLabel).join(", ")))}${row(t("pv_cats"), esc((c.categories || []).map(catLabel).join(", ")))}` +
+      <div class="list">${c.sex && c.sex !== "x" ? row(t("sex_l"), t("sex_" + c.sex)) : ""}${row(t("pv_langs"), langsLine(c))}${row(t("pv_cats"), esc((c.categories || []).map(catLabel).join(", ")))}` +
       `${row(t("pv_city"), esc(c.city))}${row(t("pv_phone"), c.phone ? esc(c.phone) : t("pv_nophone"))}${row("Telegram", c.username ? "@" + esc(c.username) : t("pv_nonick"))}</div>
       ${c.about ? `<div class="about me">📝 ${esc(c.about)}</div>` : ""}</div></div>
       <div class="dacts"><button class="btn2" data-act="layerClose">${t("pv_close")}</button><button class="btn" data-act="pvEdit">${t("edit")}</button></div>`);
@@ -1786,14 +1887,15 @@
     ph_hint2: "Перше фото — головне, його видно на картці. Решту людина гортає в «Детальніше». Можна вибрати кілька одразу",
     e_too_many_photos: "Максимум 5 фото", e_photo_stale: "Фото вже змінились — відкрий вакансію ще раз", e_too_big: "Фото разом завеликі — додай частину, збережи, потім решту", ph_hint: "Без фото буде яскрава картинка за категорією",
     f_title: "Посада", f_co: "Фірма", f_cat: "Категорія", f_city: "Місто", f_addr: "Район / адреса", f_pay: "Зарплата", f_sch: "Графік",
-    f_contract: "Договір", f_polish: "Польська мова", f_housing: "Житло", f_desc: "Про роботу",
+    f_contract: "Договір", f_polish: "🇵🇱 Польська мова", f_housing: "Житло", f_desc: "Про роботу",
     f_duties: "Що робити", f_offers: "Що пропонують", f_requirements: "Вимоги", lines_hint: "Кожен пункт — з нового рядка (до 8 пунктів)",
     ph_title: "Напр.: Бариста, можна без досвіду", ph_co: "Напр.: Кав'ярня «Зерно»", ph_city: "Напиши місто", ph_addr: "Напр.: Mokotów, біля метро",
     ph_pay: "28–32 zł/год", ph_sch: "2/2, 8:00–20:00", ph_desc: "Коротко: що за робота і для кого",
     ph_duties: "Готувати каву\nПриймати замовлення", ph_offers: "Навчання 2 тижні\nОбід безкоштовно", ph_requirements: "Від 18 років\nОхайність",
     f_age: "З якого віку", age_18: "Лише 18+", age_16: "З 16 років", f_sex: "Кого шукають", sex_all: "Усіх", sex_f: "👩 Лише дівчат", sex_m: "👨 Лише хлопців",
     sex_warn: "⚠️ У Польщі обирати людей за статтю можна, лише якщо цього справді вимагає сама робота (напр., модель жіночого одягу). Інакше людина може піти в суд і отримати щонайменше мінімальну зарплату.", e_bad_sex: "Обери, кого шукають",
-    pl_none: "Не потрібна", pl_basic: "Базова", pl_fluent: "Вільна", h_yes: "🏠 Є", h_no: "Немає", opt_hint: "Натисни ще раз, щоб зняти вибір",
+    pl_none: "Не потрібна", pl_from: "від {l}", f_english: "🇬🇧 Англійська мова (за бажанням)", h_yes: "🏠 Є", h_no: "Немає", opt_hint: "Натисни ще раз, щоб зняти вибір",
+    pl_hint: "Людям з нижчим рівнем вакансію покажемо, але в анкеті буде позначка ⚠️, щоб не гадати",
     preview: "👁 Зразок", publish: "Опублікувати", save: "Зберегти", saving: "Зберігаю…",
     t_published: "✅ Вакансію опубліковано — люди вже бачать", t_saved: "✅ Зміни збережено", t_tr_wait: "🌐 Переклад ще не готовий: поки всі бачать українською, перекладу сам трохи згодом",
     leave_q: "Вийти без збереження? Зміни пропадуть.",
@@ -1822,8 +1924,11 @@
     e_bad_answer: "Відповідь задовга (до 1000 знаків)", e_bad_request: "Щось не так із запитом — онови сторінку",
   };
   const CONTRACTS = ["uop", "zlecenie", "b2b", "none"];
-  const POLISH = ["none", "basic", "fluent"];
+  const POLISH = ["none", "A2", "B1", "B2", "C1"];
+  const reqLabel = (c) => (c === "none" ? A.pl_none : A.pl_from.replace("{l}", c));
   const SPOKEN_SHORT = { uk: "UA", pl: "PL", en: "EN", ru: "RU", other: "інша" };
+  // Польська нижча, ніж просить вакансія (для Андрія в "Відгуках")
+  const pLow = (r) => { const rq = reqOf(r.need_pl); if (!rq || rq === "none") return false; const lv = (r.languages || []).includes("pl") ? (r.lang_levels || {}).pl : null; return !(r.languages || []).includes("pl") || (!!lv && LEVELS.indexOf(lv) < LEVELS.indexOf(rq)); };
   const aErrText = (e) => { const k = "e_" + ((e && e.code) || "server"); return A[k] || T[FL()][k] || T[FL()].e_server; };
   const aErrToast = (e) => { toast(aErrText(e), true); haptic("err"); };
   function ago(iso) {
@@ -1938,7 +2043,7 @@
     S.vform = {
       id: e.id || null, category: e.category || "",
       gal: (e.gallery || (e.photo ? [e.photo] : [])).map((url, i) => ({ old: i, url })),
-      city: e.city || "", other, contract: e.contract || null, polish: e.polish || null,
+      city: e.city || "", other, contract: e.contract || null, polish: reqOf(e.polish), english: reqOf(e.english),
       housing: typeof e.housing === "boolean" ? e.housing : null, adults: v ? !!e.adults_only : true, sex: e.sex || "all", dirty: false,
     };
     const f = S.vform;
@@ -1959,7 +2064,8 @@
       <div class="fld"><span class="l">${A.f_age}</span><div class="chips">${one("adults", true, A.age_18)}${one("adults", false, A.age_16)}</div></div>
       <div class="fld"><span class="l">${A.f_sex}</span><div class="chips">${["all", "f", "m"].map((x) => one("sex", x, A["sex_" + x])).join("")}</div><div class="hint warnh" id="vSexW"${f.sex === "all" ? " hidden" : ""}>${A.sex_warn}</div></div>
       <div class="fld"><span class="l">${A.f_contract}</span><div class="chips">${CONTRACTS.filter((c) => !BIZ || c !== "none").map((c) => one("contract", c, T[FL()]["c_" + c])).join("")}</div></div>
-      <div class="fld"><span class="l">${A.f_polish}</span><div class="chips">${POLISH.map((c) => one("polish", c, A["pl_" + c])).join("")}</div></div>
+      <div class="fld"><span class="l">${A.f_polish}</span><div class="chips">${POLISH.map((c) => one("polish", c, reqLabel(c))).join("")}</div><div class="hint">${A.pl_hint}</div></div>
+      <div class="fld"><span class="l">${A.f_english}</span><div class="chips">${POLISH.map((c) => one("english", c, reqLabel(c))).join("")}</div><div class="hint">${A.opt_hint}</div></div>
       <div class="fld"><span class="l">${A.f_housing}</span><div class="chips">${one("housing", true, A.h_yes)}${one("housing", false, A.h_no)}</div><div class="hint">${A.opt_hint}</div></div>
       <div class="fld" id="vfDesc"><label class="l" for="vDesc">${A.f_desc}</label><textarea id="vDesc" maxlength="600" placeholder="${A.ph_desc}">${esc(e.description)}</textarea><div class="err"></div></div>
       ${["duties", "offers", "requirements"].map((k) => `<div class="fld" id="vf_${k}"><label class="l" for="v_${k}">${A["f_" + k]}</label>` +
@@ -2029,7 +2135,7 @@
       title: one1($("#vTitle").value), company: one1($("#vCo").value), address: one1($("#vAddr").value),
       salary: one1($("#vPay").value), schedule: one1($("#vSch").value),
       description: $("#vDesc").value.trim().replace(/[ \t]+/g, " ").replace(/\n{3,}/g, "\n\n"),
-      contract: f.contract, polish: f.polish, housing: f.housing, adults_only: f.adults, sex: f.sex === "all" ? null : f.sex,
+      contract: f.contract, polish: f.polish, english: f.english, housing: f.housing, adults_only: f.adults, sex: f.sex === "all" ? null : f.sex,
       duties: linesOf("#v_duties"), offers: linesOf("#v_offers"), requirements: linesOf("#v_requirements"),
     };
   }
@@ -2155,6 +2261,7 @@
       st_new: "🆕 Нова людина", st_taken: "✋ Ви взяли", st_work: "✅ Вийшов на роботу", st_no: "❌ Не підійшов",
       prio: "⚡ Пріоритет — активна людина в GroszykWork, радимо глянути першою",
       lives: "Живе", langs: "Мови", wants: "Шукає", write_lang: "Мова спілкування", minor: "⚠️ Ще немає 18 років",
+      pl_h: "🇵🇱 Польська", en_h: "🇬🇧 Англійська", no_speak: "не говорить", no_lvl: "рівень ще не вказано", need_low: "⚠️ ви просите від {r}", langs_more: "Інші мови",
       p_hint: "Телефон і нік з'являться, коли натиснете «✋ Беру».", nophone: "Телефону немає", nonick: "Ніка в Telegram немає",
       b_take: "✋ Беру", b_no: "❌ Не підійшов", b_work: "✅ Вийшов на роботу", b_call: "📞", b_write: "✉️ Написати",
       taken_at: "✋ Ви взяли анкету {d}", work_at: "✅ Перший день: {d}", no_at: "❌ Не підійшов ({d})",
@@ -2194,6 +2301,7 @@
       st_new: "🆕 Nowa osoba", st_taken: "✋ Wzięte", st_work: "✅ Zaczął pracę", st_no: "❌ Nie pasuje",
       prio: "⚡ Priorytet — aktywna osoba w GroszykWork, warto obejrzeć najpierw",
       lives: "Mieszka", langs: "Języki", wants: "Szuka", write_lang: "Język kontaktu", minor: "⚠️ Osoba nie ma jeszcze 18 lat",
+      pl_h: "🇵🇱 Polski", en_h: "🇬🇧 Angielski", no_speak: "nie mówi", no_lvl: "poziom jeszcze nie podany", need_low: "⚠️ wymagacie od {r}", langs_more: "Inne języki",
       p_hint: "Telefon i nick zobaczysz po kliknięciu „✋ Biorę”.", nophone: "Brak telefonu", nonick: "Brak nicku w Telegramie",
       b_take: "✋ Biorę", b_no: "❌ Nie pasuje", b_work: "✅ Zaczął pracę", b_call: "📞", b_write: "✉️ Napisz",
       taken_at: "✋ Profil wzięty {d}", work_at: "✅ Pierwszy dzień: {d}", no_at: "❌ Nie pasuje ({d})",
@@ -2243,14 +2351,15 @@
       ph_hint: "Dodaj 1–5 prawdziwych zdjęć miejsca pracy — wtedy ludzie chętniej się zgłaszają. Bez zdjęć będzie obrazek kategorii.",
       e_too_many_photos: "Maksymalnie 5 zdjęć", e_photo_stale: "Zdjęcia już się zmieniły — otwórz ofertę jeszcze raz", e_too_big: "Zdjęcia razem są za duże — dodaj część, wyślij, potem resztę",
       f_title: "Stanowisko", f_co: "Firma (widoczna dla ludzi)", f_cat: "Kategoria", f_city: "Miasto", f_addr: "Adres (widoczny dla ludzi)", f_pay: "Wynagrodzenie", f_sch: "Grafik",
-      f_contract: "Umowa", f_polish: "Język polski", f_housing: "Zakwaterowanie", f_desc: "O pracy",
+      f_contract: "Umowa", f_polish: "🇵🇱 Język polski", f_housing: "Zakwaterowanie", f_desc: "O pracy",
       f_duties: "Obowiązki", f_offers: "Oferujemy", f_requirements: "Wymagania", lines_hint: "Każdy punkt w nowej linii (do 8 punktów)",
       ph_title: "Np.: Myjący samochody, bez doświadczenia", ph_co: "Np.: Myjnia Blask", ph_city: "Wpisz miasto", ph_addr: "Np.: ul. Puławska 10, Warszawa",
       ph_pay: "28–32 zł/h", ph_sch: "2/2, 8:00–20:00", ph_desc: "Krótko: jaka to praca i dla kogo",
       ph_duties: "Mycie samochodów\nObsługa klientów", ph_offers: "Szkolenie na start\nWypłata co tydzień", ph_requirements: "Od 18 lat\nSumienność",
       f_age: "Od jakiego wieku", age_18: "Tylko 18+", age_16: "Od 16 lat", f_sex: "Kogo szukasz", sex_all: "Wszystkich", sex_f: "👩 Tylko kobiety", sex_m: "👨 Tylko mężczyzn",
       sex_warn: "⚠️ W Polsce wybór kandydatów według płci jest dozwolony tylko wtedy, gdy naprawdę wymaga tego sama praca. Inaczej grozi to sprawą w sądzie.", e_bad_sex: "Wybierz, kogo szukasz",
-      pl_none: "Niewymagany", pl_basic: "Podstawowy", pl_fluent: "Biegły", h_yes: "🏠 Jest", h_no: "Brak", opt_hint: "Naciśnij jeszcze raz, aby odznaczyć",
+      pl_none: "Niewymagany", pl_from: "od {l}", f_english: "🇬🇧 Język angielski (opcjonalnie)", h_yes: "🏠 Jest", h_no: "Brak", opt_hint: "Naciśnij jeszcze raz, aby odznaczyć",
+      pl_hint: "Osobom z niższym poziomem pokażemy ofertę, ale w profilu będzie znak ⚠️, żeby nie zgadywać",
       preview: "👁 Jak zobaczą ludzie", publish: "📤 Wyślij do weryfikacji", save: "📤 Wyślij do weryfikacji", saving: "Wysyłam…",
       leave_q: "Wyjść bez wysyłania? Zmiany przepadną.",
       pv_h: "Tak ludzie widzą kartę", pv_more: "A tak — po „Szczegóły”", pv_close: "Zamknij podgląd", pv_title: "Stanowisko",
@@ -2376,7 +2485,15 @@
     const tel = p.phone ? String(p.phone).replace(/[^\d+]/g, "") : "";
     const nick = p.username && /^[A-Za-z0-9_]{3,32}$/.test(p.username) ? p.username : "";
     const st = p.started_on ? B.work_at.replace("{d}", bDate(p.started_on)) : p.no_at ? B.no_at.replace("{d}", bDate(p.no_at)) : p.taken_at ? B.taken_at.replace("{d}", bDate(p.taken_at)) : "";
-    const langs = (p.languages || []).map((k) => (SPOKEN_LABEL[L] || SPOKEN_LABEL.uk)[k] || k).join(", ");
+    const lab = (k) => (SPOKEN_LABEL[L] || SPOKEN_LABEL.uk)[k] || k;
+    // Польська окремим рядком з ⚠️, якщо нижче, ніж просить вакансія (так само, як у боті)
+    const need = (k, req) => {
+      const has = (p.languages || []).includes(k), lv = has ? (p.lang_levels || {})[k] : null, rq = reqOf(req);
+      const low = !!rq && rq !== "none" && (!has || (!!lv && LEVELS.indexOf(lv) < LEVELS.indexOf(rq)));
+      return `${B[k + "_h"]}: ${!has ? B.no_speak : lv ? `<b>${lv}</b>` : B.no_lvl}${low ? " " + esc(B.need_low.replace("{r}", rq)) : ""}`;
+    };
+    const enAsked = !!reqOf(p.need_en) && reqOf(p.need_en) !== "none";
+    const langs = (p.languages || []).filter((k) => k !== "pl" && !(enAsked && k === "en")).map((k) => esc(langItem(p, k, lab))).join(", ");
     const cats = (p.categories || []).map((k) => (CAT_LABEL[L] || CAT_LABEL.uk)[k] || k).join(", ");
     const contact = p.taken_at
       ? `<div class="cbtns">${tel ? `<a class="mini" href="tel:${esc(tel)}">${B.b_call} ${esc(p.phone)}</a>` : `<span class="mini ghost off">${B.nophone}</span>`}` +
@@ -2393,7 +2510,7 @@
       ${Number(p.age) < 18 ? `<div class="hint warnh">${B.minor}</div>` : ""}
       <p class="sub">❤ ${esc(p.vacancy)}</p>
       ${rateBox(p.rating)}
-      <p class="sub">📍 ${B.lives}: ${esc(p.city)}<br>🗣 ${B.langs}: ${esc(langs)}<br>🔎 ${B.wants}: ${esc(cats)}<br>🌐 ${B.write_lang}: ${esc((SPOKEN_LABEL[L] || SPOKEN_LABEL.uk)[p.write_lang] || String(p.write_lang || "").toUpperCase())}</p>
+      <p class="sub">📍 ${B.lives}: ${esc(p.city)}<br>${need("pl", p.need_pl)}<br>${enAsked ? need("en", p.need_en) + "<br>" : ""}${langs ? `🗣 ${B.langs_more}: ${langs}<br>` : ""}🔎 ${B.wants}: ${esc(cats)}<br>🌐 ${B.write_lang}: ${esc((SPOKEN_LABEL[L] || SPOKEN_LABEL.uk)[p.write_lang] || String(p.write_lang || "").toUpperCase())}</p>
       ${p.about ? `<div class="about me">📝 ${esc(p.about)}</div>` : ""}
       ${st ? `<p class="bst"><b>${esc(st)}</b></p>` : ""}${contact}
       ${p.cv ? `<button class="btn2 mt8" data-act="bCv">${B.b_cv}</button>` : p.has_cv && !p.taken_at ? `<p class="hint">${B.cv_soon}</p>` : ""}
@@ -2561,7 +2678,7 @@
     return `<div class="cand${done ? " done" : ""}${rej ? " rej" : ""}${r.priority ? " gold" : ""}" id="rc${i}">
       <div class="ctop"><button class="ava" data-act="photoBig" data-i="${i}" aria-label="${A.photo_aria}">${avaInner(r.photo)}</button>
       <div><b>${esc(r.name)}, ${esc(r.age)}${r.sex === "f" ? " 👩" : r.sex === "m" ? " 👨" : ""}${Number(r.age) < 18 ? `<i class="warn">16–17</i>` : ""}${tags}${r.rating ? ` <i class="rts">⭐ ${esc(r.rating.s)}</i>` : ""}</b>
-      <span>📍 ${esc(r.city)} · 🗣 ${esc((r.languages || []).map((x) => SPOKEN_SHORT[x] || x).join(", "))}</span>
+      <span>📍 ${esc(r.city)} · 🗣 ${esc((r.languages || []).map((x) => (x === "other" && r.other_lang ? r.other_lang : SPOKEN_SHORT[x] || x) + ((r.lang_levels || {})[x] ? " " + r.lang_levels[x] : "")).join(", "))}${pLow(r) ? ` <i class="warn">⚠️ PL</i>` : ""}</span>
       <span>${esc(ago(r.created_at))}${tel ? " · 📱 " + esc(r.phone) : ""}</span>${badges(r.priority, lvlOf(r), r.badges, "uk")}</div></div>
       <div class="about">❤ ${esc(r.vacancy_title)} · ${esc(r.vacancy_company)}${r.vacancy_city ? ", " + esc(r.vacancy_city) : ""}</div>
       ${by ? `<div class="byfr">${A.by_fr}: <b>${esc(by.name)}</b>${by.username ? " · @" + esc(by.username) : ""}</div>` : ""}
