@@ -85,6 +85,7 @@
       pr_active: "Анкета активна", pr_paused: "Анкета вимкнена", pr_langs: "Мови", pr_cats: "Шукаю", pr_phone: "Телефон", pr_settings: "Налаштування",
       bc_b: "Розсилки", bc_s: "Новини й термінові вакансії", on_b: "Анкета увімкнена", on_s: "Вимкнеш: вакансії й розсилки не приходять", lang_b: "Мова", edit: "Редагувати анкету",
       about_l: "Про себе", about_hint: "2-3 речі про тебе: досвід, що вмієш, коли можеш працювати. Це перше, що читає роботодавець", about_ph: "Наприклад: маю водійські права, є досвід на складі, швидко вчуся", e_bad_about: "Задовго: до 300 знаків", e_need_about: "Напиши кілька слів про себе, хоча б 20 знаків",
+      dr_back: "📝 Повернули все, що було заповнено. Можна продовжувати.", dr_reset: "🧹 Почати спочатку", dr_reset_q: "Стерти все, що було заповнено?", dr_undo: "↩️ Скинути зміни", dr_undo_q: "Скинути зміни й повернути анкету, як була?", dr_nophoto: "Фото або файл не збереглись, додай їх ще раз",
       cv_l: "CV", cv_opt: "(якщо є)", cv_add: "📎 Додати CV", cv_hint: "PDF, Word або фото, до 4 МБ. Роботодавець отримає його разом з анкетою після твого ❤", cv_rm: "Прибрати", cv_ch: "Замінити", cv_ok: "📎 CV додано", cv_off: "CV прибрано", cv_wait: "Надсилаю CV...", cv_later: "Збережеться разом з анкетою", cv_fail: "Анкету збережено, а CV ні. {e}. Додай його ще раз у Профілі",
       e_cv_big: "CV завелике: до 4 МБ", e_cv_type: "Підійде PDF, Word (.doc, .docx) або фото", e_cv_bad: "Не вдалося відкрити файл, обери інший", e_too_big: "Файл завеликий: обери менший", e_not_registered: "Спершу заповни анкету",
       pr_about: "Про себе", about_add: "✍️ Додати",
@@ -168,6 +169,7 @@
       pr_active: "Profil aktywny", pr_paused: "Profil wyłączony", pr_langs: "Języki", pr_cats: "Szukam", pr_phone: "Telefon", pr_settings: "Ustawienia",
       bc_b: "Wiadomości", bc_s: "Nowości i pilne oferty", on_b: "Profil włączony", on_s: "Wyłączysz: nie dostaniesz ofert ani wiadomości", lang_b: "Język", edit: "Edytuj profil",
       about_l: "O sobie", about_hint: "2-3 rzeczy o Tobie: doświadczenie, co umiesz, kiedy możesz pracować. To pierwsze, co czyta pracodawca", about_ph: "Np.: mam prawo jazdy, doświadczenie w magazynie, szybko się uczę", e_bad_about: "Za długo: do 300 znaków", e_need_about: "Napisz kilka słów o sobie, co najmniej 20 znaków",
+      dr_back: "📝 Przywróciliśmy wszystko, co było wypełnione. Można kontynuować.", dr_reset: "🧹 Zacznij od nowa", dr_reset_q: "Usunąć wszystko, co było wypełnione?", dr_undo: "↩️ Cofnij zmiany", dr_undo_q: "Cofnąć zmiany i przywrócić poprzedni profil?", dr_nophoto: "Zdjęcie lub plik się nie zapisały, dodaj je jeszcze raz",
       cv_l: "CV", cv_opt: "(jeśli masz)", cv_add: "📎 Dodaj CV", cv_hint: "PDF, Word lub zdjęcie, do 4 MB. Pracodawca dostanie je razem z profilem po Twoim ❤", cv_rm: "Usuń", cv_ch: "Zmień", cv_ok: "📎 CV dodane", cv_off: "CV usunięte", cv_wait: "Wysyłam CV...", cv_later: "Zapisze się razem z profilem", cv_fail: "Profil zapisany, ale CV nie. {e}. Dodaj je jeszcze raz w Profilu",
       e_cv_big: "CV jest za duże, do 4 MB", e_cv_type: "Pasuje PDF, Word (.doc, .docx) lub zdjęcie", e_cv_bad: "Nie udało się otworzyć pliku, wybierz inny", e_too_big: "Plik jest za duży, wybierz mniejszy", e_not_registered: "Najpierw wypełnij profil",
       pr_about: "O sobie", about_add: "✍️ Dodaj",
@@ -251,6 +253,7 @@
       pr_active: "Profile active", pr_paused: "Profile off", pr_langs: "Languages", pr_cats: "Looking for", pr_phone: "Phone", pr_settings: "Settings",
       bc_b: "Messages", bc_s: "News and urgent jobs", on_b: "Profile on", on_s: "Turn it off: no jobs or messages", lang_b: "Language", edit: "Edit profile",
       about_l: "About me", about_hint: "2-3 things about you: experience, skills, when you can work. It's the first thing an employer reads", about_ph: "E.g.: I have a driving licence, warehouse experience, I learn fast", e_bad_about: "Too long: up to 300 characters", e_need_about: "Write a few words about yourself, at least 20 characters",
+      dr_back: "📝 We kept everything you filled in. You can carry on.", dr_reset: "🧹 Start over", dr_reset_q: "Delete everything you filled in?", dr_undo: "↩️ Undo changes", dr_undo_q: "Undo your changes and go back to the saved profile?", dr_nophoto: "The photo or file wasn't kept, please add it again",
       cv_l: "CV", cv_opt: "(if you have one)", cv_add: "📎 Add a CV", cv_hint: "PDF, Word or a photo, up to 4 MB. The employer gets it together with your profile after your ❤", cv_rm: "Remove", cv_ch: "Replace", cv_ok: "📎 CV added", cv_off: "CV removed", cv_wait: "Sending the CV...", cv_later: "Will be saved with your profile", cv_fail: "Your profile is saved, but the CV isn't. {e}. Add it again in Profile",
       e_cv_big: "The CV is too big, up to 4 MB", e_cv_type: "PDF, Word (.doc, .docx) or a photo will do", e_cv_bad: "Couldn't open the file, choose another one", e_too_big: "The file is too big, choose a smaller one", e_not_registered: "Fill in your profile first",
       pr_about: "About me", about_add: "✍️ Add",
@@ -334,6 +337,7 @@
       pr_active: "Анкета активна", pr_paused: "Анкета выключена", pr_langs: "Языки", pr_cats: "Ищу", pr_phone: "Телефон", pr_settings: "Настройки",
       bc_b: "Рассылки", bc_s: "Новости и срочные вакансии", on_b: "Анкета включена", on_s: "Выключишь: вакансии и рассылки не приходят", lang_b: "Язык", edit: "Редактировать анкету",
       about_l: "О себе", about_hint: "2-3 вещи о тебе: опыт, что умеешь, когда можешь работать. Это первое, что читает работодатель", about_ph: "Например: есть водительские права, есть опыт на складе, быстро учусь", e_bad_about: "Слишком длинно: до 300 знаков", e_need_about: "Напиши пару слов о себе, хотя бы 20 знаков",
+      dr_back: "📝 Вернули всё, что было заполнено. Можно продолжать.", dr_reset: "🧹 Начать сначала", dr_reset_q: "Стереть всё, что было заполнено?", dr_undo: "↩️ Сбросить изменения", dr_undo_q: "Сбросить изменения и вернуть анкету, как была?", dr_nophoto: "Фото или файл не сохранились, добавь их ещё раз",
       cv_l: "CV", cv_opt: "(если есть)", cv_add: "📎 Добавить CV", cv_hint: "PDF, Word или фото, до 4 МБ. Работодатель получит его вместе с анкетой после твоего ❤", cv_rm: "Убрать", cv_ch: "Заменить", cv_ok: "📎 CV добавлено", cv_off: "CV убрано", cv_wait: "Отправляю CV...", cv_later: "Сохранится вместе с анкетой", cv_fail: "Анкета сохранена, а CV нет. {e}. Добавь его ещё раз в Профиле",
       e_cv_big: "CV слишком большое, до 4 МБ", e_cv_type: "Подойдёт PDF, Word (.doc, .docx) или фото", e_cv_bad: "Не удалось открыть файл, выбери другой", e_too_big: "Файл слишком большой, выбери поменьше", e_not_registered: "Сначала заполни анкету",
       pr_about: "О себе", about_add: "✍️ Добавить",
@@ -476,6 +480,61 @@
     if (!j.ok) throw new ApiError(j.error || "server");
     return j;
   }
+  // ───────────────────────── Чернетки ─────────────────────────
+  // Telegram може закрити застосунок будь-коли (людина відкрила повідомлення), тому все вписане одразу лишається в її телефоні:
+  // текст після кожної букви в localStorage (1-2 КБ), фото й CV в IndexedDB. На сервер нічого з цього не йде.
+  // Форму надіслано або стерто: чернетки немає. Забута зникає сама через 30 днів. У ключі номер людини, бо телефон може бути один на двох.
+  const DR = "gw_dr:", DR_MS = 30 * 864e5;
+  const drId = (k) => { let id = 0; try { id = tg.initDataUnsafe.user.id; } catch { /* без номера */ } return DR + (id || 0) + ":" + k; };
+  const drOk = (d) => !!d && !!d.v && Date.now() - d.at < DR_MS;
+  function drGet(k) { try { const d = JSON.parse(localStorage.getItem(drId(k))); return drOk(d) ? d : null; } catch { return null; } }
+  function drPut(k, d) { try { localStorage.setItem(drId(k), JSON.stringify({ ...d, at: Date.now() })); return true; } catch { return false; } }
+  function drDrop(k) { try { localStorage.removeItem(drId(k)); } catch { /* приватний режим */ } drBox("readwrite", (st) => st.delete(drId(k))); }
+  let drDb = null;
+  // Один запит до сховища файлів. Не вийшло або зависло (буває в старих телефонах): null, а текст чернетки однаково цілий
+  function drBox(mode, fn) {
+    if (!drDb) {
+      drDb = new Promise((ok, no) => {
+        const r = indexedDB.open("gw_drafts", 1);
+        r.onupgradeneeded = () => r.result.createObjectStore("f");
+        r.onsuccess = () => ok(r.result);
+        r.onerror = () => no(r.error);
+      });
+      drDb.catch(() => { drDb = null; });
+    }
+    const job = drDb.then((db) => new Promise((ok, no) => {
+      const tx = db.transaction("f", mode), q = fn(tx.objectStore("f"));
+      tx.oncomplete = () => ok(q ? q.result : true);
+      tx.onerror = tx.onabort = () => no(tx.error);
+    }));
+    return Promise.race([job, sleep(3000).then(() => null)]).catch(() => null);
+  }
+  // Файл лежить байтами, а не текстом data:..., це на чверть менше
+  function drPack(url, more) {
+    const i = url.indexOf(",");
+    return { ...more, type: url.slice(5, i).split(";")[0], bytes: Uint8Array.from(atob(url.slice(i + 1)), (c) => c.charCodeAt(0)) };
+  }
+  const readUrl = (blob) => new Promise((ok, no) => { const r = new FileReader(); r.onload = () => ok(String(r.result)); r.onerror = no; r.readAsDataURL(blob); });
+  const drUnpack = (f) => readUrl(new Blob([f.bytes], { type: f.type }));
+  const drSaveFiles = (k, list) => drBox("readwrite", (st) => st.put(list, drId(k)));
+  const drFiles = (k) => drBox("readonly", (st) => st.get(drId(k)));
+  // Під час відкриття: прибрати прострочене й файли, від яких уже немає чернетки
+  function drClean() {
+    try {
+      for (const key of Object.keys(localStorage).filter((x) => x.startsWith(DR))) {
+        let d = null;
+        try { d = JSON.parse(localStorage.getItem(key)); } catch { /* зіпсована */ }
+        if (!drOk(d)) localStorage.removeItem(key);
+      }
+    } catch { return; }
+    drBox("readonly", (st) => st.getAllKeys()).then((ks) => {
+      const dead = (ks || []).filter((x) => { try { return !localStorage.getItem(x); } catch { return false; } });
+      if (dead.length) drBox("readwrite", (st) => { dead.forEach((x) => st.delete(x)); });
+    });
+  }
+  const drHash = (x) => { const str = JSON.stringify(x); let h = 5381; for (let i = 0; i < str.length; i++) h = (h * 33 + str.charCodeAt(i)) | 0; return (h >>> 0).toString(36); };
+  const drBar = (txt, btn, act) => `<div class="drb"><span>${txt}</span><button type="button" class="mini ghost" data-act="${act}">${btn}</button></div>`;
+
   // ── Де людина зупинилась (для адмінки): лише назви полів, яких бракує, самі відповіді не надсилаємо ──
   let stLast = "", stTimer = 0;
   function sendStage(stage, miss, tried) {
@@ -608,6 +667,7 @@
 
   async function boot() {
     if (!tg || !tg.initData) { setLang(langFrom(navigator.language)); introHide(); viewNoTg(); return; }
+    drClean();
     if (BIZ) return bizBoot();
     if (!introOn) viewLoading();
     try {
@@ -633,10 +693,11 @@
         if (openMy && S.cand && S.cand.registered) ACT.myOpen();
         if (nnOff && S.cand && S.cand.registered) nnOffFromChat();
         if (openInvite && S.cand && S.cand.registered) ACT.invite();
-        else if (openEdit && S.cand && S.cand.registered) viewForm(true);
+        else if (openEdit && S.cand && S.cand.registered) openForm(true);
         else if (introOn) introGone.then(afterOpen);
         else afterOpen();
       }
+      else if (drGet("form")) { S.consent = true; await openForm(false); } // не дописала анкету: одразу туди, де зупинилась
       else viewWelcome();
       if (introOn) { await introPlayed; introHide(); }
     } catch (e) {
@@ -729,7 +790,7 @@
     if (S.cand) api("set_lang", { lang: L }).catch(() => { /* збережеться разом з анкетою */ }); // щоб і бот писав цією мовою
     viewWelcome();
   };
-  ACT.start = () => { S.consent = true; viewForm(false); };
+  ACT.start = () => { S.consent = true; openForm(false); };
 
   // ───────────────────────── Анкета ─────────────────────────
   function phoneBox() {
@@ -757,13 +818,13 @@
     if (!pic && file.size > 4 * 1024 * 1024) { cvErr({ code: "cv_big" }); return; }
     let cv;
     try {
-      const data = pic ? await shrink(file) : await new Promise((ok, no) => { const r = new FileReader(); r.onload = () => ok(String(r.result)); r.onerror = no; r.readAsDataURL(file); });
+      const data = pic ? await shrink(file) : await readUrl(file);
       cv = { data, name: file.name || (pic ? "CV.jpg" : "CV.pdf") };
     } catch {
       cvErr({ code: "cv_bad" });
       return;
     }
-    if (!(S.cand && S.cand.registered)) { if (S.form) { S.form.cv = cv; cvPaint(); } return; }
+    if (!(S.cand && S.cand.registered)) { if (S.form) { S.form.cv = cv; cvPaint(); fKeep(true); } return; }
     S.busy = true;
     toast(t("cv_wait"), false, 20000);
     try {
@@ -778,28 +839,61 @@
     cvPaint();
   });
   ACT.cvRm = async () => {
-    if (S.form && S.form.cv) { S.form.cv = null; cvPaint(); return; }
+    if (S.form && S.form.cv) { S.form.cv = null; cvPaint(); fKeep(true); return; }
     if (S.busy) return;
     S.busy = true;
     try { await api("cv_clear"); S.cand.cv = null; toast(t("cv_off")); } catch (e) { errToast(e); }
     S.busy = false;
     cvPaint();
   };
-  function viewForm(edit) {
-    const c = S.cand || {};
+  // Анкета з чернеткою, якщо вона є
+  const fKey = (edit) => (edit ? "edit" : "form");
+  const fSig = () => { const c = S.cand || {}; return drHash([c.name, c.age, c.sex, c.languages, c.lang_levels, c.other_lang, c.categories, c.city, c.about]); };
+  async function openForm(edit) {
+    const k = fKey(edit), d = drGet(k);
+    if (!d || (edit && d.sig !== fSig())) { if (d) drDrop(k); viewForm(edit); return; } // анкету змінили деінде: старі правки вже не підходять
+    const got = {};
+    let lost = false;
+    if (d.g) { try { for (const f of await drFiles(k)) got[f.k] = { data: await drUnpack(f), name: f.name }; } catch { lost = true; } }
+    viewForm(edit, { ...d, files: got });
+    if (lost) toast(t("dr_nophoto"), true, 5000);
+  }
+  const fRaw = () => {
+    const f = S.form;
+    return { name: $("#iName").value, age: $("#iAge").value, sex: f.sex, languages: [...f.langs], lang_levels: f.lv, other_lang: f.otherLang, categories: [...f.cats],
+      city: f.other ? $("#iCity").value : f.city, about: $("#iAbout").value };
+  };
+  function fKeep(files) {
+    const f = S.form;
+    if (!f || !$("#iName")) return;
+    const k = fKey(f.edit), v = fRaw();
+    if (files) { f.files = true; drSaveFiles(k, [f.photo && drPack(f.photo, { k: "photo" }), f.cv && drPack(f.cv.data, { k: "cv", name: f.cv.name })].filter(Boolean)); }
+    if (!f.files && JSON.stringify(v) === f.snap) { if (f.kept) { f.kept = false; drDrop(k); } return; } // нічого не змінено
+    f.kept = true;
+    drPut(k, { v, g: f.files ? 1 : 0, sig: f.edit ? f.sig : undefined });
+  }
+  ACT.fReset = async () => {
+    const f = S.form;
+    if (!f || S.busy || !(await confirmBox(t(f.edit ? "dr_undo_q" : "dr_reset_q")))) return;
+    drDrop(fKey(f.edit));
+    viewForm(f.edit);
+  };
+  function viewForm(edit, d) {
+    const c = d ? { ...(S.cand || {}), ...d.v } : S.cand || {}, files = (d && d.files) || {};
     const other = !!c.city && !CITIES.includes(c.city);
     S.form = {
-      edit, photo: null, photoUrl: c.photo || null,
+      edit, photo: files.photo ? files.photo.data : null, photoUrl: c.photo || null, files: !!(d && d.g), kept: !!d, snap: null, sig: edit ? fSig() : "",
       langs: new Set(c.languages || []), lv: { ...(c.lang_levels || {}) }, otherLang: c.other_lang || "", cats: new Set(c.categories || []),
-      city: c.city || "", other, phone: c.phone || null, sex: c.sex || "", cv: null,
+      city: c.city || "", other, phone: c.phone || null, sex: c.sex || "", cv: files.cv || null,
     };
     const f = S.form;
-    const back = () => { S.form = null; if (edit) showMain("profile"); else viewWelcome(); };
+    const back = () => { S.form = null; if (edit) { drDrop("edit"); showMain("profile"); } else viewWelcome(); };
     screen(`<div class="scr"><div class="body"><div class="pad">
       <div class="h2">${t(edit ? "edit_h" : "form_h")}</div>
       ${edit && c.fix ? fixBox(c, false) : `<p class="sub">${t(edit ? "edit_sub" : "form_sub")}</p>`}
-      <div class="fld" id="fPhoto"><button type="button" class="photo" data-act="pickPhoto"><div class="ava" id="fAva">${avaInner(f.photoUrl)}<em>+</em></div>
-        <div><b>${t("photo_b")}</b><span>${t(f.photoUrl ? "photo_ch" : "photo_s")}</span></div></button><div class="err"></div></div>
+      ${d ? drBar(t("dr_back"), t(edit ? "dr_undo" : "dr_reset"), "fReset") : ""}
+      <div class="fld" id="fPhoto"><button type="button" class="photo" data-act="pickPhoto"><div class="ava" id="fAva">${avaInner(f.photo || f.photoUrl)}<em>+</em></div>
+        <div><b>${t("photo_b")}</b><span>${t(f.photo || f.photoUrl ? "photo_ch" : "photo_s")}</span></div></button><div class="err"></div></div>
       <div class="two">
         <div class="fld" id="fName"><label class="l" for="iName">${t("name")}</label><input id="iName" maxlength="40" autocomplete="given-name" value="${esc(c.name || S.tgName || "")}"><div class="err"></div></div>
         <div class="fld" id="fAge"><label class="l" for="iAge">${t("age")}</label><input id="iAge" inputmode="numeric" maxlength="2" value="${esc(c.age ?? "")}"><div class="err"></div></div>
@@ -816,6 +910,7 @@
       <div class="fld"><span class="l">${t("phone_l")}</span><div id="fPhone">${phoneBox()}</div></div>
     </div></div>
     <div class="foot"><button class="btn" id="bSave" data-act="saveProfile">${t(edit ? "save" : "save_first")}</button></div></div>`, back);
+    if (!d) f.snap = JSON.stringify(fRaw());
     const ask = edit && c.fix ? { photo: ["fPhoto"], about: ["fAbout"], phone: ["fPhone"], name: ["fName", "fAge"] }[c.fix.kind] || [] : [];
     ask.forEach((id) => { const el = document.getElementById(id); if (el) el.classList.add("ask"); });
     if (ask[0] && ask[0] !== "fPhoto") scrollToErr(ask[0]);
@@ -881,6 +976,7 @@
     const box = e.target.closest(".lvl");
     if (box && box.classList.contains("miss") && st.lv.other && otherOk(st.otherLang)) box.classList.remove("miss");
   });
+  for (const ev of ["input", "click"]) document.addEventListener(ev, () => { fKeep(); rKeep(); });
   ACT.pickLv = (el) => {
     const box = el.closest(".lvl"), k = box.dataset.k, st = el.closest("#sheet") ? S.lvq : S.form;
     if (!st) return;
@@ -936,7 +1032,7 @@
           bad = true;
         }
       }
-      if (added) { upPaint(); clearErr("vPhoto"); vDirty(); }
+      if (added) { upPaint(); clearErr("vPhoto"); vDirty(true); }
       if (bad) setErr("vPhoto", A.e_photo_read);
       else if (files.length > room) toast(A.ph_max.replace("{n}", added));
       return;
@@ -946,6 +1042,7 @@
       S.form.photo = await shrink(file);
       $("#fAva").innerHTML = avaInner(S.form.photo) + "<em>+</em>";
       clearErr("fPhoto");
+      fKeep(true);
       stageSoon();
     } catch {
       setErr("fPhoto", t("e_photo_read"));
@@ -1012,6 +1109,7 @@
       let cvBad = "";
       if (f.cv) { try { S.cand.cv = (await api("cv_save", f.cv)).cv; } catch (e) { cvBad = errText(e); } } // анкету вже збережено
       S.form = null;
+      drDrop(fKey(f.edit)); // анкету збережено: чернетка вже не потрібна
       S.jobsStale = true;
       S.busy = false;
       if (cvBad) toast(t("cv_fail", { e: cvBad }), true, 7000); else toast(t(asked && !S.cand.fix ? "fix_ok" : "saved"));
@@ -1577,7 +1675,7 @@
         <div class="set"><div><b>${t("lang_b")}</b></div><div class="seg">${LANGS.map((l) => `<button class="${l === L ? "on" : ""}" data-act="plang" data-l="${l}">${LANG_SHORT[l]}</button>`).join("")}</div></div>
       </div></div></div>`;
   }
-  ACT.edit = () => viewForm(true);
+  ACT.edit = () => openForm(true);
   // «Анкета на перевірці» / «Онови, будь ласка, анкету»: що саме попросив адмін
   function fixBox(c, btn = true) {
     if (!c || (!c.fix && !c.hidden)) return "";
@@ -1816,7 +1914,7 @@
       ${c.about ? `<div class="about me">📝 ${esc(c.about)}</div>` : ""}</div></div>
       <div class="dacts"><button class="btn2" data-act="layerClose">${t("pv_close")}</button><button class="btn" data-act="pvEdit">${t("edit")}</button></div>`);
   };
-  ACT.pvEdit = () => { closeLayer(); viewForm(true); };
+  ACT.pvEdit = () => { closeLayer(); openForm(true); };
 
   // ── «❤️ Мої відгуки» (у кандидата — вкладка, в адміна — з профілю) ──
   function myItem(x0) {
@@ -1909,6 +2007,11 @@
     preview: "👁 Зразок", publish: "Опублікувати", save: "Зберегти", saving: "Зберігаю...",
     t_published: "✅ Вакансію опубліковано: люди вже бачать", t_saved: "✅ Зміни збережено", t_tr_wait: "🌐 Переклад ще не готовий: поки всі бачать українською, перекладу сам трохи згодом",
     leave_q: "Вийти без збереження? Зміни пропадуть.",
+    dr_back: "📝 Повернув усе, що ти вже заповнив.", dr_reset: "🧹 Почати спочатку", dr_reset_q: "Стерти все, що ти заповнив?", dr_undo: "↩️ Скинути зміни",
+    dr_undo_q: "Скинути зміни й повернути вакансію, як була?", dr_nophoto: "Фото не збереглись, додай їх ще раз", dr_sub: "Чернетка, ще не опублікована", dr_go: "✏️ Продовжити",
+    dr_rm: "🗑 Стерти", dr_rm_q: "Стерти чернетку \"{t}\"? Повернути не вийде.", dr_noname: "Без назви", dr_kept: "📝 Збережено в чернетку",
+    dr_chg: "✏️ Є незбережені зміни", dup: "📋 Дублювати", dup_h: "Копія вакансії", dup_sub: "Усе скопійовано з \"{t}\". Зміни, що треба, і опублікуй.",
+    dup_q: "У тебе є чернетка \"{t}\". Стерти її й зробити копію?", dup_wait: "📋 Копіюю...", dup_ok: "📋 Скопійовано, можна змінювати", dup_nophoto: "Не всі фото скопіювались, додай їх ще раз",
     pv_h: "Так люди бачать картку", pv_more: "А так: після \"Детальніше\"", pv_close: "Закрити зразок", pv_title: "Посада",
     e_title: "Напиши посаду: від 2 до 80 знаків", e_co: "Напиши назву фірми", e_cat: "Обери категорію", e_city: "Вкажи місто",
     e_desc: "Задовго: до 600 знаків", e_lines: "До 8 пунктів, кожен до 120 знаків", e_photo_read: "Не вдалося відкрити фото, обери інше",
@@ -2010,7 +2113,7 @@
     const nl = v.new_likes ? ` <em>+${v.new_likes}</em>` : "", nq = v.open_questions ? ` <em>+${v.open_questions}</em>` : "";
     return `<div class="vi${v.is_active ? "" : " off"}" data-act="vEdit" data-id="${v.id}">${vacThumb(v)}
       <div class="t"><b>${esc(v.title)}</b><span>${esc(v.company)} · ${esc(v.city)} · ${v.adults_only ? "18+" : "з 16"} · ${trTag(v.langs)}${v.sex ? " · " + (v.sex === "f" ? "👩" : "👨") : ""}</span>
-      <div class="n">❤ ${v.likes}${nl} · 💬 ${v.questions}${nq} · ${v.is_active ? A.shown : A.hidden}${v.review === "pending" ? " · " + A.in_review : v.review === "rejected" && !v.is_active ? " · " + A.rejected_f : ""}</div></div>
+      <div class="n">❤ ${v.likes}${nl} · 💬 ${v.questions}${nq} · ${v.is_active ? A.shown : A.hidden}${v.review === "pending" ? " · " + A.in_review : v.review === "rejected" && !v.is_active ? " · " + A.rejected_f : ""}</div>${vMarks(v)}${dupBtn(v)}</div>
       <button class="sw${v.is_active ? " on" : ""}" role="switch" aria-checked="${v.is_active}" aria-label="${esc(A.show_aria)}" data-act="vTgl" data-id="${v.id}"></button></div>`;
   }
   function drawAdmVac() {
@@ -2021,7 +2124,7 @@
         <button class="stat" data-act="tab" data-tab="adm-resp"><b>${n.new_likes || 0}</b><span>${A.st_likes}</span></button>
         <button class="stat" data-act="tab" data-tab="adm-q"><b>${n.open_questions || 0}</b><span>${A.st_q}</span></button>
       </div>` +
-      (vs.length ? vs.map(vItem).join("")
+      vDraftCard() + (vs.length ? vs.map(vItem).join("")
         : `<div class="empty inl">${coinSvg("")}<h3>${A.vac_empty_h}</h3><p>${A.vac_empty_p}</p><button class="btn" data-act="vNew">${A.new_btn}</button></div>`));
   }
   const vacById = (id) => (S.vacs || []).find((x) => x.id === Number(id));
@@ -2043,25 +2146,127 @@
     const st = $("#stActive");
     if (st) st.textContent = String((S.vacs || []).filter((x) => x.is_active).length);
   };
-  ACT.vEdit = (el) => { const v = vacById(el.dataset.id); if (v) viewVacForm(v); };
-  ACT.vNew = () => viewVacForm(null);
+  ACT.vEdit = (el) => { const v = vacById(el.dataset.id); if (v) openVac(v); };
+  ACT.vNew = () => openVac(null);
+
+  // ── Чернетка вакансії: нова одна, правки в кожної вакансії свої ──
+  const vKey = (id) => (BIZ ? "bvac:" : "avac:") + (id || "new");
+  const vList = () => (BIZ ? S.bvacs : S.vacs) || [];
+  const vFind = (id) => vList().find((x) => x.id === Number(id));
+  const vNewPre = () => (BIZ && S.firm ? { company: S.firm.name } : null);
+  const vHead = (v) => drHash([v.title, v.company, v.city, v.category, v.address || "", v.description || ""]);
+  const vSig = (v) => drHash([v.title, v.company, v.category, v.city, v.address, v.salary, v.schedule, v.description, v.contract, v.polish, v.english, v.housing, v.adults_only, v.sex,
+    v.duties, v.offers, v.requirements, (v.gallery || []).length]);
+  function vKeep(files) {
+    const f = S.vform;
+    if (!f || !$("#vTitle")) return false;
+    const val = (id) => $(id).value, k = vKey(f.id);
+    const v = {
+      title: val("#vTitle"), company: val("#vCo"), address: val("#vAddr"), salary: val("#vPay"), schedule: val("#vSch"), description: val("#vDesc"),
+      category: f.category, city: f.other ? val("#vCityI") : f.city, contract: f.contract, polish: f.polish, english: f.english, housing: f.housing,
+      adults_only: f.adults, sex: f.sex === "all" ? null : f.sex,
+    };
+    for (const x of ["duties", "offers", "requirements"]) v[x] = val("#v_" + x).split("\n");
+    // порожню нову форму не зберігаємо
+    if (!f.id && !f.gal.length && ![v.title, v.address, v.salary, v.schedule, v.description, v.category, v.city, ...v.duties, ...v.offers, ...v.requirements].some((x) => String(x).trim())) { drDrop(k); return true; }
+    if (files) { f.g = true; f.gs = false; }
+    if (f.g && !f.gs) { f.gs = true; drSaveFiles(k, f.gal.map((g) => (g.data ? drPack(g.data) : { old: g.old }))); }
+    return drPut(k, { v, g: f.g ? 1 : 0, sig: f.sig || undefined });
+  }
+  async function openVac(v) {
+    const k = vKey(v && v.id), d = drGet(k);
+    if (!d || (v && d.sig !== vSig(v))) { if (d) drDrop(k); viewVacForm(v, v ? null : vNewPre()); return; } // вакансію змінили деінде
+    let gal = null, lost = false;
+    if (d.g) {
+      try { gal = await Promise.all((await drFiles(k)).map(async (f) => (f.bytes ? { data: await drUnpack(f) } : { old: f.old, url: v.gallery[f.old] }))); } catch { lost = true; }
+    }
+    viewVacForm(v, { ...(v || {}), ...d.v, ...(gal ? { gal } : {}) }, { draft: true });
+    S.vform.g = !!gal;
+    S.vform.gs = true;
+    if (lost) toast(A.dr_nophoto, true, 5000);
+  }
+  ACT.vReset = async () => {
+    const f = S.vform;
+    if (!f || S.busy || !(await confirmBox(f.id ? A.dr_undo_q : A.dr_reset_q))) return;
+    drDrop(vKey(f.id));
+    closingConfirm(false);
+    openVac(f.id ? vFind(f.id) : null);
+  };
+  // Незавершена нова вакансія. Якщо її вже надіслано (застосунок закрили посеред надсилання), чернетка зайва
+  function vDraftNew() {
+    const d = drGet(vKey());
+    if (d && d.sent && vList().some((v) => v.id > d.sent.m && vHead(v) === d.sent.h)) { drDrop(vKey()); return null; }
+    return d;
+  }
+  const drName = (d) => String(d.v.title || "").trim() || A.dr_noname;
+  function vDraftCard() {
+    const d = vDraftNew();
+    if (!d) return "";
+    return `<div class="vi drf" data-act="vGoOn">${vacThumb({ category: d.v.category })}<div class="t"><b>${esc(drName(d))}</b><span>${A.dr_sub}</span>
+      <div class="drbt"><button type="button" class="mini" data-act="vGoOn">${A.dr_go}</button><button type="button" class="mini ghost" data-act="vWipe">${A.dr_rm}</button></div></div></div>`;
+  }
+  const vRedraw = () => { if (BIZ) bizHome(); else drawAdmVac(); };
+  ACT.vGoOn = () => (BIZ ? ACT.bNew() : ACT.vNew());
+  ACT.vWipe = async () => {
+    const d = vDraftNew();
+    if (d && !(await confirmBox(A.dr_rm_q.replace("{t}", () => drName(d))))) return;
+    drDrop(vKey());
+    vRedraw();
+  };
+  const vMarks = (v) => { const d = drGet(vKey(v.id)); return d && d.sig === vSig(v) ? `<div class="n">${A.dr_chg}</div>` : ""; };
+
+  // ── 📋 Дублювати: нова вакансія, у якій уже все заповнено, разом з фото ──
+  const dupBtn = (v) => `<button type="button" class="mini ghost dupb" data-act="vDup" data-id="${v.id}">${A.dup}</button>`;
+  async function grabPhoto(url) {
+    const r = await fetch(url, { cache: "no-store" });
+    if (!r.ok) throw new Error("photo " + r.status);
+    const b = await r.blob();
+    return /^image\/(jpeg|png|webp)$/.test(b.type) ? readUrl(b) : shrink(b);
+  }
+  const grabAll = (v) => Promise.all((v.gallery && v.gallery.length ? v.gallery : v.photo ? [v.photo] : [])
+    .map((u) => (u ? Promise.race([grabPhoto(u), sleep(15000).then(() => null)]).catch(() => null) : null)));
+  ACT.vDup = async (el) => {
+    let v = vFind(el.dataset.id);
+    if (!v || S.busy || bFull()) return;
+    const d = vDraftNew();
+    if (d && !(await confirmBox(A.dup_q.replace("{t}", () => drName(d))))) return;
+    S.busy = true;
+    el.disabled = true;
+    toast(A.dup_wait, false, 20000);
+    let pics = await grabAll(v);
+    if (pics.includes(null)) { // посилання на фото живе годину: беремо свіже
+      try {
+        const nv = ((await api(BIZ ? "biz_me" : "adm_vacancies")).vacancies || []).find((x) => x.id === v.id);
+        if (nv) { v = nv; pics = await grabAll(v); }
+      } catch { /* без фото, решта скопіюється */ }
+    }
+    S.busy = false;
+    el.disabled = false;
+    if (S.vform || !el.isConnected) { $("#toast").classList.remove("show"); return; } // поки копіювалось, людина вже відкрила інше
+    drDrop(vKey());
+    const gal = pics.filter(Boolean).map((data) => ({ data }));
+    viewVacForm(null, { ...v, gal }, { dup: v.title });
+    S.vform.g = gal.length > 0;
+    if (gal.length < pics.length) toast(A.dup_nophoto, true, 5000); else toast(A.dup_ok);
+  };
 
   // ── Нова вакансія / редагування ──
-  function viewVacForm(v, pre) {
-    const e = v || pre || {};
+  function viewVacForm(v, pre, o = {}) {
+    const e = pre || v || {};
     const other = !!e.city && !CITIES.includes(e.city);
     S.vform = {
-      id: e.id || null, category: e.category || "",
-      gal: (e.gallery || (e.photo ? [e.photo] : [])).map((url, i) => ({ old: i, url })),
+      id: (v && v.id) || null, sig: v ? vSig(v) : "", g: false, gs: false, category: e.category || "",
+      gal: e.gal || (e.gallery || (e.photo ? [e.photo] : [])).map((url, i) => ({ old: i, url })),
       city: e.city || "", other, contract: e.contract || null, polish: reqOf(e.polish), english: reqOf(e.english),
-      housing: typeof e.housing === "boolean" ? e.housing : null, adults: v ? !!e.adults_only : true, sex: e.sex || "all", dirty: false,
+      housing: typeof e.housing === "boolean" ? e.housing : null, adults: v || "adults_only" in e ? !!e.adults_only : true, sex: e.sex || "all", dirty: false,
     };
     const f = S.vform;
     const one = (key, val, label) => `<button type="button" class="chip${f[key] === val ? " on" : ""}" data-act="vOne" data-k="${key}" data-v="${esc(String(val))}">${esc(label)}</button>`;
     const inp = (id, fid, label, max, val, ph, req) =>
       `<div class="fld" id="${fid}"><label class="l" for="${id}">${label}${req ? " *" : ""}</label><input id="${id}" maxlength="${max}" value="${esc(val)}" placeholder="${esc(ph)}"><div class="err"></div></div>`;
     screen(`<div class="scr"><div class="body"><div class="pad">
-      <div class="h2">${v ? A.f_edit : A.f_new}</div><p class="sub">${v ? A.f_edit_sub : A.f_new_sub}</p>
+      <div class="h2">${v ? A.f_edit : o.dup ? A.dup_h : A.f_new}</div><p class="sub">${v ? A.f_edit_sub : o.dup ? esc(A.dup_sub.replace("{t}", () => o.dup)) : A.f_new_sub}</p>
+      ${o.draft ? drBar(A.dr_back, v ? A.dr_undo : A.dr_reset, "vReset") : ""}
       <div class="fld" id="vPhoto"><button type="button" class="upload" id="vUp" data-act="vPick"></button><div class="uprow" id="vUpRow"></div><div class="err"></div></div>
       ${inp("vTitle", "vfTitle", A.f_title, 80, e.title, A.ph_title, true)}
       ${inp("vCo", "vfCo", A.f_co, 80, e.company, A.ph_co, true)}
@@ -2084,12 +2289,22 @@
     </div></div>
     <div class="foot two-btn"><button class="btn2" data-act="vPrev">${A.preview}</button><button class="btn" id="vSave" data-act="vSave">${v ? A.save : A.publish}</button></div></div>`, vfBack);
     upPaint();
+    if (o.draft) f.dirty = true;
   }
   async function vfBack() {
-    if (S.vform && S.vform.dirty && !(await confirmBox(A.leave_q))) return;
+    const f = S.vform;
+    if (f && f.dirty && f.id) { // правки готової вакансії: вийти = відмовитись від них
+      if (!(await confirmBox(A.leave_q))) return;
+      drDrop(vKey(f.id));
+    } else if (f && f.dirty && drGet(vKey())) toast(A.dr_kept); // нова: лишається чернеткою, без зайвих питань
     if (BIZ) bizHome(); else showMain("adm-vac");
   }
-  function vDirty() { const f = S.vform; if (f && !f.dirty) { f.dirty = true; closingConfirm(true); } }
+  function vDirty(files) {
+    const f = S.vform;
+    if (!f) return;
+    f.dirty = true;
+    closingConfirm(!vKeep(files)); // зберегти не вийшло (приватний режим): тоді Telegram перепитає перед закриттям
+  }
   function upPaint() {
     const f = S.vform, b = $("#vUp");
     if (!f || !b) return;
@@ -2114,14 +2329,14 @@
     i.multiple = true;
     i.click();
   };
-  ACT.vPhRm = (el) => { const f = S.vform; if (!f) return; f.gal.splice(Number(el.dataset.i), 1); upPaint(); vDirty(); };
+  ACT.vPhRm = (el) => { const f = S.vform; if (!f) return; f.gal.splice(Number(el.dataset.i), 1); upPaint(); vDirty(true); };
   ACT.vPhMain = (el) => {
     const f = S.vform;
     if (!f) return;
     const [g] = f.gal.splice(Number(el.dataset.i), 1);
     if (g) f.gal.unshift(g);
     upPaint();
-    vDirty();
+    vDirty(true);
   };
   ACT.vOne = (el) => {
     const f = S.vform;
@@ -2176,12 +2391,15 @@
     S.busy = true;
     btn.disabled = true;
     btn.textContent = A.saving;
+    const dk = vKey(f.id), kept = !f.id && drGet(dk);
+    if (kept) drPut(dk, { ...kept, sent: { h: vHead(d), m: Math.max(0, ...vList().map((x) => x.id)) } });
     try {
       const j = await api(BIZ ? "biz_vacancy_save" : "adm_vacancy_save", {
         ...d, id: f.id || undefined, address: d.address || null, salary: d.salary || null, schedule: d.schedule || null,
         description: d.description || null, gallery: f.gal.map((g) => (g.data ? { data: g.data } : { old: g.old })),
       });
       S.busy = false;
+      drDrop(dk); // надіслано: чернетка вже не потрібна
       if (BIZ) { // фірма: вакансія пішла на перевірку
         const list = S.bvacs || [], nv = j.vacancy, i = nv ? list.findIndex((x) => x.id === nv.id) : -1;
         if (nv) { if (i >= 0) list[i] = nv; else list.unshift(nv); }
@@ -2218,6 +2436,7 @@
     btn.disabled = true;
     try {
       await api("adm_vacancy_delete", { id: f.id });
+      drDrop(vKey(f.id));
       S.vacs = (S.vacs || []).filter((x) => x.id !== f.id);
       S.vform = null;
       closingConfirm(false);
@@ -2351,6 +2570,11 @@
       e_photo_read: "Не вдалося відкрити фото, оберіть інше", e_bad_sex: "Оберіть, кого шукаєте",
       f_sex: "Кого шукаєте", sex_warn: "⚠️ У Польщі обирати людей за статтю можна, лише якщо цього справді вимагає сама робота. Інакше людина може піти до суду.",
       publish: "📤 Надіслати на перевірку", save: "📤 Надіслати на перевірку", saving: "Надсилаю...", preview: "👁 Як побачать люди",
+      dr_back: "📝 Повернули все, що ви вже заповнили.", dr_reset: "🧹 Почати спочатку", dr_reset_q: "Стерти все, що ви заповнили?", dr_undo: "↩️ Скинути зміни",
+      dr_undo_q: "Скинути зміни й повернути вакансію, як була?", dr_nophoto: "Фото не збереглись, додайте їх ще раз", dr_sub: "Чернетка, ще не надіслана", dr_go: "✏️ Продовжити",
+      dr_rm: "🗑 Стерти", dr_rm_q: "Стерти чернетку \"{t}\"? Повернути не вийде.", dr_noname: "Без назви", dr_kept: "📝 Збережено в чернетку",
+      dr_chg: "✏️ Є зміни, які ви не надіслали", dup: "📋 Дублювати", dup_h: "Копія вакансії", dup_sub: "Усе скопійовано з \"{t}\". Змініть, що треба, і надішліть на перевірку.",
+      dup_q: "У вас є чернетка \"{t}\". Стерти її й зробити копію?", dup_wait: "📋 Копіюємо...", dup_ok: "📋 Скопійовано, можна змінювати", dup_nophoto: "Не всі фото скопіювались, додайте їх ще раз",
       leave_q: "Вийти без надсилання? Зміни пропадуть.", e_limit: "Більше вакансій додати не можна", e_no_firm: "Спершу зареєструйте фірму",
       e_bad_vacancy: "Вакансію не знайдено, відкрийте кабінет ще раз",
       e_gone: "Цю анкету вже веде GroszykWork", e_off: "Людина зараз недоступна",
@@ -2375,6 +2599,11 @@
       pl_none: "Niewymagany", pl_from: "od {l}", f_english: "🇬🇧 Język angielski (opcjonalnie)", h_yes: "🏠 Jest", h_no: "Brak", opt_hint: "Naciśnij jeszcze raz, aby odznaczyć",
       pl_hint: "Osobom z niższym poziomem pokażemy ofertę, ale w profilu będzie znak ⚠️, żeby nie zgadywać",
       preview: "👁 Jak zobaczą ludzie", publish: "📤 Wyślij do weryfikacji", save: "📤 Wyślij do weryfikacji", saving: "Wysyłam...",
+      dr_back: "📝 Przywróciliśmy wszystko, co było wypełnione.", dr_reset: "🧹 Zacznij od nowa", dr_reset_q: "Usunąć wszystko, co było wypełnione?", dr_undo: "↩️ Cofnij zmiany",
+      dr_undo_q: "Cofnąć zmiany i przywrócić poprzednią ofertę?", dr_nophoto: "Zdjęcia się nie zapisały, dodaj je jeszcze raz", dr_sub: "Szkic, jeszcze niewysłany", dr_go: "✏️ Dokończ",
+      dr_rm: "🗑 Usuń", dr_rm_q: "Usunąć szkic \"{t}\"? Nie da się go przywrócić.", dr_noname: "Bez nazwy", dr_kept: "📝 Zapisano jako szkic",
+      dr_chg: "✏️ Są zmiany, których nie wysłano", dup: "📋 Duplikuj", dup_h: "Kopia oferty", dup_sub: "Wszystko skopiowano z \"{t}\". Zmień, co trzeba, i wyślij do weryfikacji.",
+      dup_q: "Masz szkic \"{t}\". Usunąć go i zrobić kopię?", dup_wait: "📋 Kopiujemy...", dup_ok: "📋 Skopiowano, można zmieniać", dup_nophoto: "Nie wszystkie zdjęcia się skopiowały, dodaj je jeszcze raz",
       leave_q: "Wyjść bez wysyłania? Zmiany przepadną.",
       pv_h: "Tak ludzie widzą kartę", pv_more: "A tak: po \"Szczegóły\"", pv_close: "Zamknij podgląd", pv_title: "Stanowisko",
       e_title: "Wpisz stanowisko: od 2 do 80 znaków", e_co: "Wpisz nazwę firmy", e_cat: "Wybierz kategorię", e_city: "Podaj miasto",
@@ -2395,7 +2624,10 @@
       S.bvacs = j.vacancies || [];
       setLang(j.lang === "pl" ? "pl" : "uk");
       bizTexts();
-      if (S.firm) bizHome(); else viewBizReg(false);
+      const d = S.firm ? null : drGet("reg");
+      if (d) { S.blang = d.l === "pl" ? "pl" : "uk"; setLang(S.blang); bizTexts(); }
+      if (S.firm) bizHome(); else viewBizReg(false, d && d.v);
+      if (d) toast(A.dr_back);
       if (introOn) { await introPlayed; introHide(); }
     } catch (e) {
       introHide();
@@ -2414,7 +2646,7 @@
     const sw = v.approved ? `<button class="sw${v.is_active ? " on" : ""}" role="switch" aria-checked="${v.is_active}" aria-label="${esc(B.show_aria)}" data-act="bTgl" data-id="${v.id}"></button>` : "";
     const nums = B.nums.replace("{v}", v.views || 0).replace("{l}", v.likes || 0).replace("{t}", v.taken || 0);
     return `<div class="vi${!v.approved || v.is_active ? "" : " off"}" data-act="bEdit" data-id="${v.id}">${vacThumb(v)}
-      <div class="t"><b>${esc(v.title)}</b><span>${esc(bState(v))}</span><div class="n">${v.approved ? nums : esc(v.city)}</div>${note}</div>${sw}</div>`;
+      <div class="t"><b>${esc(v.title)}</b><span>${esc(bState(v))}</span><div class="n">${v.approved ? nums : esc(v.city)}</div>${note}${vMarks(v)}${dupBtn(v)}</div>${sw}</div>`;
   }
   function bizHome() {
     if (S.vform) { S.vform = null; closingConfirm(false); }
@@ -2429,7 +2661,7 @@
       <p class="sub">${B.home_sub}</p>
       <div class="stats"><div class="stat"><b>${live}</b><span>${plForm(live, B.s_live)}</span></div>
         <div class="stat"><b>${views}</b><span>${plForm(views, B.s_views)}</span></div>${likeTile}</div>` +
-      (vs.length ? vs.map(bItem).join("")
+      vDraftCard() + (vs.length ? vs.map(bItem).join("")
         : `<div class="empty inl">${coinSvg("")}<h3>${B.empty_h}</h3><p>${B.empty_p}</p><button class="btn" data-act="bNew">${B.new}</button></div>`) +
       `<button class="btn2 bset" data-act="bProfile">${B.settings}</button></div></div></div>`);
   }
@@ -2634,13 +2866,14 @@
   ACT.bWorkGo = (el) => { closeSheet(); bAct("work", { day: el.dataset.d }); };
   ACT.bNo = () => noSheet(B.ask_no, ["noans", "noint", "after", "self"]);
   ACT.bNoGo = (el) => { closeSheet(); bAct("no", { reason: el.dataset.r }); };
-  ACT.bNew = () => {
-    const f = S.firm;
-    if (!f) return;
-    if ((S.bvacs || []).filter(bLive).length >= f.limit) { toast(B.limit.replace("{n}", f.limit), true, 5000); return; }
-    viewVacForm(null, { company: f.name });
-  };
-  ACT.bEdit = (el) => { const v = bVac(el.dataset.id); if (v) viewVacForm(v); };
+  // Фірма вже має максимум вакансій: кажемо одразу, а не після заповненої форми
+  function bFull() {
+    if (!BIZ || !S.firm || (S.bvacs || []).filter(bLive).length < S.firm.limit) return false;
+    toast(B.limit.replace("{n}", S.firm.limit), true, 5000);
+    return true;
+  }
+  ACT.bNew = () => { if (S.firm && !bFull()) openVac(null); };
+  ACT.bEdit = (el) => { const v = bVac(el.dataset.id); if (v) openVac(v); };
   ACT.bTgl = async (el) => {
     const v = bVac(el.dataset.id);
     if (!v || el.dataset.busy) return;
@@ -2682,6 +2915,11 @@
   const BKEY = { f_bName: "firm", f_bContact: "contact", f_bPhone: "phone" };
   const bMiss = (errs) => errs.map(([id]) => BKEY[id]);
   const bVals = () => ({ name: one1($("#bName").value), contact: one1($("#bContact").value), phone: one1($("#bPhone").value) });
+  function rKeep() {
+    if (!BIZ || S.firm || !$("#bName")) return;
+    const v = { name: $("#bName").value, contact: $("#bContact").value, phone: $("#bPhone").value };
+    if (v.name || v.contact || v.phone) drPut("reg", { v, l: S.blang }); else if (drGet("reg")) drDrop("reg");
+  }
   ACT.bLang = (el) => { // мова кабінету змінюється одразу, введене зберігається
     S.blang = el.dataset.v;
     const keep = bVals(), edit = !!$("[data-act=bReg]").dataset.edit;
@@ -2699,6 +2937,7 @@
     try {
       const j = await api("biz_profile", { ...d, lang: S.blang || L });
       S.firm = j.firm;
+      drDrop("reg");
       S.busy = false;
       haptic("like");
       if (edit) toast(B.t_saved);

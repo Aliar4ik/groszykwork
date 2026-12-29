@@ -233,7 +233,7 @@ input:focus,textarea:focus{border-color:var(--on)}
 .stat b{display:block;font:700 22px/1.1 Unbounded,"Segoe UI",sans-serif}
 .stat span{font-size:13px;color:var(--mute)}
 .vi{display:flex;gap:12px;align-items:center;background:var(--surf);border:1px solid var(--line);border-radius:16px;padding:10px;margin-bottom:8px;cursor:pointer;transition:opacity .2s}
-.vi.off{opacity:.55}
+.vi.off .thumb,.vi.off .t>b,.vi.off .t>span,.vi.off .t>.n{opacity:.55}
 .thumb{width:52px;height:52px;border-radius:12px;flex:none;display:grid;place-items:center;font-size:24px;position:relative;overflow:hidden}
 .thumb img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
 .thumb img.broken{display:none}
@@ -586,3 +586,10 @@ svg.in-l{display:block}
 .lvq{text-align:left}
 .lvq h3{margin-bottom:4px}
 .fld.bad .lvl:not(.miss) .lvo{border-color:var(--line)}
+/* Чернетки й "📋 Дублювати" (2026-12-29) */
+.drb{display:flex;align-items:center;gap:10px;justify-content:space-between;border:1px solid #E8A600;border-radius:14px;padding:10px 12px;margin:0 0 14px;font-size:14px;line-height:1.35;color:var(--ink)}
+.drb .mini{flex:none;padding:8px 10px;font-size:13px}
+.vi.drf{border:1px dashed #E8A600}
+.drbt{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
+.drbt .mini,.dupb{padding:8px 11px;font-size:13px}
+.dupb{margin-top:8px}
