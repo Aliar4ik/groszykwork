@@ -121,7 +121,7 @@
       prio_h: "Ти в пріоритеті", prio_p: "Твої відгуки зараз переглядають раніше за інших", prio_left: "залишилось", prio_dh: "{d} дн {h} год", prio_hm: "{h} год {m} хв",
       hid_h: "Анкета на перевірці", hid_ok: "Перевіряємо. Усі твої ❤️ збережено, робити нічого не треба.", hid_st: "На перевірці",
       fix_h: "Онови, будь ласка, анкету", fix_b: "✏️ Виправити", fix_ok: "Дякуємо! Передали на перевірку 🙌", liked_hid: "❤️ Збережено! Надішлемо, щойно перевіримо анкету",
-      fx_photo: "Зміни фото на таке, де добре видно обличчя.", fx_about: "Допиши кілька слів \"Про себе\": досвід, коли можеш працювати.", fx_phone: "Додай номер телефону, щоб ми могли швидко тобі подзвонити.",
+      fx_photo: "Поміняй, будь ласка, фото: воно не відповідає вимогам.", fx_about: "Допиши кілька слів \"Про себе\": досвід, коли можеш працювати.", fx_phone: "Додай номер телефону, щоб ми могли швидко тобі подзвонити.",
       fx_name: "Перевір ім'я та вік: вони мають бути справжніми.", fx_any: "Перевір, чи все правильно: фото, ім'я, вік, \"Про себе\".",
       ban_h: "Доступ закрито", ban_t: "До {d} вакансії недоступні.", ban_f: "Вакансії більше недоступні.", ban_r: "Причина: {r}", ban_x: "Закрити",
       bn_spam: "спам", bn_rude: "грубе спілкування", bn_fake: "несправжня анкета",
@@ -205,7 +205,7 @@
       prio_h: "Masz priorytet", prio_p: "Twoje zgłoszenia oglądamy teraz wcześniej niż inne", prio_left: "zostało", prio_dh: "{d} dni {h} godz.", prio_hm: "{h} godz. {m} min",
       hid_h: "Profil jest sprawdzany", hid_ok: "Sprawdzamy. Wszystkie Twoje ❤️ są zapisane, nic nie musisz robić.", hid_st: "Sprawdzamy profil",
       fix_h: "Zaktualizuj, proszę, profil", fix_b: "✏️ Popraw", fix_ok: "Dziękujemy! Przekazane do sprawdzenia 🙌", liked_hid: "❤️ Zapisane! Wyślemy, gdy tylko sprawdzimy profil",
-      fx_photo: "Zmień zdjęcie na takie, na którym dobrze widać twarz.", fx_about: "Napisz kilka słów w polu \"O sobie\": doświadczenie, kiedy możesz pracować.", fx_phone: "Dodaj numer telefonu, żebyśmy mogli szybko zadzwonić.",
+      fx_photo: "Zmień, proszę, zdjęcie: nie spełnia wymagań.", fx_about: "Napisz kilka słów w polu \"O sobie\": doświadczenie, kiedy możesz pracować.", fx_phone: "Dodaj numer telefonu, żebyśmy mogli szybko zadzwonić.",
       fx_name: "Sprawdź imię i wiek: muszą być prawdziwe.", fx_any: "Sprawdź, czy wszystko się zgadza: zdjęcie, imię, wiek, \"O sobie\".",
       ban_h: "Dostęp zablokowany", ban_t: "Do {d} oferty są niedostępne.", ban_f: "Oferty nie są już dostępne.", ban_r: "Powód: {r}", ban_x: "Zamknij",
       bn_spam: "spam", bn_rude: "obraźliwe wiadomości", bn_fake: "nieprawdziwy profil",
@@ -289,7 +289,7 @@
       prio_h: "You have priority", prio_p: "Your applications are now seen before others", prio_left: "left", prio_dh: "{d}d {h}h", prio_hm: "{h}h {m}m",
       hid_h: "Profile under review", hid_ok: "We're checking it. All your ❤️ are saved, nothing for you to do.", hid_st: "Under review",
       fix_h: "Please update your profile", fix_b: "✏️ Fix it", fix_ok: "Thanks! Sent for review 🙌", liked_hid: "❤️ Saved! We'll send it once your profile is checked",
-      fx_photo: "Change your photo to one where your face is clearly visible.", fx_about: "Add a few words in \"About me\": experience, when you can work.", fx_phone: "Add your phone number so we can call you quickly.",
+      fx_photo: "Please change your photo: it doesn't meet the requirements.", fx_about: "Add a few words in \"About me\": experience, when you can work.", fx_phone: "Add your phone number so we can call you quickly.",
       fx_name: "Check your name and age: they must be real.", fx_any: "Check that everything is right: photo, name, age, \"About me\".",
       ban_h: "Access closed", ban_t: "Jobs are unavailable until {d}.", ban_f: "Jobs are no longer available.", ban_r: "Reason: {r}", ban_x: "Close",
       bn_spam: "spam", bn_rude: "abusive messages", bn_fake: "fake profile",
@@ -373,7 +373,7 @@
       prio_h: "Ты в приоритете", prio_p: "Твои отклики сейчас смотрят раньше других", prio_left: "осталось", prio_dh: "{d} дн {h} ч", prio_hm: "{h} ч {m} мин",
       hid_h: "Анкета на проверке", hid_ok: "Проверяем. Все твои ❤️ сохранены, делать ничего не нужно.", hid_st: "На проверке",
       fix_h: "Обнови, пожалуйста, анкету", fix_b: "✏️ Исправить", fix_ok: "Спасибо! Передали на проверку 🙌", liked_hid: "❤️ Сохранено! Отправим, как только проверим анкету",
-      fx_photo: "Смени фото на такое, где хорошо видно лицо.", fx_about: "Допиши пару слов \"О себе\": опыт, когда можешь работать.", fx_phone: "Добавь номер телефона, чтобы мы могли быстро тебе позвонить.",
+      fx_photo: "Поменяй, пожалуйста, фото: оно не соответствует требованиям.", fx_about: "Допиши пару слов \"О себе\": опыт, когда можешь работать.", fx_phone: "Добавь номер телефона, чтобы мы могли быстро тебе позвонить.",
       fx_name: "Проверь имя и возраст: они должны быть настоящими.", fx_any: "Проверь, всё ли правильно: фото, имя, возраст, \"О себе\".",
       ban_h: "Доступ закрыт", ban_t: "До {d} вакансии недоступны.", ban_f: "Вакансии больше недоступны.", ban_r: "Причина: {r}", ban_x: "Закрыть",
       bn_spam: "спам", bn_rude: "грубое общение", bn_fake: "ненастоящая анкета",
@@ -384,14 +384,14 @@
   let L = "uk";
   const S = {
     cand: null, isAdmin: false, admin: null, tgName: "", tab: null, card: null, status: "loading", err: null, busy: false, jobsStale: true, form: null, consent: false, askFor: null,
-    vform: null, vacs: null, resps: null, respF: "new", qs: null, qF: "open", // адмінка
+    vform: null, vacs: null, resps: null, respF: "new", qs: null, qF: "open", ph: null, phF: "new", phSel: null, // адмінка
   };
   // Яку сторінку відкрити одразу: ?p=… з кнопки в повідомленні бота (напр., «📋 Відгуки в застосунку»)
   const START_PAGE = (() => { try { return new URLSearchParams(location.search).get("p") || (tg && tg.initDataUnsafe && tg.initDataUnsafe.start_param) || ""; } catch { return ""; } })();
   // Кабінет фірми: застосунок відкрито з @GroszykBizBot (його кнопки ведуть на ?m=biz)
   const BIZ = (() => { try { return new URLSearchParams(location.search).get("m") === "biz"; } catch { return false; } })();
   const FL = () => (BIZ && L === "pl" ? "pl" : "uk"); // мова форми вакансії: адмін — українська, фірма — своя
-  const PAGE_TAB = { invite: "profile", edit: "profile", "adm-vacancies": "adm-vac", "adm-responses": "adm-resp", "adm-questions": "adm-q", profile: "profile", my: "my", "nn-off": "profile" };
+  const PAGE_TAB = { invite: "profile", edit: "profile", "adm-vacancies": "adm-vac", "adm-responses": "adm-resp", "adm-questions": "adm-q", "adm-photos": "adm-ph", profile: "profile", my: "my", "nn-off": "profile" };
   let startUsed = false;
 
   // ───────────────────────── Дрібниці ─────────────────────────
@@ -588,12 +588,13 @@
   function onBack() { const fn = backs[backs.length - 1]; if (fn) fn(); }
 
   // Екран, шар (деталі вакансії) і шторка знизу
-  let layerEl = null, zoomEl = null, layerAt = 0;
+  let layerEl = null, zoomEl = null, layerAt = 0, layerOff = null; // layerOff: що зробити, коли шар закрили
   function screen(html, back) {
     stopPull();
     backs.length = 0;
     if (zoomEl) { zoomEl.remove(); zoomEl = null; }
     if (layerEl) { layerEl.remove(); layerEl = null; }
+    layerOff = null;
     $("#sheet").classList.remove("open");
     $("#scrim").classList.remove("open");
     app.innerHTML = html;
@@ -613,6 +614,9 @@
     if (zoomEl) closeZoom();
     if (layerEl) { layerEl.remove(); layerEl = null; }
     popBack(closeLayer);
+    const off = layerOff;
+    layerOff = null;
+    if (off) off();
   }
   function openSheet(html) {
     popBack(closeSheet);
@@ -1131,7 +1135,7 @@
   function tabsList() {
     const a = [];
     const n = S.admin || {};
-    if (S.isAdmin) a.push(["adm-vac", "ilist", A.tab_vac, 0], ["adm-resp", "iheart", A.tab_resp, n.new_likes], ["adm-q", "ichat", A.tab_q, n.open_questions]);
+    if (S.isAdmin) a.push(["adm-vac", "ilist", A.tab_vac, 0], ["adm-resp", "iheart", A.tab_resp, n.new_likes], ["adm-q", "ichat", A.tab_q, n.open_questions], ["adm-ph", "iphoto", A.tab_ph, n.new_photos]);
     if (S.cand && S.cand.registered) {
       a.push(["jobs", "icards", S.isAdmin ? A.tab_swipe : t("tab_jobs"), 0]);
       if (!S.isAdmin) a.push(["my", "iheart", t("tab_my"), 0]); // в адміна вже 5 вкладок — «Мої відгуки» у профілі
@@ -1160,6 +1164,7 @@
     if (S.tab === id) { if (id.startsWith("adm-")) renderPane(); return; } // повторне натискання в адмінці — оновити
     stopPull();
     S.tab = id;
+    S.phF = "new"; // меню "Фото" щоразу відкриваємо з нових
     renderTabs();
     renderPane();
   };
@@ -1170,6 +1175,7 @@
     else if (S.tab === "adm-vac") renderAdmVac();
     else if (S.tab === "adm-resp") renderAdmResp();
     else if (S.tab === "adm-q") renderAdmQ();
+    else if (S.tab === "adm-ph") renderAdmPh();
   }
 
   // ───────────────────────── Потягнути вниз → оновити ─────────────────────────
@@ -1460,7 +1466,7 @@
   ACT.nnLater = () => closeSheet();
 
   // Перетягування картки пальцем; просто натиснути — деталі
-  function bindDrag(card) {
+  function bindDrag(card, onSwipe = swipe, onTap = openDetail) {
     let x0 = null, y0 = 0, dx = 0, moved = false;
     const yes = card.querySelector(".st.yes"), no = card.querySelector(".st.no");
     card.addEventListener("pointerdown", (e) => {
@@ -1487,12 +1493,12 @@
       if (x0 === null) return;
       x0 = null;
       card.classList.remove("drag");
-      if (e.type === "pointerup" && Math.abs(dx) > Math.min(100, card.offsetWidth * 0.28)) { swipe(dx > 0, card); return; }
+      if (e.type === "pointerup" && Math.abs(dx) > Math.min(100, card.offsetWidth * 0.28)) { onSwipe(dx > 0, card); return; }
       card.style.transition = "transform .25s";
       card.style.transform = "";
       yes.style.opacity = 0;
       no.style.opacity = 0;
-      if (e.type === "pointerup" && !moved) openDetail();
+      if (e.type === "pointerup" && !moved && onTap) onTap();
     };
     card.addEventListener("pointerup", end);
     card.addEventListener("pointercancel", end);
@@ -1983,7 +1989,18 @@
 
   // ───────────────────────── Адмінка (лише адміністратор; лише українською) ─────────────────────────
   const A = {
-    tab_vac: "Вакансії", tab_resp: "Відгуки", tab_q: "Питання", tab_swipe: "Гортати",
+    tab_vac: "Вакансії", tab_resp: "Відгуки", tab_q: "Питання", tab_ph: "Фото", tab_swipe: "Гортати",
+    pf_h: "Фото людей", pf_new: "Нові", pf_wait: "Чекаємо", pf_all: "Усі", pf_pick: "Вибрати", pf_cancel: "Скасувати", pf_more: "Показати ще", pf_x: "Закрити",
+    pf_sw: "▶️ Гортати по одному", pf_allok: "✅ Усі тут нормальні", pf_allok_q: "Позначити всі фото на екрані ({n}) як нормальні?", pf_allok_h: "\n\nСхованих серед них: {n}, їх знову буде видно фірмам.",
+    pf_none: "👌 Нових фото немає, показую всі", pf_empty: "Фото ще немає", pf_empty_p: "Коли люди заповнять анкети, їхні фото з'являться тут",
+    pf_ask: "📸 Попросити інше фото", pf_ok: "✅ Нормальне", pf_keep: "✅ Залишити це фото", pf_mark: "Познач фото, які треба поміняти",
+    pf_ask_q: "Попросити поміняти фото: {n}?\n\nАнкету сховаємо від фірм, поки людина не поміняє фото. ❤️ збережуться.",
+    pf_waiting: "⏳ Попросив інше фото {a}", pf_reminded: ", нагадав ще раз", pf_hid: "🙈 Анкету сховано від фірм", pf_swapped: "🔁 Поміняли фото після твого прохання",
+    pf_blocked: "🔕 Людина заблокувала бота", pf_already: "Уже попросив, чекаю", pf_t_ask: "📸 Попросив. Анкету сховано, поки не поміняє", pf_t_busy: "📸 Попросив. Анкету не ховаю: фірма вже на зв'язку з людиною",
+    pf_t_lost: "Анкету сховано, але повідомлення не дійшло", pf_t_many: "📸 Попросив: {n}", pf_t_many_lost: ". Не дійшло: {n}", pf_t_many_busy: ". Не сховано, бо фірма вже на зв'язку: {n}",
+    pf_t_ok: "✅ Фото нормальне", pf_t_shown: "✅ Анкету знову видно фірмам", pf_t_oks: "✅ Готово: {n}", pf_t_new: "Людина вже поставила інше фото, показую його", pf_t_gone: "Цієї анкети вже немає", pf_t_err: "Не вийшло, спробуй ще раз",
+    pf_no: "ІНШЕ", pf_yes: "НОРМ", pf_sw_no: "📸 Інше фото", pf_sw_ok: "✅ Нормальне", pf_back: "Повернути попереднє", pf_n: "{i} з {n}",
+    pf_marked: "Позначив: {n}. Натисни кнопку внизу, щоб попросити", pf_done: "Усе переглянуто 👌",
     vac_h: "Мої вакансії", new: "+ Нова", new_btn: "➕ Додати вакансію", st_active: "активні", st_likes: "нових ❤", st_q: "питання",
     shown: "показується", hidden: "сховано", show_aria: "Показувати людям",
     vac_empty_h: "Ще немає вакансій", vac_empty_p: "Додай першу: люди одразу побачать її, коли гортатимуть",
@@ -2063,7 +2080,7 @@
   }
   function setCounts(c) {
     if (!c) return;
-    S.admin = { ...(S.admin || {}), new_likes: c.new_likes, open_questions: c.open_questions };
+    S.admin = { ...(S.admin || {}), new_likes: c.new_likes, open_questions: c.open_questions, new_photos: c.new_photos };
     renderTabs();
   }
   function autoGrow(ta) { ta.style.height = "auto"; ta.style.height = Math.min(ta.scrollHeight + 2, 180) + "px"; }
@@ -3073,6 +3090,206 @@
       <p class="sub">📍 ${esc(r.city)} · ${esc((r.categories || []).map((c) => CAT_LABEL.uk[c] || c).join(", "))}</p></div></div>
       <div class="dacts"><button class="btn2" data-act="layerClose">${A.close}</button></div>`);
   };
+
+  // ── 📸 Фото людей ──
+  // "Нові": ще не дивився; "Чекаємо": попросив інше; "Усі". Повідомлення людині, журнал і ховання анкети робить бот
+  const phById = (id) => ((S.ph || {}).items || []).find((x) => x.id === Number(id));
+  let phNote = "", phBusy = false;
+  async function renderAdmPh() {
+    S.phSel = null;
+    const j = await admLoad("adm-ph", A.pf_h, "adm_photos", { filter: S.phF }, "admReload");
+    if (!j) return;
+    setCounts(j.counts);
+    // Нових (чи тих, кого чекаємо) немає: одразу показуємо всі, щоб не дивитись на порожній екран
+    if (!j.photos.length && S.phF !== "all" && j.tabs.all) { phNote = S.phF === "new" ? A.pf_none : ""; S.phF = "all"; renderAdmPh(); return; }
+    S.ph = { items: j.photos, more: j.more, tabs: j.tabs };
+    drawPh();
+  }
+  function drawPh() {
+    const p = S.ph, sel = S.phSel, old = $("#pane .body"), y = old ? old.scrollTop : 0, fresh = S.phF === "new";
+    const chips = ["new", "wait", "all"].filter((k) => p.tabs[k] || k === S.phF);
+    const free = p.items.filter((x) => x.state !== "wait").length;
+    const cell = (x) => `<button class="phc${sel && sel.has(x.id) ? " on" : ""}${sel && x.state === "wait" ? " dim" : ""}" data-act="phTap" data-id="${x.id}" aria-label="${esc(x.name)}, ${esc(x.age)}"${sel ? ` aria-pressed="${sel.has(x.id)}"` : ""}><i aria-hidden="true">👤</i>` +
+      (x.photo ? `<img src="${esc(x.photo)}" alt="" loading="lazy">` : "") + (x.state === "wait" ? "<em>⏳</em>" : x.state === "new" && x.asked_at ? "<em>🔁</em>" : "") + `<span>${esc(x.name)}, ${esc(x.age)}</span></button>`;
+    admPane(`<div class="ahead"><div class="h2">${A.pf_h}</div>${!sel && free > 1 ? `<button class="pill" data-act="phPick">${A.pf_pick}</button>` : ""}</div>` +
+      (phNote && !fresh ? `<p class="sub">${phNote}</p>` : "") +
+      (chips.length > 1 ? `<div class="chips fl">${chips.map((k) => `<button class="chip${S.phF === k ? " on" : ""}" data-act="phF" data-f="${k}">${A["pf_" + k]} (${p.tabs[k]})</button>`).join("")}</div>` : "") +
+      (fresh && !sel && p.items.length > 1 ? `<div class="phtop"><button class="btn2" data-act="phSwipe">${A.pf_sw}</button><button class="btn2" data-act="phAllOk">${A.pf_allok}</button></div>` : "") +
+      (p.items.length ? `<div class="phg">${p.items.map(cell).join("")}</div>` : `<div class="empty inl">${coinSvg("")}<h3>${A.pf_empty}</h3><p>${A.pf_empty_p}</p></div>`) +
+      (p.more ? `<button class="btn2 mt8" data-act="phMore">${A.pf_more}</button>` : ""));
+    if (sel) $("#pane").insertAdjacentHTML("beforeend", `<div class="dacts phbar"><button class="btn2" data-act="phCancel">${A.pf_cancel}</button><button class="btn" data-act="phAskSel"${sel.size ? "" : " disabled"}>${sel.size ? `${A.pf_ask} (${sel.size})` : A.pf_mark}</button></div>`);
+    const b = $("#pane .body");
+    if (b) b.scrollTop = y;
+  }
+  ACT.phF = (el) => { if (S.phF === el.dataset.f) return; S.phF = el.dataset.f; phNote = ""; renderAdmPh(); };
+  ACT.phPick = () => { S.phSel = new Set(); drawPh(); };
+  ACT.phCancel = () => { S.phSel = null; drawPh(); };
+  // Наступні 30; false: уже перемкнули на інше
+  async function phLoad() {
+    const p = S.ph, f = S.phF, j = await api("adm_photos", { filter: f, before: p.items.length ? p.items[p.items.length - 1].at : p.last });
+    if (S.ph !== p || S.phF !== f) return false;
+    p.items.push(...j.photos.filter((x) => !phById(x.id)));
+    p.more = j.more;
+    return true;
+  }
+  ACT.phMore = async (el) => {
+    el.disabled = true;
+    try { if (await phLoad()) drawPh(); } catch (e) { el.disabled = false; aErrToast(e); }
+  };
+  ACT.phTap = (el) => {
+    const x = phById(el.dataset.id);
+    if (!x) return;
+    if (!S.phSel) { phView(x); return; }
+    if (x.state === "wait") { toast(A.pf_already); return; }
+    if (!S.phSel.delete(x.id)) S.phSel.add(x.id);
+    haptic("tap");
+    drawPh();
+  };
+  function phView(x) {
+    const st = (x.state === "wait" ? A.pf_waiting.replace("{a}", ago(x.asked_at)) + (x.reminded ? A.pf_reminded : "") : x.state === "new" && x.asked_at ? A.pf_swapped : "");
+    const lines = [st, x.hidden ? A.pf_hid : "", x.blocked ? A.pf_blocked : ""].filter(Boolean).map((l) => `<span>${l}</span>`).join("");
+    openLayer(`<div class="phv"><i aria-hidden="true">👤</i>${x.photo ? `<img src="${esc(x.photo)}" alt="">` : ""}<button class="phx" data-act="layerClose" aria-label="${A.pf_x}">✕</button></div>
+      <div class="phi"><b>${esc(x.name)}, ${esc(x.age)}</b><span>📍 ${esc(x.city)}${x.username ? " · @" + esc(x.username) : ""} · ${esc(ago(new Date(x.at).toISOString()))}</span>${lines}</div>
+      <div class="dacts phbar">` + (x.state === "wait" ? `<button class="btn" data-act="phOne" data-a="ok" data-id="${x.id}">${A.pf_keep}</button>`
+        : `<button class="btn2" data-act="phOne" data-a="ask" data-id="${x.id}">${A.pf_ask}</button>` + (x.state === "new" ? `<button class="btn" data-act="phOne" data-a="ok" data-id="${x.id}">${A.pf_ok}</button>` : "")) + "</div>");
+  }
+  // Надіслати рішення; повертає, що вийшло з кожним. Список на екрані одразу оновлюється
+  async function phSend(act, list) {
+    const res = [];
+    for (let i = 0; i < list.length; i += 50) {
+      const j = await api("adm_photo_act", { act, items: list.slice(i, i + 50).map((x) => ({ id: x.id, at: x.at })) });
+      res.push(...j.res);
+      const p = S.ph;
+      if (!p) continue;
+      if (p.items.length) p.last = p.items[p.items.length - 1].at;
+      for (const r of j.res) {
+        const x = phById(r.id);
+        if (!x || r.r === "err") continue;
+        if (r.r === "ok") Object.assign(x, { state: "ok", hidden: r.shown ? false : x.hidden });
+        else if (r.r === "ask" || r.r === "wait") Object.assign(x, { state: "wait", hidden: !!r.hid, asked_at: r.r === "ask" ? new Date().toISOString() : x.asked_at, reminded: false });
+        else x.state = "";
+      }
+      p.items = p.items.filter((x) => x.state && (S.phF === "all" || x.state === S.phF));
+      p.tabs = j.tabs;
+      setCounts(j.counts);
+    }
+    return res;
+  }
+  // Після рішення: перемалювати; усе розібрали або фото вже інше, беремо свіжий список
+  function phAfter(res) {
+    if (S.tab !== "adm-ph" || !S.ph) return;
+    if (!S.ph.items.length || res.some((r) => r.r === "new")) renderAdmPh();
+    else drawPh();
+  }
+  function phToast(act, res) {
+    const n = (f) => res.filter(f).length, one = res.length === 1 ? res[0] : null;
+    if (one && one.r === "new") return toast(A.pf_t_new);
+    if (one && one.r === "gone") return toast(A.pf_t_gone, true);
+    if (res.every((r) => r.r === "err")) return toast(A.pf_t_err, true);
+    if (act === "ok") return toast(one ? (one.shown ? A.pf_t_shown : A.pf_t_ok) : A.pf_t_oks.replace("{n}", n((r) => r.r === "ok")));
+    if (one) return toast(one.r === "wait" ? A.pf_already : one.told === false ? A.pf_t_lost : one.hid ? A.pf_t_ask : A.pf_t_busy, one.told === false, 3200);
+    const lost = n((r) => r.r === "ask" && !r.told), busy = n((r) => r.r === "ask" && !r.hid);
+    toast(A.pf_t_many.replace("{n}", n((r) => r.r === "ask")) + (lost ? A.pf_t_many_lost.replace("{n}", lost) : "") + (busy ? A.pf_t_many_busy.replace("{n}", busy) : ""), false, lost || busy ? 5000 : 0);
+  }
+  async function phDo(act, list) {
+    if (phBusy || !list.length) return;
+    phBusy = true;
+    try {
+      const res = await phSend(act, list);
+      if (act === "ask") S.phSel = null;
+      closeLayer();
+      phAfter(res);
+      phToast(act, res);
+      haptic(act === "ok" ? "like" : "tap");
+    } catch (e) {
+      aErrToast(e);
+    }
+    phBusy = false;
+  }
+  const phSure = (l) => confirmBox(A.pf_ask_q.replace("{n}", () => (l.length === 1 ? `${l[0].name}, ${l[0].age}` : l.length)));
+  ACT.phOne = async (el) => {
+    const x = phById(el.dataset.id), act = el.dataset.a;
+    if (!x || (act === "ask" && !(await phSure([x])))) return;
+    await phDo(act, [x]);
+  };
+  ACT.phAskSel = async () => {
+    const list = S.ph.items.filter((x) => S.phSel && S.phSel.has(x.id));
+    if (list.length && (await phSure(list))) await phDo("ask", list);
+  };
+  ACT.phAllOk = async () => {
+    const list = S.ph.items.slice(), hid = list.filter((x) => x.hidden && x.asked_at).length;
+    if (await confirmBox(A.pf_allok_q.replace("{n}", list.length) + (hid ? A.pf_allok_h.replace("{n}", hid) : ""))) await phDo("ok", list);
+  };
+
+  // Гортання: вправо "нормальне" (зберігається, щойно перейшов далі), вліво лише позначає. Людям нічого не йде, поки не натиснеш "Попросити" в сітці
+  let phq = null;
+  ACT.phSwipe = () => {
+    const q = (phq = { i: 0, list: S.ph.items.slice(), hist: [], pend: null, sel: new Set(), saves: [], tail: null });
+    openLayer(`<div class="phqh"><b id="phqN"></b><button class="phx" data-act="layerClose" aria-label="${A.pf_x}">✕</button></div><div class="deck" id="phDeck"></div>
+      <div class="dacts phbar"><button class="act no" id="phBack" data-act="phBack" aria-label="${A.pf_back}">↩️</button><button class="btn2" data-act="phNo">${A.pf_sw_no}</button><button class="btn" data-act="phYes">${A.pf_sw_ok}</button></div>`);
+    layerOff = () => phqEnd(q);
+    phqDraw();
+  };
+  function phqDraw() {
+    const q = phq, x = q && q.list[q.i];
+    if (!q || !$("#phDeck")) return;
+    if (!x) { closeLayer(); return; }
+    $("#phqN").textContent = A.pf_n.replace("{i}", q.i + 1).replace("{n}", Math.max(q.list.length, S.ph.more ? q.total || (q.total = S.ph.tabs.new) : 0));
+    const h = q.hist[q.hist.length - 1];
+    $("#phBack").disabled = !h || h.sent;
+    const nx = q.list[q.i + 1];
+    $("#phDeck").innerHTML = `<div class="card ghost">${nx && nx.photo ? `<img src="${esc(nx.photo)}" alt="" hidden>` : ""}${coinSvg("")}</div><div class="card" id="phCard"><span class="st yes">${A.pf_yes}</span><span class="st no">${A.pf_no}</span>
+      <div class="phv"><i aria-hidden="true">👤</i>${x.photo ? `<img src="${esc(x.photo)}" alt="" draggable="false">` : ""}</div><div class="phi"><b>${esc(x.name)}, ${esc(x.age)}</b><span>📍 ${esc(x.city)}</span>${x.asked_at ? `<span>${A.pf_swapped}</span>` : ""}</div></div>`;
+    bindDrag($("#phCard"), phqGo, null);
+    // Лишилось мало, а нові ще є: довантажуємо наперед
+    if (S.ph.more && !q.tail && q.list.length - q.i < 6) {
+      q.tail = phLoad().then((ok) => { if (ok) q.list.push(...S.ph.items.filter((y) => !q.list.some((z) => z.id === y.id))); }).catch(() => {}).then(() => { q.tail = null; });
+    }
+  }
+  const phqSave = (q) => { // "нормальне" для попереднього фото
+    const h = q.pend;
+    if (!h) return;
+    q.pend = null;
+    h.sent = true;
+    q.saves.push(phSend("ok", [h.x]).catch((e) => aErrToast(e)));
+  };
+  async function phqGo(ok, card) {
+    const q = phq, x = q && q.list[q.i];
+    if (!x || S.busy) return;
+    S.busy = true;
+    haptic(ok ? "like" : "tap");
+    await flyOut(card || $("#phCard"), ok);
+    if (q.i + 1 >= q.list.length && q.tail) await q.tail;
+    S.busy = false;
+    if (phq !== q) return;
+    phqSave(q);
+    const h = { x, ok, sent: false };
+    q.hist.push(h);
+    if (ok) q.pend = h; else q.sel.add(x.id);
+    q.i++;
+    phqDraw();
+  }
+  ACT.phYes = () => phqGo(true);
+  ACT.phNo = () => phqGo(false);
+  ACT.phBack = () => {
+    const q = phq, h = q && !S.busy && q.hist[q.hist.length - 1];
+    if (!h || h.sent) return;
+    q.hist.pop();
+    if (h.ok) q.pend = null; else q.sel.delete(h.x.id);
+    q.i--;
+    phqDraw();
+  };
+  async function phqEnd(q) {
+    phq = null;
+    const all = q.i >= q.list.length && !(S.ph && S.ph.more);
+    phqSave(q);
+    if (q.saves.length) await Promise.all(q.saves);
+    if (S.tab !== "adm-ph" || !S.ph || S.vform) return;
+    const sel = new Set(S.ph.items.filter((x) => q.sel.has(x.id)).map((x) => x.id));
+    if (sel.size) { S.phSel = sel; drawPh(); toast(A.pf_marked.replace("{n}", sel.size), false, 4000); return; }
+    phAfter([]);
+    if (all) toast(A.pf_done);
+  }
 
   // ── Питання ──
   async function renderAdmQ() {
